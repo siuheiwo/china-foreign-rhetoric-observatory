@@ -1,880 +1,880 @@
 resolution,index,country,as_of,latest,ewma_baseline,alarm_3p,alarm_3p_alert,alarm_5p,alarm_5p_alert,cusum,cusum_alert
-Daily,deepseek,Afghanistan,2026-12-16,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Albania,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Algeria,2026-12-16,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,deepseek,American Samoa,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Andorra,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Angola,2026-12-16,0.0,0.0,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Antarctica,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Antigua & Barbuda,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Argentina,2026-12-16,0.0,0.0001,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,deepseek,Armenia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Aruba,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Australia,2026-12-16,0.0,0.0005,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,deepseek,Austria,2026-12-16,0.0,0.0001,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,deepseek,Azerbaijan,2026-12-16,0.0,0.0001,-0.1,NORMAL,-0.1,NORMAL,4.88,YELLOW
-Daily,deepseek,Bahamas,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Bahrain,2026-12-16,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Bangladesh,2026-12-16,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Barbados,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,deepseek,Belarus,2026-12-16,0.0,0.0002,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,deepseek,Belgium,2026-12-16,0.0,0.0,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Belize,2026-12-16,0.0,0.0,-0.09,NORMAL,-0.09,NORMAL,1.95,NORMAL
-Daily,deepseek,Benin,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Bermuda,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Bhutan,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Bolivia,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,deepseek,Bosnia & Herzegovina,2026-12-16,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Botswana,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Brazil,2026-12-16,0.0,0.0005,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,deepseek,British Virgin Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Brunei,2026-12-16,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Bulgaria,2026-12-16,0.0,0.0001,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,deepseek,Burkina Faso,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Burundi,2026-12-16,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Cambodia,2026-12-16,0.0,0.0004,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,Cameroon,2026-12-16,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Canada,2026-12-16,0.0,0.0005,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,deepseek,Cape Verde,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Cayman Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Central African Republic,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Chad,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Chile,2026-12-16,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,China,2026-12-16,0.0,0.0,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,Colombia,2026-12-16,0.0,0.0003,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,Comoros,2026-12-16,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,deepseek,Congo - Brazzaville,2026-12-16,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Congo - Kinshasa,2026-12-16,0.0,0.0001,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
-Daily,deepseek,Cook Islands,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Costa Rica,2026-12-16,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,deepseek,Croatia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Cuba,2026-12-16,0.0,0.0038,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,Curaçao,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Cyprus,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Czechia,2026-12-16,0.0,0.0001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Côte d’Ivoire,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Denmark,2026-12-16,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Djibouti,2026-12-16,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Dominica,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Dominican Republic,2026-12-16,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Ecuador,2026-12-16,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Egypt,2026-12-16,0.0,0.001,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
-Daily,deepseek,El Salvador,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Equatorial Guinea,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Eritrea,2026-12-16,0.0,0.0001,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Estonia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Eswatini,2026-12-16,0.0,0.0004,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Ethiopia,2026-12-16,0.0,0.0001,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,deepseek,Faroe Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Fiji,2026-12-16,0.0,0.0002,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
-Daily,deepseek,Finland,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,France,2026-12-16,0.0,0.0011,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,French Polynesia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Gabon,2026-12-16,0.0,0.0,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Gambia,2026-12-16,0.0,0.0001,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Georgia,2026-12-16,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,deepseek,Germany,2026-12-16,0.0,0.0021,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
-Daily,deepseek,Ghana,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Gibraltar,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Greece,2026-12-16,0.0,0.0002,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
-Daily,deepseek,Greenland,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Grenada,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Guadeloupe,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Guam,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Guatemala,2026-12-16,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,deepseek,Guinea,2026-12-16,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Guinea-Bissau,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Guyana,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Haiti,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Honduras,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Hungary,2026-12-16,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Iceland,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,India,2026-12-16,0.0,0.0003,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,Indonesia,2026-12-16,0.0,0.0006,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,deepseek,Iran,2026-12-16,0.0,0.0016,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,deepseek,Iraq,2026-12-16,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Ireland,2026-12-16,0.0,0.0002,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,Israel,2026-12-16,0.0,0.001,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,deepseek,Italy,2026-12-16,0.0,0.0004,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,deepseek,Jamaica,2026-12-16,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Japan,2026-12-16,0.0,0.0105,-0.4,NORMAL,-0.21,NORMAL,0.0,NORMAL
-Daily,deepseek,Jordan,2026-12-16,0.0,0.0001,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Kazakhstan,2026-12-16,0.0,0.0005,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,deepseek,Kenya,2026-12-16,0.0,0.0002,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,deepseek,Kiribati,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Kuwait,2026-12-16,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Kyrgyzstan,2026-12-16,0.0,0.0009,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,deepseek,Laos,2026-12-16,0.0,0.0006,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
-Daily,deepseek,Latvia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Lebanon,2026-12-16,0.0,0.0001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Lesotho,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,deepseek,Liberia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Libya,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,deepseek,Liechtenstein,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Lithuania,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Luxembourg,2026-12-16,0.0,0.0001,-0.08,NORMAL,-0.08,NORMAL,6.15,RED
-Daily,deepseek,Madagascar,2026-12-16,0.0,0.0001,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,Malawi,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,deepseek,Malaysia,2026-12-16,0.0,0.0013,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Maldives,2026-12-16,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Mali,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Malta,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Marshall Islands,2026-12-16,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,deepseek,Martinique,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Mauritania,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Mauritius,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,deepseek,Mexico,2026-12-16,0.0,0.0001,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,deepseek,Micronesia (Federated States of),2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Moldova,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Monaco,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Mongolia,2026-12-16,0.0,0.0002,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
-Daily,deepseek,Montenegro,2026-12-16,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Morocco,2026-12-16,0.0,0.0001,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
-Daily,deepseek,Mozambique,2026-12-16,0.0,0.0001,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,deepseek,Myanmar (Burma),2026-12-16,0.0,0.0002,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,Namibia,2026-12-16,0.0,0.0001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Nauru,2026-12-16,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Nepal,2026-12-16,0.0,0.0001,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,deepseek,Netherlands,2026-12-16,0.0,0.0001,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,New Caledonia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,New Zealand,2026-12-16,0.0,0.0002,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,deepseek,Nicaragua,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Niger,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Nigeria,2026-12-16,0.0,0.0001,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Niue,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,North Korea,2026-12-16,0.0,0.0005,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,North Macedonia,2026-12-16,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Northern Mariana Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Norway,2026-12-16,0.0,0.0001,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,Oman,2026-12-16,0.0,0.0003,-0.11,NORMAL,-0.11,NORMAL,4.42,YELLOW
-Daily,deepseek,Pakistan,2026-12-16,0.0,0.0008,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,deepseek,Palau,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Palestinian Territories,2026-12-16,0.0,0.0003,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,deepseek,Panama,2026-12-16,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Papua New Guinea,2026-12-16,0.0,0.0001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Paraguay,2026-12-16,0.0,0.0,-0.09,NORMAL,-0.09,NORMAL,1.95,NORMAL
-Daily,deepseek,Peru,2026-12-16,0.0,0.0002,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
-Daily,deepseek,Philippines,2026-12-16,0.0,0.0042,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,deepseek,Poland,2026-12-16,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,deepseek,Portugal,2026-12-16,0.0,0.0001,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Puerto Rico,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Qatar,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,deepseek,Romania,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,deepseek,Russia,2026-12-16,0.0,0.002,0.59,NORMAL,0.47,NORMAL,0.81,NORMAL
-Daily,deepseek,Rwanda,2026-12-16,0.0,0.0,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Réunion,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Samoa,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,San Marino,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Saudi Arabia,2026-12-16,0.0,0.0004,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
-Daily,deepseek,Senegal,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,deepseek,Serbia,2026-12-16,0.0,0.0003,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,Seychelles,2026-12-16,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Sierra Leone,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Singapore,2026-12-16,0.0,0.0005,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,deepseek,Slovakia,2026-12-16,0.0,0.0,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,deepseek,Slovenia,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Solomon Islands,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Somalia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,South Africa,2026-12-16,0.0,0.0005,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,deepseek,South Korea,2026-12-16,0.0,0.0011,-0.18,NORMAL,-0.18,NORMAL,0.0,NORMAL
-Daily,deepseek,South Sudan,2026-12-16,0.0,0.0001,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Spain,2026-12-16,0.0,0.0002,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,deepseek,Sri Lanka,2026-12-16,0.0,0.0001,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,St. Helena,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,St. Kitts & Nevis,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,St. Lucia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,St. Vincent & Grenadines,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Sudan,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Suriname,2026-12-16,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,deepseek,Svalbard & Jan Mayen,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Sweden,2026-12-16,0.0,0.0,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Switzerland,2026-12-16,0.0,0.0002,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,deepseek,Syria,2026-12-16,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,São Tomé & Príncipe,2026-12-16,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Taiwan,2026-12-16,0.0,0.0115,-0.37,NORMAL,-0.35,NORMAL,0.0,NORMAL
-Daily,deepseek,Tajikistan,2026-12-16,0.0,0.0003,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Tanzania,2026-12-16,0.0,0.0001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Thailand,2026-12-16,0.0,0.0015,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Timor-Leste,2026-12-16,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,deepseek,Togo,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Tonga,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Trinidad & Tobago,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Tunisia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Turkey,2026-12-16,0.0,0.0004,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Turkmenistan,2026-12-16,0.0,0.0001,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,deepseek,Tuvalu,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,UK,2026-12-16,0.0,0.0006,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,deepseek,US,2026-12-16,0.0,0.0081,-0.13,NORMAL,-0.15,NORMAL,0.0,NORMAL
-Daily,deepseek,Uganda,2026-12-16,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,Ukraine,2026-12-16,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,deepseek,United Arab Emirates,2026-12-16,0.0,0.0003,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,Uruguay,2026-12-16,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,deepseek,Uzbekistan,2026-12-16,0.0,0.0002,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,deepseek,Vanuatu,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Vatican City,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Venezuela,2026-12-16,0.0,0.0002,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Vietnam,2026-12-16,0.0,0.0013,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,deepseek,Western Sahara,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Yemen,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,deepseek,Zambia,2026-12-16,0.0,0.0001,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,deepseek,Zimbabwe,2026-12-16,0.0,0.0001,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,lexicon,Afghanistan,2026-12-16,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,lexicon,Albania,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Algeria,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,American Samoa,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Andorra,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Angola,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Antarctica,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Antigua & Barbuda,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Argentina,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Armenia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Aruba,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Australia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Austria,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Azerbaijan,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Bahamas,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Bahrain,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,lexicon,Bangladesh,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Barbados,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Belarus,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Belgium,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Belize,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Benin,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Bermuda,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Bhutan,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Bolivia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Bosnia & Herzegovina,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Botswana,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Brazil,2026-12-16,0.0,0.0,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
-Daily,lexicon,British Virgin Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Brunei,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Bulgaria,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Burkina Faso,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Burundi,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Cambodia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Cameroon,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Canada,2026-12-16,0.0,0.0,0.85,NORMAL,0.48,NORMAL,1.05,NORMAL
-Daily,lexicon,Cape Verde,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Cayman Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Central African Republic,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Chad,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Chile,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,China,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Colombia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Comoros,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Congo - Brazzaville,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Congo - Kinshasa,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Cook Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Costa Rica,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Croatia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Cuba,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Curaçao,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Cyprus,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Czechia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Côte d’Ivoire,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Denmark,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Djibouti,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Dominica,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Dominican Republic,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Ecuador,2026-12-16,0.0,0.0,6.1,RED,3.62,RED,16.94,RED
-Daily,lexicon,Egypt,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,lexicon,El Salvador,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Equatorial Guinea,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Eritrea,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Estonia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Eswatini,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,lexicon,Ethiopia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Faroe Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Fiji,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,lexicon,Finland,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,France,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,lexicon,French Polynesia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Gabon,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Gambia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Georgia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Germany,2026-12-16,0.0,0.0,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,lexicon,Ghana,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Gibraltar,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Greece,2026-12-16,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,lexicon,Greenland,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,lexicon,Grenada,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Guadeloupe,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Guam,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Guatemala,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Guinea,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Guinea-Bissau,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Guyana,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Haiti,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Honduras,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Hungary,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Iceland,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,India,2026-12-16,0.0,0.0,1.69,NORMAL,0.99,NORMAL,3.54,YELLOW
-Daily,lexicon,Indonesia,2026-12-16,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,lexicon,Iran,2026-12-16,0.0,0.0,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
-Daily,lexicon,Iraq,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,lexicon,Ireland,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Israel,2026-12-16,0.0,0.0,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
-Daily,lexicon,Italy,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Jamaica,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Japan,2026-12-16,0.0,0.0001,-0.15,NORMAL,-0.15,NORMAL,0.0,NORMAL
-Daily,lexicon,Jordan,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Kazakhstan,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Kenya,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Kiribati,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Kuwait,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Kyrgyzstan,2026-12-16,0.0,0.0,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,lexicon,Laos,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Latvia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Lebanon,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Lesotho,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Liberia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Libya,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Liechtenstein,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Lithuania,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Luxembourg,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Madagascar,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Malawi,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Malaysia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Maldives,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Mali,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Malta,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Marshall Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Martinique,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Mauritania,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Mauritius,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Mexico,2026-12-16,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,lexicon,Micronesia (Federated States of),2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Moldova,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Monaco,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Mongolia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Montenegro,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Morocco,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Mozambique,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Myanmar (Burma),2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,lexicon,Namibia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Nauru,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,lexicon,Nepal,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,lexicon,Netherlands,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,New Caledonia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,New Zealand,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Nicaragua,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Niger,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Nigeria,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Niue,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,North Korea,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,lexicon,North Macedonia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Northern Mariana Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Norway,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,lexicon,Oman,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,lexicon,Pakistan,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,lexicon,Palau,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Palestinian Territories,2026-12-16,0.0,0.0,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,lexicon,Panama,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,lexicon,Papua New Guinea,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Paraguay,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Peru,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Philippines,2026-12-16,0.0,0.0,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,lexicon,Poland,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Portugal,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Puerto Rico,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Qatar,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,lexicon,Romania,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Russia,2026-12-16,0.0,0.0001,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,lexicon,Rwanda,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Réunion,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Samoa,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,San Marino,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Saudi Arabia,2026-12-16,0.0,0.0,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,lexicon,Senegal,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Serbia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Seychelles,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Sierra Leone,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Singapore,2026-12-16,0.0,0.0,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,lexicon,Slovakia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Slovenia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Solomon Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Somalia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,South Africa,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,South Korea,2026-12-16,0.0,0.0,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,lexicon,South Sudan,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Spain,2026-12-16,0.0,0.0,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,lexicon,Sri Lanka,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,St. Helena,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,St. Kitts & Nevis,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,St. Lucia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,St. Vincent & Grenadines,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Sudan,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Suriname,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Svalbard & Jan Mayen,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Sweden,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Switzerland,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Syria,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,São Tomé & Príncipe,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Taiwan,2026-12-16,0.0,0.0001,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
-Daily,lexicon,Tajikistan,2026-12-16,0.0,0.0,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,lexicon,Tanzania,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Thailand,2026-12-16,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,lexicon,Timor-Leste,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Togo,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Tonga,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Trinidad & Tobago,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Tunisia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Turkey,2026-12-16,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,lexicon,Turkmenistan,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Tuvalu,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,UK,2026-12-16,0.0,0.0,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,lexicon,US,2026-12-16,0.0,0.0001,-0.09,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,lexicon,Uganda,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Ukraine,2026-12-16,0.0,0.0,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,lexicon,United Arab Emirates,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,lexicon,Uruguay,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Uzbekistan,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Vanuatu,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Vatican City,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Venezuela,2026-12-16,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,lexicon,Vietnam,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,lexicon,Western Sahara,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Yemen,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Zambia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lexicon,Zimbabwe,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lss,Afghanistan,2026-12-16,0.0,-0.0013,0.23,NORMAL,0.23,NORMAL,0.0,NORMAL
-Daily,lss,Albania,2026-12-16,0.0,-0.0017,1.06,NORMAL,1.06,NORMAL,0.0,NORMAL
-Daily,lss,Algeria,2026-12-16,-0.0162,-0.0041,-0.25,NORMAL,0.16,NORMAL,0.0,NORMAL
-Daily,lss,American Samoa,2026-12-16,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Andorra,2026-12-16,0.0,-0.0002,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Angola,2026-12-16,0.0,-0.0022,0.84,NORMAL,0.84,NORMAL,0.0,NORMAL
-Daily,lss,Antarctica,2026-12-16,0.0,-0.0001,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Antigua & Barbuda,2026-12-16,0.0,-0.0009,3.57,RED,3.57,RED,0.0,NORMAL
-Daily,lss,Argentina,2026-12-16,0.0,-0.0078,1.2,NORMAL,1.2,NORMAL,0.0,NORMAL
-Daily,lss,Armenia,2026-12-16,0.0,-0.0021,0.79,NORMAL,0.79,NORMAL,0.0,NORMAL
-Daily,lss,Aruba,2026-12-16,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Australia,2026-12-16,0.0,-0.0231,2.0,YELLOW,2.0,YELLOW,0.0,NORMAL
-Daily,lss,Austria,2026-12-16,0.0,-0.0084,1.32,NORMAL,1.32,NORMAL,0.0,NORMAL
-Daily,lss,Azerbaijan,2026-12-16,0.0,-0.0049,1.19,NORMAL,1.19,NORMAL,0.0,NORMAL
-Daily,lss,Bahamas,2026-12-16,0.0,-0.0002,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Bahrain,2026-12-16,0.0,-0.0013,0.5,NORMAL,0.5,NORMAL,0.0,NORMAL
-Daily,lss,Bangladesh,2026-12-16,0.0,-0.0082,1.08,NORMAL,1.08,NORMAL,0.0,NORMAL
-Daily,lss,Barbados,2026-12-16,0.0,-0.0006,0.4,NORMAL,0.4,NORMAL,0.0,NORMAL
-Daily,lss,Belarus,2026-12-16,0.0,-0.0097,2.59,YELLOW,2.59,YELLOW,0.0,NORMAL
-Daily,lss,Belgium,2026-12-16,0.0,-0.0122,1.7,NORMAL,2.34,YELLOW,1.62,NORMAL
-Daily,lss,Belize,2026-12-16,0.0,0.0002,-0.09,NORMAL,-0.09,NORMAL,1.98,NORMAL
-Daily,lss,Benin,2026-12-16,0.0,-0.0027,1.32,NORMAL,1.32,NORMAL,0.0,NORMAL
-Daily,lss,Bermuda,2026-12-16,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Bhutan,2026-12-16,0.0,-0.0001,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Bolivia,2026-12-16,0.0,-0.0029,0.02,NORMAL,0.02,NORMAL,0.0,NORMAL
-Daily,lss,Bosnia & Herzegovina,2026-12-16,0.0,-0.0021,0.74,NORMAL,0.74,NORMAL,0.0,NORMAL
-Daily,lss,Botswana,2026-12-16,0.0,-0.0025,0.9,NORMAL,0.9,NORMAL,0.0,NORMAL
-Daily,lss,Brazil,2026-12-16,-0.0008,-0.0249,2.2,YELLOW,2.21,YELLOW,0.0,NORMAL
-Daily,lss,British Virgin Islands,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lss,Brunei,2026-12-16,0.0,-0.0054,0.93,NORMAL,0.93,NORMAL,0.0,NORMAL
-Daily,lss,Bulgaria,2026-12-16,0.0,-0.0052,1.49,NORMAL,1.49,NORMAL,0.0,NORMAL
-Daily,lss,Burkina Faso,2026-12-16,0.0,-0.0011,1.0,NORMAL,1.0,NORMAL,0.0,NORMAL
-Daily,lss,Burundi,2026-12-16,0.0,-0.0018,1.18,NORMAL,1.18,NORMAL,0.0,NORMAL
-Daily,lss,Cambodia,2026-12-16,0.0,-0.0318,2.72,YELLOW,2.83,YELLOW,0.0,NORMAL
-Daily,lss,Cameroon,2026-12-16,0.0,-0.0026,0.68,NORMAL,0.68,NORMAL,0.0,NORMAL
-Daily,lss,Canada,2026-12-16,0.0,-0.0172,1.13,NORMAL,1.27,NORMAL,0.0,NORMAL
-Daily,lss,Cape Verde,2026-12-16,0.0,-0.0009,0.18,NORMAL,0.18,NORMAL,0.0,NORMAL
-Daily,lss,Cayman Islands,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lss,Central African Republic,2026-12-16,0.0,-0.0003,0.23,NORMAL,0.23,NORMAL,0.0,NORMAL
-Daily,lss,Chad,2026-12-16,0.0,-0.0005,0.88,NORMAL,0.88,NORMAL,0.0,NORMAL
-Daily,lss,Chile,2026-12-16,0.0,-0.0113,0.06,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,lss,China,2026-12-16,0.0,0.0015,-0.67,NORMAL,-0.67,NORMAL,0.0,NORMAL
-Daily,lss,Colombia,2026-12-16,0.0,-0.0091,2.07,YELLOW,2.07,YELLOW,0.0,NORMAL
-Daily,lss,Comoros,2026-12-16,0.0,-0.0017,0.02,NORMAL,0.02,NORMAL,0.0,NORMAL
-Daily,lss,Congo - Brazzaville,2026-12-16,0.0,-0.002,0.65,NORMAL,0.65,NORMAL,0.0,NORMAL
-Daily,lss,Congo - Kinshasa,2026-12-16,0.0,-0.0007,0.13,NORMAL,0.13,NORMAL,0.0,NORMAL
-Daily,lss,Cook Islands,2026-12-16,0.0,-0.0007,0.47,NORMAL,0.47,NORMAL,0.0,NORMAL
-Daily,lss,Costa Rica,2026-12-16,0.0,-0.0003,0.11,NORMAL,0.11,NORMAL,0.0,NORMAL
-Daily,lss,Croatia,2026-12-16,0.0,-0.0018,0.69,NORMAL,0.69,NORMAL,0.0,NORMAL
-Daily,lss,Cuba,2026-12-16,0.0,-0.0088,1.06,NORMAL,1.06,NORMAL,0.0,NORMAL
-Daily,lss,Curaçao,2026-12-16,0.0,-0.0001,0.07,NORMAL,0.07,NORMAL,0.0,NORMAL
-Daily,lss,Cyprus,2026-12-16,0.0,-0.0028,-6.55,NORMAL,-3.59,NORMAL,0.0,NORMAL
-Daily,lss,Czechia,2026-12-16,0.0,-0.0027,0.68,NORMAL,0.68,NORMAL,0.0,NORMAL
-Daily,lss,Côte d’Ivoire,2026-12-16,0.0,-0.0049,1.81,NORMAL,1.81,NORMAL,0.0,NORMAL
-Daily,lss,Denmark,2026-12-16,0.0,-0.007,0.86,NORMAL,0.86,NORMAL,0.0,NORMAL
-Daily,lss,Djibouti,2026-12-16,0.0,-0.0037,0.88,NORMAL,0.88,NORMAL,0.0,NORMAL
-Daily,lss,Dominica,2026-12-16,0.0,-0.0021,1.33,NORMAL,1.33,NORMAL,0.0,NORMAL
-Daily,lss,Dominican Republic,2026-12-16,0.0,-0.0016,1.33,NORMAL,1.33,NORMAL,0.0,NORMAL
-Daily,lss,Ecuador,2026-12-16,0.0,-0.0038,-0.07,NORMAL,0.39,NORMAL,1.97,NORMAL
-Daily,lss,Egypt,2026-12-16,0.0,-0.0269,2.11,YELLOW,2.14,YELLOW,0.0,NORMAL
-Daily,lss,El Salvador,2026-12-16,0.0,-0.0002,0.13,NORMAL,0.13,NORMAL,0.0,NORMAL
-Daily,lss,Equatorial Guinea,2026-12-16,0.0,-0.0012,4.64,RED,4.64,RED,0.0,NORMAL
-Daily,lss,Eritrea,2026-12-16,0.0,-0.001,0.32,NORMAL,0.32,NORMAL,0.0,NORMAL
-Daily,lss,Estonia,2026-12-16,0.0,-0.0001,0.05,NORMAL,0.05,NORMAL,0.0,NORMAL
-Daily,lss,Eswatini,2026-12-16,0.0,0.0003,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,lss,Ethiopia,2026-12-16,0.0,-0.0094,1.37,NORMAL,1.37,NORMAL,0.0,NORMAL
-Daily,lss,Faroe Islands,2026-12-16,0.0,-0.0,0.02,NORMAL,0.02,NORMAL,0.0,NORMAL
-Daily,lss,Fiji,2026-12-16,0.0,-0.0028,0.89,NORMAL,0.89,NORMAL,0.0,NORMAL
-Daily,lss,Finland,2026-12-16,0.0,-0.0015,0.44,NORMAL,0.44,NORMAL,0.0,NORMAL
-Daily,lss,France,2026-12-16,-0.0066,-0.0657,4.49,RED,4.41,RED,0.0,NORMAL
-Daily,lss,French Polynesia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lss,Gabon,2026-12-16,0.0,-0.002,0.47,NORMAL,0.47,NORMAL,0.0,NORMAL
-Daily,lss,Gambia,2026-12-16,0.0,-0.0033,-0.58,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,lss,Georgia,2026-12-16,0.0,-0.0037,0.86,NORMAL,0.86,NORMAL,0.0,NORMAL
-Daily,lss,Germany,2026-12-16,0.0206,-0.0625,3.6,RED,3.86,RED,1.47,NORMAL
-Daily,lss,Ghana,2026-12-16,0.0,-0.0058,1.36,NORMAL,1.36,NORMAL,0.0,NORMAL
-Daily,lss,Gibraltar,2026-12-16,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Greece,2026-12-16,0.0,-0.0137,1.69,NORMAL,1.69,NORMAL,0.0,NORMAL
-Daily,lss,Greenland,2026-12-16,0.0,0.0004,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,lss,Grenada,2026-12-16,0.0,-0.0008,1.43,NORMAL,1.43,NORMAL,0.0,NORMAL
-Daily,lss,Guadeloupe,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Guam,2026-12-16,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Guatemala,2026-12-16,0.0,0.0001,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lss,Guinea,2026-12-16,0.0,-0.0033,0.66,NORMAL,0.66,NORMAL,0.0,NORMAL
-Daily,lss,Guinea-Bissau,2026-12-16,0.0,-0.0005,0.28,NORMAL,0.28,NORMAL,0.0,NORMAL
-Daily,lss,Guyana,2026-12-16,0.0,-0.0027,0.67,NORMAL,0.67,NORMAL,0.0,NORMAL
-Daily,lss,Haiti,2026-12-16,0.0,0.0002,-0.23,NORMAL,-0.23,NORMAL,0.0,NORMAL
-Daily,lss,Honduras,2026-12-16,0.0,-0.0011,0.64,NORMAL,0.64,NORMAL,0.0,NORMAL
-Daily,lss,Hungary,2026-12-16,0.0,-0.0148,1.77,NORMAL,1.77,NORMAL,0.0,NORMAL
-Daily,lss,Iceland,2026-12-16,0.0,-0.0012,0.55,NORMAL,0.55,NORMAL,0.0,NORMAL
-Daily,lss,India,2026-12-16,0.0,-0.0092,0.76,NORMAL,1.01,NORMAL,0.0,NORMAL
-Daily,lss,Indonesia,2026-12-16,-0.0008,-0.0273,2.07,YELLOW,2.14,YELLOW,0.0,NORMAL
-Daily,lss,Iran,2026-12-16,0.0,0.0014,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,lss,Iraq,2026-12-16,0.0,-0.0087,1.2,NORMAL,1.2,NORMAL,0.0,NORMAL
-Daily,lss,Ireland,2026-12-16,0.0,-0.0021,0.77,NORMAL,0.77,NORMAL,0.0,NORMAL
-Daily,lss,Israel,2026-12-16,0.0,0.0138,-1.29,NORMAL,-1.29,NORMAL,0.0,NORMAL
-Daily,lss,Italy,2026-12-16,-0.0316,-0.0351,1.77,NORMAL,2.07,YELLOW,0.0,NORMAL
-Daily,lss,Jamaica,2026-12-16,0.0,-0.001,0.33,NORMAL,0.33,NORMAL,0.0,NORMAL
-Daily,lss,Japan,2026-12-16,0.0,-0.0202,0.63,NORMAL,0.66,NORMAL,0.0,NORMAL
-Daily,lss,Jordan,2026-12-16,0.0,-0.0034,0.63,NORMAL,0.63,NORMAL,0.0,NORMAL
-Daily,lss,Kazakhstan,2026-12-16,0.0,-0.0485,4.42,RED,4.42,RED,0.0,NORMAL
-Daily,lss,Kenya,2026-12-16,0.0,-0.0113,1.32,NORMAL,1.32,NORMAL,0.0,NORMAL
-Daily,lss,Kiribati,2026-12-16,0.0,-0.001,0.01,NORMAL,0.01,NORMAL,0.0,NORMAL
-Daily,lss,Kuwait,2026-12-16,0.0,-0.0049,0.92,NORMAL,0.92,NORMAL,0.0,NORMAL
-Daily,lss,Kyrgyzstan,2026-12-16,0.0,-0.0309,3.66,RED,3.66,RED,0.0,NORMAL
-Daily,lss,Laos,2026-12-16,0.0,-0.0306,2.55,YELLOW,2.55,YELLOW,0.0,NORMAL
-Daily,lss,Latvia,2026-12-16,0.0,-0.0013,0.72,NORMAL,0.72,NORMAL,0.0,NORMAL
-Daily,lss,Lebanon,2026-12-16,0.0,-0.0025,0.51,NORMAL,0.51,NORMAL,0.0,NORMAL
-Daily,lss,Lesotho,2026-12-16,0.0,-0.0006,0.2,NORMAL,0.2,NORMAL,0.0,NORMAL
-Daily,lss,Liberia,2026-12-16,0.0,-0.0009,1.32,NORMAL,1.32,NORMAL,0.0,NORMAL
-Daily,lss,Libya,2026-12-16,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Daily,lss,Liechtenstein,2026-12-16,0.0,-0.001,0.01,NORMAL,0.01,NORMAL,0.0,NORMAL
-Daily,lss,Lithuania,2026-12-16,0.0,-0.0007,0.66,NORMAL,0.66,NORMAL,0.0,NORMAL
-Daily,lss,Luxembourg,2026-12-16,0.0,-0.0025,0.88,NORMAL,0.88,NORMAL,0.0,NORMAL
-Daily,lss,Madagascar,2026-12-16,0.0,-0.0041,1.22,NORMAL,1.22,NORMAL,0.0,NORMAL
-Daily,lss,Malawi,2026-12-16,0.0,-0.0012,0.28,NORMAL,0.28,NORMAL,0.0,NORMAL
-Daily,lss,Malaysia,2026-12-16,0.0,-0.0375,2.82,YELLOW,3.15,RED,0.0,NORMAL
-Daily,lss,Maldives,2026-12-16,0.0,-0.0068,1.78,NORMAL,1.78,NORMAL,0.0,NORMAL
-Daily,lss,Mali,2026-12-16,0.0,-0.0005,0.16,NORMAL,0.16,NORMAL,0.0,NORMAL
-Daily,lss,Malta,2026-12-16,0.0,-0.0005,0.34,NORMAL,0.34,NORMAL,0.0,NORMAL
-Daily,lss,Marshall Islands,2026-12-16,0.0,0.0001,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,lss,Martinique,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Mauritania,2026-12-16,0.0,-0.0038,2.11,YELLOW,2.11,YELLOW,0.0,NORMAL
-Daily,lss,Mauritius,2026-12-16,0.0,-0.001,0.38,NORMAL,0.38,NORMAL,0.0,NORMAL
-Daily,lss,Mexico,2026-12-16,-0.0008,-0.0106,1.02,NORMAL,1.03,NORMAL,0.0,NORMAL
-Daily,lss,Micronesia (Federated States of),2026-12-16,0.0,-0.0007,0.01,NORMAL,0.01,NORMAL,0.0,NORMAL
-Daily,lss,Moldova,2026-12-16,0.0,-0.0005,0.32,NORMAL,0.32,NORMAL,0.0,NORMAL
-Daily,lss,Monaco,2026-12-16,0.0,-0.0004,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Mongolia,2026-12-16,0.0,-0.0219,3.63,RED,3.63,RED,0.0,NORMAL
-Daily,lss,Montenegro,2026-12-16,0.0,-0.0009,0.2,NORMAL,0.2,NORMAL,0.0,NORMAL
-Daily,lss,Morocco,2026-12-16,0.0,-0.0086,1.12,NORMAL,1.12,NORMAL,0.0,NORMAL
-Daily,lss,Mozambique,2026-12-16,0.0,-0.0037,0.65,NORMAL,0.65,NORMAL,0.0,NORMAL
-Daily,lss,Myanmar (Burma),2026-12-16,0.006,-0.0096,2.01,YELLOW,1.87,NORMAL,0.51,NORMAL
-Daily,lss,Namibia,2026-12-16,0.0,-0.0052,1.13,NORMAL,1.13,NORMAL,0.0,NORMAL
-Daily,lss,Nauru,2026-12-16,0.0,-0.0009,0.7,NORMAL,0.7,NORMAL,0.0,NORMAL
-Daily,lss,Nepal,2026-12-16,0.0,-0.0156,2.14,YELLOW,2.14,YELLOW,0.0,NORMAL
-Daily,lss,Netherlands,2026-12-16,0.0,-0.0105,1.6,NORMAL,1.6,NORMAL,0.0,NORMAL
-Daily,lss,New Caledonia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,New Zealand,2026-12-16,0.0,-0.0184,2.07,YELLOW,2.07,YELLOW,0.0,NORMAL
-Daily,lss,Nicaragua,2026-12-16,0.0,-0.0013,0.82,NORMAL,-2.04,NORMAL,0.0,NORMAL
-Daily,lss,Niger,2026-12-16,0.0,-0.0002,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Nigeria,2026-12-16,0.0,-0.0058,1.2,NORMAL,1.2,NORMAL,0.0,NORMAL
-Daily,lss,Niue,2026-12-16,0.0,-0.0001,0.01,NORMAL,0.01,NORMAL,0.0,NORMAL
-Daily,lss,North Korea,2026-12-16,0.0,-0.0238,1.41,NORMAL,1.76,NORMAL,0.0,NORMAL
-Daily,lss,North Macedonia,2026-12-16,0.0,-0.0011,0.35,NORMAL,0.35,NORMAL,0.0,NORMAL
-Daily,lss,Northern Mariana Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Norway,2026-12-16,0.0,-0.0018,-1.75,NORMAL,-0.89,NORMAL,0.0,NORMAL
-Daily,lss,Oman,2026-12-16,0.0,-0.0027,0.45,NORMAL,0.45,NORMAL,0.0,NORMAL
-Daily,lss,Pakistan,2026-12-16,-0.0307,-0.0286,0.99,NORMAL,1.41,NORMAL,0.0,NORMAL
-Daily,lss,Palau,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lss,Palestinian Territories,2026-12-16,0.0,0.0067,-1.04,NORMAL,-1.04,NORMAL,0.0,NORMAL
-Daily,lss,Panama,2026-12-16,0.0,-0.0017,0.4,NORMAL,0.4,NORMAL,0.0,NORMAL
-Daily,lss,Papua New Guinea,2026-12-16,0.0,-0.0042,0.76,NORMAL,0.76,NORMAL,0.0,NORMAL
-Daily,lss,Paraguay,2026-12-16,0.0,-0.0,0.01,NORMAL,0.01,NORMAL,1.98,NORMAL
-Daily,lss,Peru,2026-12-16,0.0,-0.0236,2.41,YELLOW,2.41,YELLOW,0.0,NORMAL
-Daily,lss,Philippines,2026-12-16,0.0,0.0078,-0.71,NORMAL,-0.71,NORMAL,0.0,NORMAL
-Daily,lss,Poland,2026-12-16,0.0,-0.0098,1.81,NORMAL,1.81,NORMAL,0.0,NORMAL
-Daily,lss,Portugal,2026-12-16,0.0,-0.0072,1.21,NORMAL,1.21,NORMAL,0.0,NORMAL
-Daily,lss,Puerto Rico,2026-12-16,0.0,-0.0001,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Qatar,2026-12-16,0.0,-0.0044,0.97,NORMAL,0.97,NORMAL,0.0,NORMAL
-Daily,lss,Romania,2026-12-16,0.0,-0.0045,1.32,NORMAL,1.32,NORMAL,0.0,NORMAL
-Daily,lss,Russia,2026-12-16,0.0,-0.0535,2.23,YELLOW,2.45,YELLOW,0.0,NORMAL
-Daily,lss,Rwanda,2026-12-16,0.0,-0.005,0.59,NORMAL,0.98,NORMAL,0.0,NORMAL
-Daily,lss,Réunion,2026-12-16,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Samoa,2026-12-16,0.0,-0.0019,0.02,NORMAL,0.02,NORMAL,0.0,NORMAL
-Daily,lss,San Marino,2026-12-16,0.0,-0.0002,0.36,NORMAL,0.36,NORMAL,0.0,NORMAL
-Daily,lss,Saudi Arabia,2026-12-16,0.0,-0.0146,1.18,NORMAL,1.25,NORMAL,0.0,NORMAL
-Daily,lss,Senegal,2026-12-16,0.0,-0.0027,0.55,NORMAL,0.55,NORMAL,0.0,NORMAL
-Daily,lss,Serbia,2026-12-16,0.0,-0.0175,2.26,YELLOW,2.26,YELLOW,0.0,NORMAL
-Daily,lss,Seychelles,2026-12-16,0.0,-0.0031,0.85,NORMAL,0.85,NORMAL,0.0,NORMAL
-Daily,lss,Sierra Leone,2026-12-16,0.0,-0.0027,1.1,NORMAL,1.1,NORMAL,0.0,NORMAL
-Daily,lss,Singapore,2026-12-16,0.0,-0.0272,0.74,NORMAL,1.54,NORMAL,0.0,NORMAL
-Daily,lss,Slovakia,2026-12-16,0.0,-0.0032,1.03,NORMAL,1.03,NORMAL,0.0,NORMAL
-Daily,lss,Slovenia,2026-12-16,0.0,-0.0007,0.31,NORMAL,0.31,NORMAL,0.0,NORMAL
-Daily,lss,Solomon Islands,2026-12-16,0.0,-0.001,1.13,NORMAL,1.13,NORMAL,0.0,NORMAL
-Daily,lss,Somalia,2026-12-16,0.0,-0.0006,0.27,NORMAL,0.27,NORMAL,0.0,NORMAL
-Daily,lss,South Africa,2026-12-16,0.0,-0.0166,1.95,NORMAL,1.95,NORMAL,0.0,NORMAL
-Daily,lss,South Korea,2026-12-16,0.0,-0.0341,2.14,YELLOW,2.24,YELLOW,0.0,NORMAL
-Daily,lss,South Sudan,2026-12-16,0.0,-0.0029,0.68,NORMAL,0.68,NORMAL,0.0,NORMAL
-Daily,lss,Spain,2026-12-16,-0.0047,-0.0284,2.21,YELLOW,2.26,YELLOW,0.0,NORMAL
-Daily,lss,Sri Lanka,2026-12-16,0.0,-0.0118,1.42,NORMAL,1.42,NORMAL,0.0,NORMAL
-Daily,lss,St. Helena,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,St. Kitts & Nevis,2026-12-16,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,St. Lucia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,St. Vincent & Grenadines,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,lss,Sudan,2026-12-16,0.0,0.0002,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,lss,Suriname,2026-12-16,0.0,-0.001,0.32,NORMAL,0.32,NORMAL,0.0,NORMAL
-Daily,lss,Svalbard & Jan Mayen,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Sweden,2026-12-16,0.0,-0.0052,1.74,NORMAL,1.74,NORMAL,0.0,NORMAL
-Daily,lss,Switzerland,2026-12-16,0.0,-0.0097,1.33,NORMAL,1.33,NORMAL,0.0,NORMAL
-Daily,lss,Syria,2026-12-16,0.0,0.0004,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,lss,São Tomé & Príncipe,2026-12-16,0.0,-0.0004,0.16,NORMAL,0.16,NORMAL,0.0,NORMAL
-Daily,lss,Taiwan,2026-12-16,-0.0133,0.0291,-1.89,NORMAL,-1.93,NORMAL,0.0,NORMAL
-Daily,lss,Tajikistan,2026-12-16,0.0,-0.0236,4.23,RED,4.23,RED,0.0,NORMAL
-Daily,lss,Tanzania,2026-12-16,0.0,-0.0141,1.8,NORMAL,1.8,NORMAL,0.0,NORMAL
-Daily,lss,Thailand,2026-12-16,0.006,-0.0511,3.69,RED,3.82,RED,0.37,NORMAL
-Daily,lss,Timor-Leste,2026-12-16,0.0,-0.004,2.03,YELLOW,2.03,YELLOW,0.0,NORMAL
-Daily,lss,Togo,2026-12-16,0.0,-0.0015,0.62,NORMAL,0.62,NORMAL,0.0,NORMAL
-Daily,lss,Tonga,2026-12-16,0.0,-0.0017,0.88,NORMAL,0.88,NORMAL,0.0,NORMAL
-Daily,lss,Trinidad & Tobago,2026-12-16,0.0,-0.0005,0.29,NORMAL,0.29,NORMAL,0.0,NORMAL
-Daily,lss,Tunisia,2026-12-16,0.0,-0.0045,1.03,NORMAL,1.03,NORMAL,0.0,NORMAL
-Daily,lss,Turkey,2026-12-16,0.0,-0.0101,1.24,NORMAL,1.27,NORMAL,0.0,NORMAL
-Daily,lss,Turkmenistan,2026-12-16,0.0,-0.0153,2.51,YELLOW,2.51,YELLOW,0.0,NORMAL
-Daily,lss,Tuvalu,2026-12-16,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,UK,2026-12-16,-0.0133,-0.0475,3.19,RED,3.15,RED,0.0,NORMAL
-Daily,lss,US,2026-12-16,-0.0087,-0.0222,0.21,NORMAL,0.42,NORMAL,0.0,NORMAL
-Daily,lss,Uganda,2026-12-16,0.0,-0.0069,1.29,NORMAL,1.29,NORMAL,0.0,NORMAL
-Daily,lss,Ukraine,2026-12-16,-0.0122,0.0006,-0.99,NORMAL,-0.85,NORMAL,0.0,NORMAL
-Daily,lss,United Arab Emirates,2026-12-16,0.0,-0.0234,2.41,YELLOW,2.41,YELLOW,0.0,NORMAL
-Daily,lss,Uruguay,2026-12-16,0.0,-0.0048,0.93,NORMAL,0.93,NORMAL,0.0,NORMAL
-Daily,lss,Uzbekistan,2026-12-16,0.0,-0.0389,4.41,RED,4.41,RED,0.0,NORMAL
-Daily,lss,Vanuatu,2026-12-16,0.0,-0.0009,0.01,NORMAL,0.01,NORMAL,0.0,NORMAL
-Daily,lss,Vatican City,2026-12-16,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Venezuela,2026-12-16,0.0,-0.0013,0.17,NORMAL,0.17,NORMAL,0.0,NORMAL
-Daily,lss,Vietnam,2026-12-16,0.0,-0.0399,2.61,YELLOW,2.79,YELLOW,0.0,NORMAL
-Daily,lss,Western Sahara,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,lss,Yemen,2026-12-16,0.0,-0.0001,0.02,NORMAL,0.02,NORMAL,0.0,NORMAL
-Daily,lss,Zambia,2026-12-16,0.0,-0.0078,1.27,NORMAL,1.27,NORMAL,0.0,NORMAL
-Daily,lss,Zimbabwe,2026-12-16,0.0,-0.0061,1.15,NORMAL,1.15,NORMAL,0.0,NORMAL
-Daily,negativity,Afghanistan,2026-12-16,0.0,0.0104,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,negativity,Albania,2026-12-16,0.0,0.0004,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,negativity,Algeria,2026-12-16,0.0,0.0043,-0.15,NORMAL,-0.15,NORMAL,13.79,RED
-Daily,negativity,American Samoa,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Andorra,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Angola,2026-12-16,0.0,0.0014,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
-Daily,negativity,Antarctica,2026-12-16,0.0,0.0002,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,negativity,Antigua & Barbuda,2026-12-16,0.0,0.0006,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,negativity,Argentina,2026-12-16,0.0,0.0087,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,negativity,Armenia,2026-12-16,0.0,0.001,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,negativity,Aruba,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Australia,2026-12-16,0.0,0.0339,-0.25,NORMAL,-0.25,NORMAL,0.0,NORMAL
-Daily,negativity,Austria,2026-12-16,0.0,0.0078,-0.15,NORMAL,-0.15,NORMAL,0.0,NORMAL
-Daily,negativity,Azerbaijan,2026-12-16,0.0,0.0079,-0.15,NORMAL,-0.15,NORMAL,0.0,NORMAL
-Daily,negativity,Bahamas,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Bahrain,2026-12-16,0.0,0.0047,-0.1,NORMAL,-0.1,NORMAL,3.84,YELLOW
-Daily,negativity,Bangladesh,2026-12-16,0.0,0.0077,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
-Daily,negativity,Barbados,2026-12-16,0.0,0.0001,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,negativity,Belarus,2026-12-16,0.0,0.005,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,negativity,Belgium,2026-12-16,0.0,0.014,-0.21,NORMAL,0.68,NORMAL,0.85,NORMAL
-Daily,negativity,Belize,2026-12-16,0.0,0.0035,-0.09,NORMAL,-0.09,NORMAL,1.98,NORMAL
-Daily,negativity,Benin,2026-12-16,0.0,0.0014,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
-Daily,negativity,Bermuda,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Bhutan,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Bolivia,2026-12-16,0.0,0.0002,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,negativity,Bosnia & Herzegovina,2026-12-16,0.0,0.0004,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,negativity,Botswana,2026-12-16,0.0,0.0029,-0.14,NORMAL,-0.14,NORMAL,0.87,NORMAL
-Daily,negativity,Brazil,2026-12-16,0.1,0.0257,0.1,NORMAL,-0.08,NORMAL,0.46,NORMAL
-Daily,negativity,British Virgin Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Brunei,2026-12-16,0.0,0.0023,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,negativity,Bulgaria,2026-12-16,0.0,0.0033,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,negativity,Burkina Faso,2026-12-16,0.0,0.0001,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Burundi,2026-12-16,0.0,0.0012,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,negativity,Cambodia,2026-12-16,0.0,0.0174,0.21,NORMAL,0.03,NORMAL,0.0,NORMAL
-Daily,negativity,Cameroon,2026-12-16,0.0,0.0016,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,negativity,Canada,2026-12-16,0.0,0.0371,0.51,NORMAL,0.19,NORMAL,0.0,NORMAL
-Daily,negativity,Cape Verde,2026-12-16,0.0,0.0006,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,negativity,Cayman Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Central African Republic,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Chad,2026-12-16,0.0,0.0014,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,negativity,Chile,2026-12-16,0.0,0.0122,-0.17,NORMAL,-0.03,NORMAL,3.47,YELLOW
-Daily,negativity,China,2026-12-16,0.0,0.0016,-0.61,NORMAL,-0.61,NORMAL,0.0,NORMAL
-Daily,negativity,Colombia,2026-12-16,0.0,0.0094,-0.16,NORMAL,-0.16,NORMAL,0.0,NORMAL
-Daily,negativity,Comoros,2026-12-16,0.0,0.0001,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,negativity,Congo - Brazzaville,2026-12-16,0.0,0.0061,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
-Daily,negativity,Congo - Kinshasa,2026-12-16,0.0,0.0197,-0.19,NORMAL,-0.19,NORMAL,0.0,NORMAL
-Daily,negativity,Cook Islands,2026-12-16,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,negativity,Costa Rica,2026-12-16,0.0,0.0003,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,negativity,Croatia,2026-12-16,0.0,0.0029,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,negativity,Cuba,2026-12-16,0.0,0.0234,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
-Daily,negativity,Curaçao,2026-12-16,0.0,0.0003,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,negativity,Cyprus,2026-12-16,0.0,0.0021,1.15,NORMAL,0.66,NORMAL,2.54,NORMAL
-Daily,negativity,Czechia,2026-12-16,0.0,0.0045,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,negativity,Côte d’Ivoire,2026-12-16,0.0,0.0008,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,negativity,Denmark,2026-12-16,0.0,0.0146,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,negativity,Djibouti,2026-12-16,0.0,0.0105,-0.16,NORMAL,-0.16,NORMAL,0.33,NORMAL
-Daily,negativity,Dominica,2026-12-16,0.0,0.0009,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,negativity,Dominican Republic,2026-12-16,0.0,0.0002,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,negativity,Ecuador,2026-12-16,0.0,0.0074,2.08,YELLOW,1.18,NORMAL,20.47,RED
-Daily,negativity,Egypt,2026-12-16,0.0,0.0218,0.14,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,negativity,El Salvador,2026-12-16,0.0,0.0018,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,negativity,Equatorial Guinea,2026-12-16,0.0,0.0001,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,negativity,Eritrea,2026-12-16,0.0,0.0038,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
-Daily,negativity,Estonia,2026-12-16,0.0,0.0005,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,negativity,Eswatini,2026-12-16,0.0,0.0025,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,negativity,Ethiopia,2026-12-16,0.0,0.0119,-0.2,NORMAL,-0.2,NORMAL,0.0,NORMAL
-Daily,negativity,Faroe Islands,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Fiji,2026-12-16,0.0,0.0009,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,negativity,Finland,2026-12-16,0.0,0.007,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,negativity,France,2026-12-16,0.125,0.0745,-0.2,NORMAL,0.42,NORMAL,0.0,NORMAL
-Daily,negativity,French Polynesia,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Gabon,2026-12-16,0.0,0.0016,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,negativity,Gambia,2026-12-16,0.0,0.0008,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,negativity,Georgia,2026-12-16,0.0,0.0042,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,negativity,Germany,2026-12-16,0.2,0.0805,0.25,NORMAL,-0.04,NORMAL,0.2,NORMAL
-Daily,negativity,Ghana,2026-12-16,0.0,0.0049,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,negativity,Gibraltar,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Greece,2026-12-16,0.0,0.0102,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
-Daily,negativity,Greenland,2026-12-16,0.0,0.0062,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,negativity,Grenada,2026-12-16,0.0,0.0004,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,negativity,Guadeloupe,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Guam,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Guatemala,2026-12-16,0.0,0.0001,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,negativity,Guinea,2026-12-16,0.0,0.003,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,negativity,Guinea-Bissau,2026-12-16,0.0,0.0001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,negativity,Guyana,2026-12-16,0.0,0.0015,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,negativity,Haiti,2026-12-16,0.0,0.0001,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Honduras,2026-12-16,0.0,0.0001,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,negativity,Hungary,2026-12-16,0.0,0.0139,-0.21,NORMAL,-0.21,NORMAL,0.52,NORMAL
-Daily,negativity,Iceland,2026-12-16,0.0,0.0032,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,negativity,India,2026-12-16,0.0,0.0217,0.74,NORMAL,0.36,NORMAL,0.62,NORMAL
-Daily,negativity,Indonesia,2026-12-16,0.1,0.0345,0.16,NORMAL,-0.05,NORMAL,1.59,NORMAL
-Daily,negativity,Iran,2026-12-16,0.0,0.1086,-0.45,NORMAL,-0.45,NORMAL,0.0,NORMAL
-Daily,negativity,Iraq,2026-12-16,0.0,0.009,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,negativity,Ireland,2026-12-16,0.0,0.0037,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,negativity,Israel,2026-12-16,0.0,0.0645,-0.28,NORMAL,-0.28,NORMAL,0.0,NORMAL
-Daily,negativity,Italy,2026-12-16,0.1,0.0318,0.02,NORMAL,-0.12,NORMAL,0.16,NORMAL
-Daily,negativity,Jamaica,2026-12-16,0.0,0.0016,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,negativity,Japan,2026-12-16,0.0,0.2666,-0.58,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,negativity,Jordan,2026-12-16,0.0,0.0037,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,negativity,Kazakhstan,2026-12-16,0.0,0.0127,-0.31,NORMAL,-0.31,NORMAL,0.0,NORMAL
-Daily,negativity,Kenya,2026-12-16,0.0,0.0115,-0.23,NORMAL,-0.23,NORMAL,0.0,NORMAL
-Daily,negativity,Kiribati,2026-12-16,0.0,0.0001,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,negativity,Kuwait,2026-12-16,0.0,0.0035,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,negativity,Kyrgyzstan,2026-12-16,0.0,0.0113,-0.3,NORMAL,-0.3,NORMAL,0.0,NORMAL
-Daily,negativity,Laos,2026-12-16,0.0,0.0213,-0.39,NORMAL,-0.39,NORMAL,0.15,NORMAL
-Daily,negativity,Latvia,2026-12-16,0.0,0.0006,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,negativity,Lebanon,2026-12-16,0.0,0.0042,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,negativity,Lesotho,2026-12-16,0.0,0.002,-0.13,NORMAL,-0.13,NORMAL,11.94,RED
-Daily,negativity,Liberia,2026-12-16,0.0,0.001,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,negativity,Libya,2026-12-16,0.0,0.0017,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,negativity,Liechtenstein,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Lithuania,2026-12-16,0.0,0.0001,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Luxembourg,2026-12-16,0.0,0.0041,-0.14,NORMAL,-0.14,NORMAL,12.88,RED
-Daily,negativity,Madagascar,2026-12-16,0.0,0.0031,-0.11,NORMAL,-0.11,NORMAL,11.0,RED
-Daily,negativity,Malawi,2026-12-16,0.0,0.0014,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
-Daily,negativity,Malaysia,2026-12-16,0.0,0.0279,-0.33,NORMAL,0.85,NORMAL,1.82,NORMAL
-Daily,negativity,Maldives,2026-12-16,0.0,0.002,-0.14,NORMAL,-0.14,NORMAL,0.38,NORMAL
-Daily,negativity,Mali,2026-12-16,0.0,0.0016,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,negativity,Malta,2026-12-16,0.0,0.0002,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,negativity,Marshall Islands,2026-12-16,0.0,0.0003,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,negativity,Martinique,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Mauritania,2026-12-16,0.0,0.0013,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,negativity,Mauritius,2026-12-16,0.0,0.001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,negativity,Mexico,2026-12-16,0.1,0.0174,0.2,NORMAL,0.03,NORMAL,0.51,NORMAL
-Daily,negativity,Micronesia (Federated States of),2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Moldova,2026-12-16,0.0,0.0037,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,negativity,Monaco,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Mongolia,2026-12-16,0.0,0.011,-0.21,NORMAL,-0.21,NORMAL,4.68,YELLOW
-Daily,negativity,Montenegro,2026-12-16,0.0,0.0044,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,negativity,Morocco,2026-12-16,0.0,0.0107,-0.16,NORMAL,-0.16,NORMAL,0.0,NORMAL
-Daily,negativity,Mozambique,2026-12-16,0.0,0.003,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
-Daily,negativity,Myanmar (Burma),2026-12-16,0.1,0.0185,0.17,NORMAL,0.02,NORMAL,0.47,NORMAL
-Daily,negativity,Namibia,2026-12-16,0.0,0.0023,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,negativity,Nauru,2026-12-16,0.0,0.0014,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,negativity,Nepal,2026-12-16,0.0,0.0136,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
-Daily,negativity,Netherlands,2026-12-16,0.0,0.0186,-0.2,NORMAL,-0.2,NORMAL,0.0,NORMAL
-Daily,negativity,New Caledonia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,negativity,New Zealand,2026-12-16,0.0,0.0101,-0.15,NORMAL,-0.15,NORMAL,0.0,NORMAL
-Daily,negativity,Nicaragua,2026-12-16,0.0,0.001,-0.16,NORMAL,1.4,NORMAL,10.02,RED
-Daily,negativity,Niger,2026-12-16,0.0,0.0006,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,negativity,Nigeria,2026-12-16,0.0,0.0057,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,negativity,Niue,2026-12-16,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,negativity,North Korea,2026-12-16,0.0,0.0167,0.19,NORMAL,0.04,NORMAL,0.0,NORMAL
-Daily,negativity,North Macedonia,2026-12-16,0.0,0.0005,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,negativity,Northern Mariana Islands,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Norway,2026-12-16,0.0,0.0112,0.37,NORMAL,0.15,NORMAL,0.32,NORMAL
-Daily,negativity,Oman,2026-12-16,0.0,0.0063,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,negativity,Pakistan,2026-12-16,0.1,0.0371,0.23,NORMAL,0.02,NORMAL,0.0,NORMAL
-Daily,negativity,Palau,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Palestinian Territories,2026-12-16,0.0,0.0374,-0.22,NORMAL,-0.22,NORMAL,0.0,NORMAL
-Daily,negativity,Panama,2026-12-16,0.0,0.0064,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,negativity,Papua New Guinea,2026-12-16,0.0,0.0026,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
-Daily,negativity,Paraguay,2026-12-16,0.0,0.0035,-0.09,NORMAL,-0.09,NORMAL,1.98,NORMAL
-Daily,negativity,Peru,2026-12-16,0.0,0.0133,-0.27,NORMAL,-0.27,NORMAL,0.0,NORMAL
-Daily,negativity,Philippines,2026-12-16,0.0,0.053,-0.27,NORMAL,-0.27,NORMAL,0.0,NORMAL
-Daily,negativity,Poland,2026-12-16,0.0,0.0075,-0.12,NORMAL,-0.12,NORMAL,3.04,YELLOW
-Daily,negativity,Portugal,2026-12-16,0.0,0.0084,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
-Daily,negativity,Puerto Rico,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Qatar,2026-12-16,0.0,0.0094,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,negativity,Romania,2026-12-16,0.0,0.002,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,negativity,Russia,2026-12-16,0.0,0.0865,-0.18,NORMAL,-0.28,NORMAL,0.0,NORMAL
-Daily,negativity,Rwanda,2026-12-16,0.0,0.0037,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
-Daily,negativity,Réunion,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Samoa,2026-12-16,0.0,0.0002,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,negativity,San Marino,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Saudi Arabia,2026-12-16,0.0,0.0289,0.04,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,negativity,Senegal,2026-12-16,0.0,0.0049,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,negativity,Serbia,2026-12-16,0.0,0.0069,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,negativity,Seychelles,2026-12-16,0.0,0.0039,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,negativity,Sierra Leone,2026-12-16,0.0,0.0012,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
-Daily,negativity,Singapore,2026-12-16,0.0,0.0308,0.16,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Daily,negativity,Slovakia,2026-12-16,0.0,0.0058,-0.15,NORMAL,-0.15,NORMAL,0.0,NORMAL
-Daily,negativity,Slovenia,2026-12-16,0.0,0.0014,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
-Daily,negativity,Solomon Islands,2026-12-16,0.0,0.0017,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,negativity,Somalia,2026-12-16,0.0,0.0018,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,negativity,South Africa,2026-12-16,0.0,0.0165,-0.26,NORMAL,-0.26,NORMAL,0.0,NORMAL
-Daily,negativity,South Korea,2026-12-16,0.0,0.0651,-0.19,NORMAL,-0.26,NORMAL,0.0,NORMAL
-Daily,negativity,South Sudan,2026-12-16,0.0,0.0022,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,negativity,Spain,2026-12-16,0.1,0.033,0.0,NORMAL,-0.12,NORMAL,0.1,NORMAL
-Daily,negativity,Sri Lanka,2026-12-16,0.0,0.005,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,negativity,St. Helena,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,negativity,St. Kitts & Nevis,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,St. Lucia,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,negativity,St. Vincent & Grenadines,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Sudan,2026-12-16,0.0,0.0114,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,negativity,Suriname,2026-12-16,0.0,0.0004,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,negativity,Svalbard & Jan Mayen,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Sweden,2026-12-16,0.0,0.0083,-0.15,NORMAL,-0.15,NORMAL,0.0,NORMAL
-Daily,negativity,Switzerland,2026-12-16,0.0,0.0139,-0.18,NORMAL,-0.18,NORMAL,0.0,NORMAL
-Daily,negativity,Syria,2026-12-16,0.0,0.0049,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,negativity,São Tomé & Príncipe,2026-12-16,0.0,0.0003,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Daily,negativity,Taiwan,2026-12-16,0.0667,0.1299,0.23,NORMAL,0.04,NORMAL,0.05,NORMAL
-Daily,negativity,Tajikistan,2026-12-16,0.0,0.0065,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
-Daily,negativity,Tanzania,2026-12-16,0.0,0.0087,-0.23,NORMAL,-0.23,NORMAL,0.0,NORMAL
-Daily,negativity,Thailand,2026-12-16,0.1,0.0376,0.87,NORMAL,0.38,NORMAL,1.87,NORMAL
-Daily,negativity,Timor-Leste,2026-12-16,0.0,0.0008,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
-Daily,negativity,Togo,2026-12-16,0.0,0.0013,-0.14,NORMAL,-0.14,NORMAL,13.77,RED
-Daily,negativity,Tonga,2026-12-16,0.0,0.0008,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
-Daily,negativity,Trinidad & Tobago,2026-12-16,0.0,0.0001,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
-Daily,negativity,Tunisia,2026-12-16,0.0,0.0024,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Daily,negativity,Turkey,2026-12-16,0.0,0.0148,0.45,NORMAL,0.19,NORMAL,0.49,NORMAL
-Daily,negativity,Turkmenistan,2026-12-16,0.0,0.0028,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Daily,negativity,Tuvalu,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,UK,2026-12-16,0.1,0.0467,-0.1,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Daily,negativity,US,2026-12-16,0.125,0.1834,-0.39,NORMAL,-0.29,NORMAL,0.0,NORMAL
-Daily,negativity,Uganda,2026-12-16,0.0,0.0065,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
-Daily,negativity,Ukraine,2026-12-16,0.1,0.0169,0.18,NORMAL,0.26,NORMAL,0.41,NORMAL
-Daily,negativity,United Arab Emirates,2026-12-16,0.0,0.0237,-0.21,NORMAL,-0.21,NORMAL,0.0,NORMAL
-Daily,negativity,Uruguay,2026-12-16,0.0,0.0015,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Daily,negativity,Uzbekistan,2026-12-16,0.0,0.0147,-0.3,NORMAL,-0.3,NORMAL,0.0,NORMAL
-Daily,negativity,Vanuatu,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Vatican City,2026-12-16,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Venezuela,2026-12-16,0.0,0.0146,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Daily,negativity,Vietnam,2026-12-16,0.0,0.0218,-0.26,NORMAL,-0.26,NORMAL,0.0,NORMAL
-Daily,negativity,Western Sahara,2026-12-16,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Daily,negativity,Yemen,2026-12-16,0.0,0.013,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,negativity,Zambia,2026-12-16,0.0,0.0025,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
-Daily,negativity,Zimbabwe,2026-12-16,0.0,0.0038,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
+Daily,deepseek,Afghanistan,2026-12-17,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Albania,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Algeria,2026-12-17,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,deepseek,American Samoa,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Andorra,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Angola,2026-12-17,0.0,0.0,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,Antarctica,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Antigua & Barbuda,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Argentina,2026-12-17,0.0,0.0001,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,deepseek,Armenia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Aruba,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Australia,2026-12-17,0.0,0.0005,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,deepseek,Austria,2026-12-17,0.0,0.0001,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Daily,deepseek,Azerbaijan,2026-12-17,0.0,0.0001,-0.1,NORMAL,-0.1,NORMAL,4.26,YELLOW
+Daily,deepseek,Bahamas,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Bahrain,2026-12-17,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Bangladesh,2026-12-17,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,Barbados,2026-12-17,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,deepseek,Belarus,2026-12-17,0.0,0.0002,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
+Daily,deepseek,Belgium,2026-12-17,0.0,0.0,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,Belize,2026-12-17,0.0,0.0,-0.09,NORMAL,-0.09,NORMAL,1.4,NORMAL
+Daily,deepseek,Benin,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Bermuda,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Bhutan,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Bolivia,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,deepseek,Bosnia & Herzegovina,2026-12-17,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Botswana,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Brazil,2026-12-17,0.0,0.0005,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
+Daily,deepseek,British Virgin Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Brunei,2026-12-17,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,Bulgaria,2026-12-17,0.0,0.0001,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,deepseek,Burkina Faso,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Burundi,2026-12-17,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Cambodia,2026-12-17,0.0,0.0004,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,Cameroon,2026-12-17,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Canada,2026-12-17,0.0,0.0005,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,deepseek,Cape Verde,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Cayman Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Central African Republic,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Chad,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Chile,2026-12-17,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,China,2026-12-17,0.0,0.0,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,Colombia,2026-12-17,0.0,0.0003,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,Comoros,2026-12-17,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,deepseek,Congo - Brazzaville,2026-12-17,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Congo - Kinshasa,2026-12-17,0.0,0.0001,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,deepseek,Cook Islands,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Costa Rica,2026-12-17,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,deepseek,Croatia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Cuba,2026-12-17,0.0,0.0038,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,Curaçao,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Cyprus,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Czechia,2026-12-17,0.0,0.0001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Côte d’Ivoire,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Denmark,2026-12-17,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,Djibouti,2026-12-17,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Dominica,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Dominican Republic,2026-12-17,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Ecuador,2026-12-17,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Egypt,2026-12-17,0.0,0.001,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,El Salvador,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Equatorial Guinea,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Eritrea,2026-12-17,0.0,0.0001,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Estonia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Eswatini,2026-12-17,0.0,0.0004,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Ethiopia,2026-12-17,0.0,0.0001,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,deepseek,Faroe Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Fiji,2026-12-17,0.0,0.0002,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,deepseek,Finland,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,France,2026-12-17,0.0,0.0011,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,French Polynesia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Gabon,2026-12-17,0.0,0.0,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,Gambia,2026-12-17,0.0,0.0001,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Georgia,2026-12-17,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,deepseek,Germany,2026-12-17,0.0,0.0021,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,deepseek,Ghana,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Gibraltar,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Greece,2026-12-17,0.0,0.0002,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,deepseek,Greenland,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Grenada,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Guadeloupe,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Guam,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Guatemala,2026-12-17,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,deepseek,Guinea,2026-12-17,0.0,0.0002,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Guinea-Bissau,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Guyana,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Haiti,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Honduras,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Hungary,2026-12-17,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,Iceland,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,India,2026-12-17,0.0,0.0003,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,Indonesia,2026-12-17,0.0,0.0006,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,deepseek,Iran,2026-12-17,0.0,0.0016,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
+Daily,deepseek,Iraq,2026-12-17,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Ireland,2026-12-17,0.0,0.0002,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,Israel,2026-12-17,0.0,0.001,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,deepseek,Italy,2026-12-17,0.0,0.0004,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,deepseek,Jamaica,2026-12-17,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Japan,2026-12-17,0.0,0.0105,-0.4,NORMAL,-0.32,NORMAL,0.0,NORMAL
+Daily,deepseek,Jordan,2026-12-17,0.0,0.0001,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Kazakhstan,2026-12-17,0.0,0.0005,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,deepseek,Kenya,2026-12-17,0.0,0.0002,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,deepseek,Kiribati,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Kuwait,2026-12-17,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Kyrgyzstan,2026-12-17,0.0,0.0009,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,deepseek,Laos,2026-12-17,0.0,0.0006,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
+Daily,deepseek,Latvia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Lebanon,2026-12-17,0.0,0.0001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Lesotho,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,deepseek,Liberia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Libya,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,deepseek,Liechtenstein,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Lithuania,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Luxembourg,2026-12-17,0.0,0.0001,-0.11,NORMAL,-0.11,NORMAL,5.58,RED
+Daily,deepseek,Madagascar,2026-12-17,0.0,0.0001,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,Malawi,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,deepseek,Malaysia,2026-12-17,0.0,0.0013,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Maldives,2026-12-17,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Mali,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Malta,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Marshall Islands,2026-12-17,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,deepseek,Martinique,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Mauritania,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Mauritius,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,deepseek,Mexico,2026-12-17,0.0,0.0001,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,deepseek,Micronesia (Federated States of),2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Moldova,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Monaco,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Mongolia,2026-12-17,0.0,0.0001,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,deepseek,Montenegro,2026-12-17,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Morocco,2026-12-17,0.0,0.0001,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,deepseek,Mozambique,2026-12-17,0.0,0.0001,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,deepseek,Myanmar (Burma),2026-12-17,0.0,0.0002,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,Namibia,2026-12-17,0.0,0.0001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Nauru,2026-12-17,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Nepal,2026-12-17,0.0,0.0001,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,deepseek,Netherlands,2026-12-17,0.0,0.0001,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,New Caledonia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,New Zealand,2026-12-17,0.0,0.0002,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Daily,deepseek,Nicaragua,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Niger,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Nigeria,2026-12-17,0.0,0.0001,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Niue,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,North Korea,2026-12-17,0.0,0.0005,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,North Macedonia,2026-12-17,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Northern Mariana Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Norway,2026-12-17,0.0,0.0001,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,Oman,2026-12-17,0.0,0.0003,-0.11,NORMAL,-0.11,NORMAL,3.86,YELLOW
+Daily,deepseek,Pakistan,2026-12-17,0.0,0.0008,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,deepseek,Palau,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Palestinian Territories,2026-12-17,0.0,0.0003,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,deepseek,Panama,2026-12-17,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Papua New Guinea,2026-12-17,0.0,0.0001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Paraguay,2026-12-17,0.0,0.0,-0.09,NORMAL,-0.09,NORMAL,1.4,NORMAL
+Daily,deepseek,Peru,2026-12-17,0.0,0.0002,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
+Daily,deepseek,Philippines,2026-12-17,0.0,0.0042,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,deepseek,Poland,2026-12-17,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,deepseek,Portugal,2026-12-17,0.0,0.0001,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,Puerto Rico,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Qatar,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,deepseek,Romania,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,deepseek,Russia,2026-12-17,0.0,0.002,0.59,NORMAL,0.28,NORMAL,0.06,NORMAL
+Daily,deepseek,Rwanda,2026-12-17,0.0,0.0,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,Réunion,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Samoa,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,San Marino,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Saudi Arabia,2026-12-17,0.0,0.0004,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,deepseek,Senegal,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,deepseek,Serbia,2026-12-17,0.0,0.0003,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,Seychelles,2026-12-17,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Sierra Leone,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Singapore,2026-12-17,0.0,0.0005,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Daily,deepseek,Slovakia,2026-12-17,0.0,0.0,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,deepseek,Slovenia,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Solomon Islands,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Somalia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,South Africa,2026-12-17,0.0,0.0005,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,deepseek,South Korea,2026-12-17,0.0,0.001,-0.18,NORMAL,-0.18,NORMAL,0.0,NORMAL
+Daily,deepseek,South Sudan,2026-12-17,0.0,0.0001,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,Spain,2026-12-17,0.0,0.0002,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,deepseek,Sri Lanka,2026-12-17,0.0,0.0001,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,deepseek,St. Helena,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,St. Kitts & Nevis,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,St. Lucia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,St. Vincent & Grenadines,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Sudan,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Suriname,2026-12-17,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,deepseek,Svalbard & Jan Mayen,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Sweden,2026-12-17,0.0,0.0,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,Switzerland,2026-12-17,0.0,0.0002,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,deepseek,Syria,2026-12-17,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,São Tomé & Príncipe,2026-12-17,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Taiwan,2026-12-17,0.0,0.0115,-0.37,NORMAL,-0.35,NORMAL,0.0,NORMAL
+Daily,deepseek,Tajikistan,2026-12-17,0.0,0.0003,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,Tanzania,2026-12-17,0.0,0.0001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Thailand,2026-12-17,0.0,0.0015,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Timor-Leste,2026-12-17,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,deepseek,Togo,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Tonga,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Trinidad & Tobago,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Tunisia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Turkey,2026-12-17,0.0,0.0004,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Turkmenistan,2026-12-17,0.0,0.0001,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,deepseek,Tuvalu,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,UK,2026-12-17,0.0,0.0006,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,deepseek,US,2026-12-17,0.0,0.0081,-0.13,NORMAL,-0.17,NORMAL,0.0,NORMAL
+Daily,deepseek,Uganda,2026-12-17,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,Ukraine,2026-12-17,0.0,0.0002,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,deepseek,United Arab Emirates,2026-12-17,0.0,0.0003,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,Uruguay,2026-12-17,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,deepseek,Uzbekistan,2026-12-17,0.0,0.0002,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
+Daily,deepseek,Vanuatu,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Vatican City,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Venezuela,2026-12-17,0.0,0.0002,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Vietnam,2026-12-17,0.0,0.0012,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,deepseek,Western Sahara,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Yemen,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,deepseek,Zambia,2026-12-17,0.0,0.0001,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,deepseek,Zimbabwe,2026-12-17,0.0,0.0001,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,lexicon,Afghanistan,2026-12-17,0.0,0.0,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,lexicon,Albania,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Algeria,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,American Samoa,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Andorra,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Angola,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Antarctica,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Antigua & Barbuda,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Argentina,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Armenia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Aruba,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Australia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Austria,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Azerbaijan,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Bahamas,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Bahrain,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,lexicon,Bangladesh,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Barbados,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Belarus,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Belgium,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Belize,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Benin,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Bermuda,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Bhutan,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Bolivia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Bosnia & Herzegovina,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Botswana,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Brazil,2026-12-17,0.0,0.0,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,lexicon,British Virgin Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Brunei,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Bulgaria,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Burkina Faso,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Burundi,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Cambodia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Cameroon,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Canada,2026-12-17,0.0,0.0,-0.07,NORMAL,0.48,NORMAL,0.48,NORMAL
+Daily,lexicon,Cape Verde,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Cayman Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Central African Republic,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Chad,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Chile,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,China,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Colombia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Comoros,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Congo - Brazzaville,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Congo - Kinshasa,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Cook Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Costa Rica,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Croatia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Cuba,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Curaçao,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Cyprus,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Czechia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Côte d’Ivoire,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Denmark,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Djibouti,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Dominica,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Dominican Republic,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Ecuador,2026-12-17,0.0,0.0,-0.1,NORMAL,3.62,RED,16.39,RED
+Daily,lexicon,Egypt,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,lexicon,El Salvador,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Equatorial Guinea,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Eritrea,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Estonia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Eswatini,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,lexicon,Ethiopia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Faroe Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Fiji,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,lexicon,Finland,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,France,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,lexicon,French Polynesia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Gabon,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Gambia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Georgia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Germany,2026-12-17,0.0,0.0,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,lexicon,Ghana,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Gibraltar,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Greece,2026-12-17,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,lexicon,Greenland,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,lexicon,Grenada,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Guadeloupe,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Guam,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Guatemala,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Guinea,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Guinea-Bissau,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Guyana,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Haiti,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Honduras,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Hungary,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Iceland,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,India,2026-12-17,0.0,0.0,-0.06,NORMAL,0.99,NORMAL,2.98,NORMAL
+Daily,lexicon,Indonesia,2026-12-17,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,lexicon,Iran,2026-12-17,0.0,0.0,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
+Daily,lexicon,Iraq,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,lexicon,Ireland,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Israel,2026-12-17,0.0,0.0,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,lexicon,Italy,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Jamaica,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Japan,2026-12-17,0.0,0.0001,-0.15,NORMAL,-0.15,NORMAL,0.0,NORMAL
+Daily,lexicon,Jordan,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Kazakhstan,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Kenya,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Kiribati,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Kuwait,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Kyrgyzstan,2026-12-17,0.0,0.0,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,lexicon,Laos,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Latvia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Lebanon,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Lesotho,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Liberia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Libya,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Liechtenstein,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Lithuania,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Luxembourg,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Madagascar,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Malawi,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Malaysia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Maldives,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Mali,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Malta,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Marshall Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Martinique,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Mauritania,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Mauritius,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Mexico,2026-12-17,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,lexicon,Micronesia (Federated States of),2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Moldova,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Monaco,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Mongolia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Montenegro,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Morocco,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Mozambique,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Myanmar (Burma),2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,lexicon,Namibia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Nauru,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,lexicon,Nepal,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,lexicon,Netherlands,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,New Caledonia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,New Zealand,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Nicaragua,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Niger,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Nigeria,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Niue,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,North Korea,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,lexicon,North Macedonia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Northern Mariana Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Norway,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,lexicon,Oman,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,lexicon,Pakistan,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,lexicon,Palau,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Palestinian Territories,2026-12-17,0.0,0.0,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,lexicon,Panama,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,lexicon,Papua New Guinea,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Paraguay,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Peru,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Philippines,2026-12-17,0.0,0.0,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Daily,lexicon,Poland,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Portugal,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Puerto Rico,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Qatar,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,lexicon,Romania,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Russia,2026-12-17,0.0,0.0001,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,lexicon,Rwanda,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Réunion,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Samoa,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,San Marino,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Saudi Arabia,2026-12-17,0.0,0.0,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,lexicon,Senegal,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Serbia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Seychelles,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Sierra Leone,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Singapore,2026-12-17,0.0,0.0,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,lexicon,Slovakia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Slovenia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Solomon Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Somalia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,South Africa,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,South Korea,2026-12-17,0.0,0.0,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,lexicon,South Sudan,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Spain,2026-12-17,0.0,0.0,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,lexicon,Sri Lanka,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,St. Helena,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,St. Kitts & Nevis,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,St. Lucia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,St. Vincent & Grenadines,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Sudan,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Suriname,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Svalbard & Jan Mayen,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Sweden,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Switzerland,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Syria,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,São Tomé & Príncipe,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Taiwan,2026-12-17,0.0,0.0001,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
+Daily,lexicon,Tajikistan,2026-12-17,0.0,0.0,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,lexicon,Tanzania,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Thailand,2026-12-17,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,lexicon,Timor-Leste,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Togo,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Tonga,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Trinidad & Tobago,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Tunisia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Turkey,2026-12-17,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,lexicon,Turkmenistan,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Tuvalu,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,UK,2026-12-17,0.0,0.0,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,lexicon,US,2026-12-17,0.0,0.0001,-0.13,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,lexicon,Uganda,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Ukraine,2026-12-17,0.0,0.0,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,lexicon,United Arab Emirates,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,lexicon,Uruguay,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Uzbekistan,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Vanuatu,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Vatican City,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Venezuela,2026-12-17,0.0,0.0,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,lexicon,Vietnam,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,lexicon,Western Sahara,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Yemen,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Zambia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lexicon,Zimbabwe,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lss,Afghanistan,2026-12-17,0.0,-0.0013,0.22,NORMAL,0.22,NORMAL,0.0,NORMAL
+Daily,lss,Albania,2026-12-17,0.0,-0.0017,1.06,NORMAL,1.06,NORMAL,0.0,NORMAL
+Daily,lss,Algeria,2026-12-17,0.0,-0.0041,-0.25,NORMAL,0.15,NORMAL,0.0,NORMAL
+Daily,lss,American Samoa,2026-12-17,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Andorra,2026-12-17,0.0,-0.0002,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Angola,2026-12-17,0.0,-0.0022,0.84,NORMAL,0.84,NORMAL,0.0,NORMAL
+Daily,lss,Antarctica,2026-12-17,0.0,-0.0001,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Antigua & Barbuda,2026-12-17,0.0,-0.0009,3.55,RED,3.55,RED,0.0,NORMAL
+Daily,lss,Argentina,2026-12-17,0.0,-0.0077,1.21,NORMAL,1.21,NORMAL,0.0,NORMAL
+Daily,lss,Armenia,2026-12-17,0.0,-0.002,0.79,NORMAL,0.79,NORMAL,0.0,NORMAL
+Daily,lss,Aruba,2026-12-17,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Australia,2026-12-17,0.0,-0.0229,1.99,NORMAL,1.99,NORMAL,0.0,NORMAL
+Daily,lss,Austria,2026-12-17,0.0,-0.0084,1.31,NORMAL,1.31,NORMAL,0.0,NORMAL
+Daily,lss,Azerbaijan,2026-12-17,0.0,-0.0049,1.18,NORMAL,1.18,NORMAL,0.0,NORMAL
+Daily,lss,Bahamas,2026-12-17,0.0,-0.0002,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Bahrain,2026-12-17,0.0,-0.0013,0.5,NORMAL,0.5,NORMAL,0.0,NORMAL
+Daily,lss,Bangladesh,2026-12-17,0.0,-0.0082,1.07,NORMAL,1.07,NORMAL,0.0,NORMAL
+Daily,lss,Barbados,2026-12-17,0.0,-0.0006,0.39,NORMAL,0.39,NORMAL,0.0,NORMAL
+Daily,lss,Belarus,2026-12-17,0.0,-0.0096,2.58,YELLOW,2.58,YELLOW,0.0,NORMAL
+Daily,lss,Belgium,2026-12-17,0.0,-0.0121,1.69,NORMAL,1.69,NORMAL,1.3,NORMAL
+Daily,lss,Belize,2026-12-17,0.0,0.0002,-0.09,NORMAL,-0.09,NORMAL,1.42,NORMAL
+Daily,lss,Benin,2026-12-17,0.0,-0.0027,1.32,NORMAL,1.32,NORMAL,0.0,NORMAL
+Daily,lss,Bermuda,2026-12-17,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Bhutan,2026-12-17,0.0,-0.0001,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Bolivia,2026-12-17,0.0,-0.0029,0.02,NORMAL,0.02,NORMAL,0.0,NORMAL
+Daily,lss,Bosnia & Herzegovina,2026-12-17,0.0,-0.0021,0.73,NORMAL,0.73,NORMAL,0.0,NORMAL
+Daily,lss,Botswana,2026-12-17,0.0,-0.0025,0.89,NORMAL,0.89,NORMAL,0.0,NORMAL
+Daily,lss,Brazil,2026-12-17,-0.0146,-0.0248,1.76,NORMAL,1.94,NORMAL,0.0,NORMAL
+Daily,lss,British Virgin Islands,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lss,Brunei,2026-12-17,0.0,-0.0053,0.93,NORMAL,0.93,NORMAL,0.0,NORMAL
+Daily,lss,Bulgaria,2026-12-17,0.0,-0.0052,1.48,NORMAL,1.48,NORMAL,0.0,NORMAL
+Daily,lss,Burkina Faso,2026-12-17,0.0,-0.0011,1.0,NORMAL,1.0,NORMAL,0.0,NORMAL
+Daily,lss,Burundi,2026-12-17,0.0,-0.0017,1.17,NORMAL,1.17,NORMAL,0.0,NORMAL
+Daily,lss,Cambodia,2026-12-17,0.0,-0.0317,2.7,YELLOW,2.82,YELLOW,0.0,NORMAL
+Daily,lss,Cameroon,2026-12-17,0.0,-0.0026,0.67,NORMAL,0.67,NORMAL,0.0,NORMAL
+Daily,lss,Canada,2026-12-17,0.0,-0.0171,1.49,NORMAL,1.27,NORMAL,0.0,NORMAL
+Daily,lss,Cape Verde,2026-12-17,0.0,-0.0009,0.17,NORMAL,0.17,NORMAL,0.0,NORMAL
+Daily,lss,Cayman Islands,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lss,Central African Republic,2026-12-17,0.0,-0.0003,0.23,NORMAL,0.23,NORMAL,0.0,NORMAL
+Daily,lss,Chad,2026-12-17,0.0,-0.0004,0.87,NORMAL,0.87,NORMAL,0.0,NORMAL
+Daily,lss,Chile,2026-12-17,0.0,-0.0113,0.05,NORMAL,0.59,NORMAL,0.0,NORMAL
+Daily,lss,China,2026-12-17,0.0,0.0015,-0.66,NORMAL,-0.66,NORMAL,0.0,NORMAL
+Daily,lss,Colombia,2026-12-17,0.0,-0.009,2.06,YELLOW,2.06,YELLOW,0.0,NORMAL
+Daily,lss,Comoros,2026-12-17,0.0,-0.0017,0.02,NORMAL,0.02,NORMAL,0.0,NORMAL
+Daily,lss,Congo - Brazzaville,2026-12-17,0.0,-0.002,0.65,NORMAL,0.65,NORMAL,0.0,NORMAL
+Daily,lss,Congo - Kinshasa,2026-12-17,0.0,-0.0007,0.13,NORMAL,0.13,NORMAL,0.0,NORMAL
+Daily,lss,Cook Islands,2026-12-17,0.0,-0.0007,0.47,NORMAL,0.47,NORMAL,0.0,NORMAL
+Daily,lss,Costa Rica,2026-12-17,0.0,-0.0003,0.11,NORMAL,0.11,NORMAL,0.0,NORMAL
+Daily,lss,Croatia,2026-12-17,0.0,-0.0018,0.68,NORMAL,0.68,NORMAL,0.0,NORMAL
+Daily,lss,Cuba,2026-12-17,0.0,-0.0088,1.05,NORMAL,1.05,NORMAL,0.0,NORMAL
+Daily,lss,Curaçao,2026-12-17,0.0,-0.0001,0.07,NORMAL,0.07,NORMAL,0.0,NORMAL
+Daily,lss,Cyprus,2026-12-17,0.0,-0.0028,-3.08,NORMAL,-3.59,NORMAL,0.0,NORMAL
+Daily,lss,Czechia,2026-12-17,0.0,-0.0027,0.68,NORMAL,0.68,NORMAL,0.0,NORMAL
+Daily,lss,Côte d’Ivoire,2026-12-17,0.0,-0.0049,1.8,NORMAL,1.8,NORMAL,0.0,NORMAL
+Daily,lss,Denmark,2026-12-17,0.0,-0.007,0.86,NORMAL,0.86,NORMAL,0.0,NORMAL
+Daily,lss,Djibouti,2026-12-17,0.0,-0.0037,0.87,NORMAL,0.87,NORMAL,0.0,NORMAL
+Daily,lss,Dominica,2026-12-17,0.0,-0.002,2.18,YELLOW,2.18,YELLOW,0.0,NORMAL
+Daily,lss,Dominican Republic,2026-12-17,0.0,-0.0015,1.32,NORMAL,1.32,NORMAL,0.0,NORMAL
+Daily,lss,Ecuador,2026-12-17,0.0,-0.0038,1.07,NORMAL,0.39,NORMAL,1.6,NORMAL
+Daily,lss,Egypt,2026-12-17,0.0,-0.0268,2.1,YELLOW,2.13,YELLOW,0.0,NORMAL
+Daily,lss,El Salvador,2026-12-17,0.0,-0.0002,0.13,NORMAL,0.13,NORMAL,0.0,NORMAL
+Daily,lss,Equatorial Guinea,2026-12-17,0.0,-0.0012,4.62,RED,4.62,RED,0.0,NORMAL
+Daily,lss,Eritrea,2026-12-17,0.0,-0.001,0.32,NORMAL,0.32,NORMAL,0.0,NORMAL
+Daily,lss,Estonia,2026-12-17,0.0,-0.0001,0.05,NORMAL,0.05,NORMAL,0.0,NORMAL
+Daily,lss,Eswatini,2026-12-17,0.0,0.0003,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,lss,Ethiopia,2026-12-17,0.0,-0.0094,1.37,NORMAL,1.37,NORMAL,0.0,NORMAL
+Daily,lss,Faroe Islands,2026-12-17,0.0,-0.0,0.02,NORMAL,0.02,NORMAL,0.0,NORMAL
+Daily,lss,Fiji,2026-12-17,0.0,-0.0028,0.88,NORMAL,0.88,NORMAL,0.0,NORMAL
+Daily,lss,Finland,2026-12-17,0.0,-0.0015,0.43,NORMAL,0.43,NORMAL,0.0,NORMAL
+Daily,lss,France,2026-12-17,-0.0284,-0.0655,3.79,RED,4.05,RED,0.0,NORMAL
+Daily,lss,French Polynesia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lss,Gabon,2026-12-17,0.0,-0.002,0.47,NORMAL,0.47,NORMAL,0.0,NORMAL
+Daily,lss,Gambia,2026-12-17,0.0,-0.0033,-0.58,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,lss,Georgia,2026-12-17,0.0,-0.0037,0.86,NORMAL,0.86,NORMAL,0.0,NORMAL
+Daily,lss,Germany,2026-12-17,0.0,-0.0621,4.46,RED,3.84,RED,1.46,NORMAL
+Daily,lss,Ghana,2026-12-17,0.0,-0.0057,1.35,NORMAL,1.35,NORMAL,0.0,NORMAL
+Daily,lss,Gibraltar,2026-12-17,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Greece,2026-12-17,0.0,-0.0136,1.68,NORMAL,1.68,NORMAL,0.0,NORMAL
+Daily,lss,Greenland,2026-12-17,0.0,0.0004,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,lss,Grenada,2026-12-17,0.0,-0.0008,1.43,NORMAL,1.43,NORMAL,0.0,NORMAL
+Daily,lss,Guadeloupe,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Guam,2026-12-17,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Guatemala,2026-12-17,0.0,0.0001,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lss,Guinea,2026-12-17,-0.0366,-0.0035,-1.64,NORMAL,-0.72,NORMAL,0.0,NORMAL
+Daily,lss,Guinea-Bissau,2026-12-17,0.0,-0.0005,0.28,NORMAL,0.28,NORMAL,0.0,NORMAL
+Daily,lss,Guyana,2026-12-17,0.0,-0.0027,0.67,NORMAL,0.67,NORMAL,0.0,NORMAL
+Daily,lss,Haiti,2026-12-17,0.0,0.0002,-0.23,NORMAL,-0.23,NORMAL,0.0,NORMAL
+Daily,lss,Honduras,2026-12-17,0.0,-0.0011,0.64,NORMAL,0.64,NORMAL,0.0,NORMAL
+Daily,lss,Hungary,2026-12-17,0.0,-0.0147,1.76,NORMAL,1.76,NORMAL,0.0,NORMAL
+Daily,lss,Iceland,2026-12-17,0.0,-0.0012,0.55,NORMAL,0.55,NORMAL,0.0,NORMAL
+Daily,lss,India,2026-12-17,0.0,-0.0091,1.36,NORMAL,1.0,NORMAL,0.0,NORMAL
+Daily,lss,Indonesia,2026-12-17,0.0,-0.0271,2.06,YELLOW,2.12,YELLOW,0.0,NORMAL
+Daily,lss,Iran,2026-12-17,0.0,0.0014,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,lss,Iraq,2026-12-17,0.0,-0.0086,1.19,NORMAL,1.19,NORMAL,0.0,NORMAL
+Daily,lss,Ireland,2026-12-17,0.0,-0.0021,0.76,NORMAL,0.76,NORMAL,0.0,NORMAL
+Daily,lss,Israel,2026-12-17,0.0,0.0138,-1.28,NORMAL,-1.28,NORMAL,0.0,NORMAL
+Daily,lss,Italy,2026-12-17,0.0,-0.0349,1.75,NORMAL,2.06,YELLOW,0.0,NORMAL
+Daily,lss,Jamaica,2026-12-17,0.0,-0.001,0.33,NORMAL,0.33,NORMAL,0.0,NORMAL
+Daily,lss,Japan,2026-12-17,-0.0163,-0.0202,0.69,NORMAL,0.25,NORMAL,0.0,NORMAL
+Daily,lss,Jordan,2026-12-17,0.0,-0.0033,0.63,NORMAL,0.63,NORMAL,0.0,NORMAL
+Daily,lss,Kazakhstan,2026-12-17,-0.0128,-0.0483,4.01,RED,4.17,RED,0.0,NORMAL
+Daily,lss,Kenya,2026-12-17,0.0,-0.0113,1.32,NORMAL,1.32,NORMAL,0.0,NORMAL
+Daily,lss,Kiribati,2026-12-17,0.0,-0.001,0.01,NORMAL,0.01,NORMAL,0.0,NORMAL
+Daily,lss,Kuwait,2026-12-17,0.0,-0.0049,0.92,NORMAL,0.92,NORMAL,0.0,NORMAL
+Daily,lss,Kyrgyzstan,2026-12-17,0.0,-0.0308,3.64,RED,3.64,RED,0.0,NORMAL
+Daily,lss,Laos,2026-12-17,-0.0104,-0.0305,2.25,YELLOW,2.37,YELLOW,0.0,NORMAL
+Daily,lss,Latvia,2026-12-17,0.0,-0.0013,0.72,NORMAL,0.72,NORMAL,0.0,NORMAL
+Daily,lss,Lebanon,2026-12-17,0.0,-0.0025,0.51,NORMAL,0.51,NORMAL,0.0,NORMAL
+Daily,lss,Lesotho,2026-12-17,0.0,-0.0006,0.19,NORMAL,0.19,NORMAL,0.0,NORMAL
+Daily,lss,Liberia,2026-12-17,0.0,-0.0009,1.31,NORMAL,1.31,NORMAL,0.0,NORMAL
+Daily,lss,Libya,2026-12-17,0.0,0.0001,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
+Daily,lss,Liechtenstein,2026-12-17,0.0,-0.001,0.01,NORMAL,0.01,NORMAL,0.0,NORMAL
+Daily,lss,Lithuania,2026-12-17,0.0,-0.0007,0.65,NORMAL,0.65,NORMAL,0.0,NORMAL
+Daily,lss,Luxembourg,2026-12-17,0.0,-0.0025,0.93,NORMAL,0.93,NORMAL,0.0,NORMAL
+Daily,lss,Madagascar,2026-12-17,0.0,-0.0041,1.21,NORMAL,1.21,NORMAL,0.0,NORMAL
+Daily,lss,Malawi,2026-12-17,0.0,-0.0012,0.28,NORMAL,0.28,NORMAL,0.0,NORMAL
+Daily,lss,Malaysia,2026-12-17,0.0,-0.0373,2.81,YELLOW,3.14,RED,0.0,NORMAL
+Daily,lss,Maldives,2026-12-17,0.0,-0.0068,1.77,NORMAL,1.77,NORMAL,0.0,NORMAL
+Daily,lss,Mali,2026-12-17,0.0,-0.0005,0.16,NORMAL,0.16,NORMAL,0.0,NORMAL
+Daily,lss,Malta,2026-12-17,0.0,-0.0005,0.34,NORMAL,0.34,NORMAL,0.0,NORMAL
+Daily,lss,Marshall Islands,2026-12-17,0.0,0.0001,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
+Daily,lss,Martinique,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Mauritania,2026-12-17,0.0,-0.0037,2.1,YELLOW,2.1,YELLOW,0.0,NORMAL
+Daily,lss,Mauritius,2026-12-17,0.0,-0.001,0.38,NORMAL,0.38,NORMAL,0.0,NORMAL
+Daily,lss,Mexico,2026-12-17,0.0094,-0.0105,1.32,NORMAL,1.2,NORMAL,0.72,NORMAL
+Daily,lss,Micronesia (Federated States of),2026-12-17,0.0,-0.0007,0.01,NORMAL,0.01,NORMAL,0.0,NORMAL
+Daily,lss,Moldova,2026-12-17,0.0,-0.0005,0.32,NORMAL,0.32,NORMAL,0.0,NORMAL
+Daily,lss,Monaco,2026-12-17,0.0,-0.0004,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Mongolia,2026-12-17,0.0,-0.0218,3.61,RED,3.61,RED,0.0,NORMAL
+Daily,lss,Montenegro,2026-12-17,0.0,-0.0009,0.2,NORMAL,0.2,NORMAL,0.0,NORMAL
+Daily,lss,Morocco,2026-12-17,0.0,-0.0085,1.11,NORMAL,1.11,NORMAL,0.0,NORMAL
+Daily,lss,Mozambique,2026-12-17,0.0,-0.0037,0.64,NORMAL,0.64,NORMAL,0.0,NORMAL
+Daily,lss,Myanmar (Burma),2026-12-17,-0.0104,-0.0096,1.4,NORMAL,1.5,NORMAL,0.0,NORMAL
+Daily,lss,Namibia,2026-12-17,0.0,-0.0052,1.12,NORMAL,1.12,NORMAL,0.0,NORMAL
+Daily,lss,Nauru,2026-12-17,0.0,-0.0009,0.7,NORMAL,0.7,NORMAL,0.0,NORMAL
+Daily,lss,Nepal,2026-12-17,0.0,-0.0155,2.13,YELLOW,2.13,YELLOW,0.0,NORMAL
+Daily,lss,Netherlands,2026-12-17,-0.0017,-0.0104,1.51,NORMAL,1.54,NORMAL,0.0,NORMAL
+Daily,lss,New Caledonia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,New Zealand,2026-12-17,0.0,-0.0183,2.06,YELLOW,2.06,YELLOW,0.0,NORMAL
+Daily,lss,Nicaragua,2026-12-17,0.0,-0.0013,0.82,NORMAL,0.82,NORMAL,0.0,NORMAL
+Daily,lss,Niger,2026-12-17,0.0,-0.0002,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Nigeria,2026-12-17,0.0,-0.0058,1.19,NORMAL,1.19,NORMAL,0.0,NORMAL
+Daily,lss,Niue,2026-12-17,0.0,-0.0001,0.01,NORMAL,0.01,NORMAL,0.0,NORMAL
+Daily,lss,North Korea,2026-12-17,-0.0163,-0.0238,1.75,NORMAL,1.44,NORMAL,0.0,NORMAL
+Daily,lss,North Macedonia,2026-12-17,0.0,-0.0011,0.35,NORMAL,0.35,NORMAL,0.0,NORMAL
+Daily,lss,Northern Mariana Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Norway,2026-12-17,0.0,-0.0018,-1.75,NORMAL,-0.89,NORMAL,0.0,NORMAL
+Daily,lss,Oman,2026-12-17,0.0,-0.0026,0.45,NORMAL,0.45,NORMAL,0.0,NORMAL
+Daily,lss,Pakistan,2026-12-17,0.0,-0.0285,1.3,NORMAL,1.4,NORMAL,0.0,NORMAL
+Daily,lss,Palau,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lss,Palestinian Territories,2026-12-17,0.0,0.0066,-1.03,NORMAL,-1.03,NORMAL,0.0,NORMAL
+Daily,lss,Panama,2026-12-17,0.0,-0.0016,0.4,NORMAL,0.4,NORMAL,0.0,NORMAL
+Daily,lss,Papua New Guinea,2026-12-17,0.0,-0.0042,0.75,NORMAL,0.75,NORMAL,0.0,NORMAL
+Daily,lss,Paraguay,2026-12-17,0.0,-0.0,0.01,NORMAL,0.01,NORMAL,1.42,NORMAL
+Daily,lss,Peru,2026-12-17,0.0,-0.0234,2.39,YELLOW,2.39,YELLOW,0.0,NORMAL
+Daily,lss,Philippines,2026-12-17,0.0,0.0078,-0.7,NORMAL,-0.7,NORMAL,0.0,NORMAL
+Daily,lss,Poland,2026-12-17,0.0,-0.0097,1.8,NORMAL,1.8,NORMAL,0.0,NORMAL
+Daily,lss,Portugal,2026-12-17,-0.0017,-0.0071,1.11,NORMAL,1.15,NORMAL,0.0,NORMAL
+Daily,lss,Puerto Rico,2026-12-17,0.0,-0.0001,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Qatar,2026-12-17,0.0,-0.0044,0.97,NORMAL,0.97,NORMAL,0.0,NORMAL
+Daily,lss,Romania,2026-12-17,0.0,-0.0044,1.31,NORMAL,1.31,NORMAL,0.0,NORMAL
+Daily,lss,Russia,2026-12-17,0.0,-0.0532,2.79,YELLOW,2.55,YELLOW,0.0,NORMAL
+Daily,lss,Rwanda,2026-12-17,-0.0095,-0.005,0.57,NORMAL,0.39,NORMAL,0.0,NORMAL
+Daily,lss,Réunion,2026-12-17,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Samoa,2026-12-17,0.0,-0.0019,0.02,NORMAL,0.02,NORMAL,0.0,NORMAL
+Daily,lss,San Marino,2026-12-17,0.0,-0.0002,0.36,NORMAL,0.36,NORMAL,0.0,NORMAL
+Daily,lss,Saudi Arabia,2026-12-17,0.0094,-0.0144,1.46,NORMAL,1.41,NORMAL,0.47,NORMAL
+Daily,lss,Senegal,2026-12-17,0.0,-0.0027,0.55,NORMAL,0.55,NORMAL,0.0,NORMAL
+Daily,lss,Serbia,2026-12-17,0.0075,-0.0174,2.56,YELLOW,2.43,YELLOW,0.7,NORMAL
+Daily,lss,Seychelles,2026-12-17,0.0,-0.0031,0.84,NORMAL,0.84,NORMAL,0.0,NORMAL
+Daily,lss,Sierra Leone,2026-12-17,0.0,-0.0026,1.09,NORMAL,1.09,NORMAL,0.0,NORMAL
+Daily,lss,Singapore,2026-12-17,0.0,-0.027,1.73,NORMAL,1.52,NORMAL,0.0,NORMAL
+Daily,lss,Slovakia,2026-12-17,0.0,-0.0032,1.02,NORMAL,1.02,NORMAL,0.0,NORMAL
+Daily,lss,Slovenia,2026-12-17,0.0,-0.0007,0.3,NORMAL,0.3,NORMAL,0.0,NORMAL
+Daily,lss,Solomon Islands,2026-12-17,0.0,-0.001,1.12,NORMAL,1.12,NORMAL,0.0,NORMAL
+Daily,lss,Somalia,2026-12-17,0.0,-0.0006,0.26,NORMAL,0.26,NORMAL,0.0,NORMAL
+Daily,lss,South Africa,2026-12-17,0.0,-0.0165,1.94,NORMAL,1.94,NORMAL,0.0,NORMAL
+Daily,lss,South Korea,2026-12-17,-0.0069,-0.0339,2.22,YELLOW,2.14,YELLOW,0.0,NORMAL
+Daily,lss,South Sudan,2026-12-17,0.0,-0.0029,0.68,NORMAL,0.68,NORMAL,0.0,NORMAL
+Daily,lss,Spain,2026-12-17,-0.0017,-0.0283,2.15,YELLOW,2.22,YELLOW,0.0,NORMAL
+Daily,lss,Sri Lanka,2026-12-17,0.0,-0.0117,1.42,NORMAL,1.42,NORMAL,0.0,NORMAL
+Daily,lss,St. Helena,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,St. Kitts & Nevis,2026-12-17,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,St. Lucia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,St. Vincent & Grenadines,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,lss,Sudan,2026-12-17,0.0,0.0002,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,lss,Suriname,2026-12-17,0.0,-0.001,0.32,NORMAL,0.32,NORMAL,0.0,NORMAL
+Daily,lss,Svalbard & Jan Mayen,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Sweden,2026-12-17,0.0,-0.0051,1.73,NORMAL,1.73,NORMAL,0.0,NORMAL
+Daily,lss,Switzerland,2026-12-17,0.0,-0.0097,1.32,NORMAL,1.32,NORMAL,0.0,NORMAL
+Daily,lss,Syria,2026-12-17,0.0,0.0004,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,lss,São Tomé & Príncipe,2026-12-17,0.0,-0.0004,0.16,NORMAL,0.16,NORMAL,0.0,NORMAL
+Daily,lss,Taiwan,2026-12-17,-0.0234,0.0288,-1.85,NORMAL,-2.11,NORMAL,0.0,NORMAL
+Daily,lss,Tajikistan,2026-12-17,0.0,-0.0235,4.2,RED,4.2,RED,0.0,NORMAL
+Daily,lss,Tanzania,2026-12-17,0.0,-0.014,1.79,NORMAL,1.79,NORMAL,0.0,NORMAL
+Daily,lss,Thailand,2026-12-17,-0.0206,-0.0509,3.13,RED,3.48,RED,0.0,NORMAL
+Daily,lss,Timor-Leste,2026-12-17,0.0,-0.0039,2.02,YELLOW,2.02,YELLOW,0.0,NORMAL
+Daily,lss,Togo,2026-12-17,0.0,-0.0015,0.61,NORMAL,0.61,NORMAL,0.0,NORMAL
+Daily,lss,Tonga,2026-12-17,0.0,-0.0017,0.87,NORMAL,0.87,NORMAL,0.0,NORMAL
+Daily,lss,Trinidad & Tobago,2026-12-17,0.0,-0.0005,0.29,NORMAL,0.29,NORMAL,0.0,NORMAL
+Daily,lss,Tunisia,2026-12-17,0.0,-0.0044,1.02,NORMAL,1.02,NORMAL,0.0,NORMAL
+Daily,lss,Turkey,2026-12-17,0.0,-0.0101,1.23,NORMAL,1.27,NORMAL,0.0,NORMAL
+Daily,lss,Turkmenistan,2026-12-17,0.0,-0.0152,2.51,YELLOW,2.51,YELLOW,0.0,NORMAL
+Daily,lss,Tuvalu,2026-12-17,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,UK,2026-12-17,0.0094,-0.0472,3.39,RED,3.26,RED,0.58,NORMAL
+Daily,lss,US,2026-12-17,-0.0108,-0.0222,0.32,NORMAL,0.33,NORMAL,0.0,NORMAL
+Daily,lss,Uganda,2026-12-17,0.0,-0.0069,1.28,NORMAL,1.28,NORMAL,0.0,NORMAL
+Daily,lss,Ukraine,2026-12-17,0.0,0.0006,-0.99,NORMAL,-0.64,NORMAL,0.0,NORMAL
+Daily,lss,United Arab Emirates,2026-12-17,0.0,-0.0233,2.4,YELLOW,2.4,YELLOW,0.0,NORMAL
+Daily,lss,Uruguay,2026-12-17,0.0,-0.0048,0.93,NORMAL,0.93,NORMAL,0.0,NORMAL
+Daily,lss,Uzbekistan,2026-12-17,-0.0366,-0.0389,2.97,YELLOW,3.51,RED,0.0,NORMAL
+Daily,lss,Vanuatu,2026-12-17,0.0,-0.0009,0.01,NORMAL,0.01,NORMAL,0.0,NORMAL
+Daily,lss,Vatican City,2026-12-17,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Venezuela,2026-12-17,0.0,-0.0013,0.17,NORMAL,0.17,NORMAL,0.0,NORMAL
+Daily,lss,Vietnam,2026-12-17,0.0,-0.0397,2.6,YELLOW,2.77,YELLOW,0.0,NORMAL
+Daily,lss,Western Sahara,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,lss,Yemen,2026-12-17,0.0,-0.0001,0.02,NORMAL,0.02,NORMAL,0.0,NORMAL
+Daily,lss,Zambia,2026-12-17,0.0,-0.0077,1.27,NORMAL,1.27,NORMAL,0.0,NORMAL
+Daily,lss,Zimbabwe,2026-12-17,0.0,-0.0061,1.14,NORMAL,1.14,NORMAL,0.0,NORMAL
+Daily,negativity,Afghanistan,2026-12-17,0.0,0.0104,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,negativity,Albania,2026-12-17,0.0,0.0004,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,negativity,Algeria,2026-12-17,0.0,0.0042,-0.15,NORMAL,-0.15,NORMAL,13.18,RED
+Daily,negativity,American Samoa,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Andorra,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Angola,2026-12-17,0.0,0.0014,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
+Daily,negativity,Antarctica,2026-12-17,0.0,0.0002,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,negativity,Antigua & Barbuda,2026-12-17,0.0,0.0006,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,negativity,Argentina,2026-12-17,0.0,0.0087,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
+Daily,negativity,Armenia,2026-12-17,0.0,0.001,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
+Daily,negativity,Aruba,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Australia,2026-12-17,0.0,0.0337,-0.25,NORMAL,-0.25,NORMAL,0.0,NORMAL
+Daily,negativity,Austria,2026-12-17,0.0,0.0078,-0.15,NORMAL,-0.15,NORMAL,0.0,NORMAL
+Daily,negativity,Azerbaijan,2026-12-17,0.0,0.0079,-0.15,NORMAL,-0.15,NORMAL,0.0,NORMAL
+Daily,negativity,Bahamas,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Bahrain,2026-12-17,0.0,0.0047,-0.1,NORMAL,-0.1,NORMAL,3.23,YELLOW
+Daily,negativity,Bangladesh,2026-12-17,0.0,0.0076,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
+Daily,negativity,Barbados,2026-12-17,0.0,0.0001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,negativity,Belarus,2026-12-17,0.0,0.005,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Daily,negativity,Belgium,2026-12-17,0.0,0.0139,-0.2,NORMAL,-0.2,NORMAL,0.14,NORMAL
+Daily,negativity,Belize,2026-12-17,0.0,0.0035,-0.09,NORMAL,-0.09,NORMAL,1.43,NORMAL
+Daily,negativity,Benin,2026-12-17,0.0,0.0014,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
+Daily,negativity,Bermuda,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Bhutan,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Bolivia,2026-12-17,0.0,0.0002,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,negativity,Bosnia & Herzegovina,2026-12-17,0.0,0.0004,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,negativity,Botswana,2026-12-17,0.0,0.0029,-0.14,NORMAL,-0.14,NORMAL,0.27,NORMAL
+Daily,negativity,Brazil,2026-12-17,0.0,0.0256,0.1,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,negativity,British Virgin Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Brunei,2026-12-17,0.0,0.0023,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,negativity,Bulgaria,2026-12-17,0.0,0.0033,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Daily,negativity,Burkina Faso,2026-12-17,0.0,0.0001,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Burundi,2026-12-17,0.0,0.0012,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,negativity,Cambodia,2026-12-17,0.0,0.0173,0.22,NORMAL,0.04,NORMAL,0.0,NORMAL
+Daily,negativity,Cameroon,2026-12-17,0.0,0.0016,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
+Daily,negativity,Canada,2026-12-17,0.0,0.0369,-0.3,NORMAL,0.19,NORMAL,0.0,NORMAL
+Daily,negativity,Cape Verde,2026-12-17,0.0,0.0006,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,negativity,Cayman Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Central African Republic,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Chad,2026-12-17,0.0,0.0014,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,negativity,Chile,2026-12-17,0.0,0.0121,-0.17,NORMAL,-0.17,NORMAL,2.79,NORMAL
+Daily,negativity,China,2026-12-17,0.0,0.0016,-0.61,NORMAL,-0.61,NORMAL,0.0,NORMAL
+Daily,negativity,Colombia,2026-12-17,0.0,0.0094,-0.16,NORMAL,-0.16,NORMAL,0.0,NORMAL
+Daily,negativity,Comoros,2026-12-17,0.0,0.0001,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,negativity,Congo - Brazzaville,2026-12-17,0.0,0.006,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
+Daily,negativity,Congo - Kinshasa,2026-12-17,0.0,0.0196,-0.19,NORMAL,-0.19,NORMAL,0.0,NORMAL
+Daily,negativity,Cook Islands,2026-12-17,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,negativity,Costa Rica,2026-12-17,0.0,0.0003,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,negativity,Croatia,2026-12-17,0.0,0.0029,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,negativity,Cuba,2026-12-17,0.0,0.0233,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
+Daily,negativity,Curaçao,2026-12-17,0.0,0.0003,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,negativity,Cyprus,2026-12-17,0.0,0.0021,1.15,NORMAL,0.66,NORMAL,1.97,NORMAL
+Daily,negativity,Czechia,2026-12-17,0.0,0.0045,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Daily,negativity,Côte d’Ivoire,2026-12-17,0.0,0.0008,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,negativity,Denmark,2026-12-17,0.0,0.0146,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Daily,negativity,Djibouti,2026-12-17,0.0,0.0104,-0.16,NORMAL,-0.16,NORMAL,0.0,NORMAL
+Daily,negativity,Dominica,2026-12-17,0.0,0.0009,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,negativity,Dominican Republic,2026-12-17,0.0,0.0002,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,negativity,Ecuador,2026-12-17,0.0,0.0074,-0.17,NORMAL,1.18,NORMAL,19.86,RED
+Daily,negativity,Egypt,2026-12-17,0.0,0.0216,0.15,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,negativity,El Salvador,2026-12-17,0.0,0.0018,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,negativity,Equatorial Guinea,2026-12-17,0.0,0.0001,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,negativity,Eritrea,2026-12-17,0.0,0.0037,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,negativity,Estonia,2026-12-17,0.0,0.0005,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,negativity,Eswatini,2026-12-17,0.0,0.0025,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,negativity,Ethiopia,2026-12-17,0.0,0.0118,-0.2,NORMAL,-0.2,NORMAL,0.0,NORMAL
+Daily,negativity,Faroe Islands,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Fiji,2026-12-17,0.0,0.0009,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Daily,negativity,Finland,2026-12-17,0.0,0.007,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,negativity,France,2026-12-17,0.1,0.0746,0.0,NORMAL,0.42,NORMAL,0.0,NORMAL
+Daily,negativity,French Polynesia,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Gabon,2026-12-17,0.0,0.0015,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,negativity,Gambia,2026-12-17,0.0,0.0008,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,negativity,Georgia,2026-12-17,0.0,0.0042,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,negativity,Germany,2026-12-17,0.0,0.0801,0.05,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,negativity,Ghana,2026-12-17,0.0,0.0049,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
+Daily,negativity,Gibraltar,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Greece,2026-12-17,0.0,0.0101,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
+Daily,negativity,Greenland,2026-12-17,0.0,0.0062,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,negativity,Grenada,2026-12-17,0.0,0.0004,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,negativity,Guadeloupe,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Guam,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Guatemala,2026-12-17,0.0,0.0001,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,negativity,Guinea,2026-12-17,0.05,0.0033,0.63,NORMAL,0.32,NORMAL,1.69,NORMAL
+Daily,negativity,Guinea-Bissau,2026-12-17,0.0,0.0001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,negativity,Guyana,2026-12-17,0.0,0.0015,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,negativity,Haiti,2026-12-17,0.0,0.0001,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Honduras,2026-12-17,0.0,0.0001,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,negativity,Hungary,2026-12-17,0.0,0.0138,-0.21,NORMAL,-0.21,NORMAL,0.0,NORMAL
+Daily,negativity,Iceland,2026-12-17,0.0,0.0032,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Daily,negativity,India,2026-12-17,0.0,0.0216,-0.2,NORMAL,0.37,NORMAL,0.0,NORMAL
+Daily,negativity,Indonesia,2026-12-17,0.0,0.0343,0.16,NORMAL,-0.04,NORMAL,0.76,NORMAL
+Daily,negativity,Iran,2026-12-17,0.0,0.108,-0.45,NORMAL,-0.45,NORMAL,0.0,NORMAL
+Daily,negativity,Iraq,2026-12-17,0.0,0.0089,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,negativity,Ireland,2026-12-17,0.0,0.0037,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,negativity,Israel,2026-12-17,0.0,0.0642,-0.28,NORMAL,-0.28,NORMAL,0.0,NORMAL
+Daily,negativity,Italy,2026-12-17,0.0,0.0316,0.02,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,negativity,Jamaica,2026-12-17,0.0,0.0016,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,negativity,Japan,2026-12-17,0.1,0.2657,-0.7,NORMAL,-0.49,NORMAL,0.0,NORMAL
+Daily,negativity,Jordan,2026-12-17,0.0,0.0037,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Daily,negativity,Kazakhstan,2026-12-17,0.1,0.0132,0.49,NORMAL,0.17,NORMAL,1.6,NORMAL
+Daily,negativity,Kenya,2026-12-17,0.0,0.0115,-0.23,NORMAL,-0.23,NORMAL,0.0,NORMAL
+Daily,negativity,Kiribati,2026-12-17,0.0,0.0001,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,negativity,Kuwait,2026-12-17,0.0,0.0035,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,negativity,Kyrgyzstan,2026-12-17,0.0,0.0113,-0.3,NORMAL,-0.3,NORMAL,0.0,NORMAL
+Daily,negativity,Laos,2026-12-17,0.0,0.0211,-0.39,NORMAL,-0.39,NORMAL,0.0,NORMAL
+Daily,negativity,Latvia,2026-12-17,0.0,0.0006,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,negativity,Lebanon,2026-12-17,0.0,0.0042,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,negativity,Lesotho,2026-12-17,0.0,0.002,-0.13,NORMAL,-0.13,NORMAL,11.34,RED
+Daily,negativity,Liberia,2026-12-17,0.0,0.001,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,negativity,Libya,2026-12-17,0.0,0.0017,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,negativity,Liechtenstein,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Lithuania,2026-12-17,0.0,0.0001,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Luxembourg,2026-12-17,0.0,0.0041,-0.13,NORMAL,-0.13,NORMAL,12.28,RED
+Daily,negativity,Madagascar,2026-12-17,0.0,0.0031,-0.11,NORMAL,-0.11,NORMAL,10.42,RED
+Daily,negativity,Malawi,2026-12-17,0.0,0.0014,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
+Daily,negativity,Malaysia,2026-12-17,0.0,0.0278,-0.33,NORMAL,-0.33,NORMAL,1.01,NORMAL
+Daily,negativity,Maldives,2026-12-17,0.0,0.002,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
+Daily,negativity,Mali,2026-12-17,0.0,0.0016,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,negativity,Malta,2026-12-17,0.0,0.0002,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,negativity,Marshall Islands,2026-12-17,0.0,0.0002,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,negativity,Martinique,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Mauritania,2026-12-17,0.0,0.0013,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,negativity,Mauritius,2026-12-17,0.0,0.001,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,negativity,Mexico,2026-12-17,0.2,0.0184,1.02,NORMAL,0.52,NORMAL,2.26,NORMAL
+Daily,negativity,Micronesia (Federated States of),2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Moldova,2026-12-17,0.0,0.0036,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,negativity,Monaco,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Mongolia,2026-12-17,0.0,0.0109,-0.21,NORMAL,-0.21,NORMAL,3.96,YELLOW
+Daily,negativity,Montenegro,2026-12-17,0.0,0.0043,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Daily,negativity,Morocco,2026-12-17,0.0,0.0106,-0.16,NORMAL,-0.16,NORMAL,0.0,NORMAL
+Daily,negativity,Mozambique,2026-12-17,0.0,0.003,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
+Daily,negativity,Myanmar (Burma),2026-12-17,0.0,0.0184,0.17,NORMAL,0.02,NORMAL,0.0,NORMAL
+Daily,negativity,Namibia,2026-12-17,0.0,0.0022,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
+Daily,negativity,Nauru,2026-12-17,0.0,0.0014,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,negativity,Nepal,2026-12-17,0.0,0.0135,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
+Daily,negativity,Netherlands,2026-12-17,0.5,0.0212,1.49,NORMAL,0.81,NORMAL,4.4,YELLOW
+Daily,negativity,New Caledonia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,negativity,New Zealand,2026-12-17,0.0,0.0101,-0.15,NORMAL,-0.15,NORMAL,0.0,NORMAL
+Daily,negativity,Nicaragua,2026-12-17,0.0,0.001,-0.16,NORMAL,-0.16,NORMAL,9.43,RED
+Daily,negativity,Niger,2026-12-17,0.0,0.0006,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,negativity,Nigeria,2026-12-17,0.0,0.0056,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Daily,negativity,Niue,2026-12-17,0.0,0.0,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,negativity,North Korea,2026-12-17,0.1,0.0171,0.19,NORMAL,0.27,NORMAL,0.46,NORMAL
+Daily,negativity,North Macedonia,2026-12-17,0.0,0.0005,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,negativity,Northern Mariana Islands,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Norway,2026-12-17,0.0,0.0111,0.38,NORMAL,0.15,NORMAL,0.0,NORMAL
+Daily,negativity,Oman,2026-12-17,0.0,0.0063,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,negativity,Pakistan,2026-12-17,0.0,0.0369,-0.03,NORMAL,0.02,NORMAL,0.0,NORMAL
+Daily,negativity,Palau,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Palestinian Territories,2026-12-17,0.0,0.0372,-0.22,NORMAL,-0.22,NORMAL,0.0,NORMAL
+Daily,negativity,Panama,2026-12-17,0.0,0.0063,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,negativity,Papua New Guinea,2026-12-17,0.0,0.0026,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
+Daily,negativity,Paraguay,2026-12-17,0.0,0.0035,-0.09,NORMAL,-0.09,NORMAL,1.43,NORMAL
+Daily,negativity,Peru,2026-12-17,0.0,0.0132,-0.27,NORMAL,-0.27,NORMAL,0.0,NORMAL
+Daily,negativity,Philippines,2026-12-17,0.0,0.0527,-0.27,NORMAL,-0.27,NORMAL,0.0,NORMAL
+Daily,negativity,Poland,2026-12-17,0.0,0.0074,-0.12,NORMAL,-0.12,NORMAL,2.4,NORMAL
+Daily,negativity,Portugal,2026-12-17,0.5,0.0111,2.31,YELLOW,1.32,NORMAL,6.78,RED
+Daily,negativity,Puerto Rico,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Qatar,2026-12-17,0.0,0.0094,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,negativity,Romania,2026-12-17,0.0,0.002,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
+Daily,negativity,Russia,2026-12-17,0.0,0.0861,-0.26,NORMAL,-0.28,NORMAL,0.0,NORMAL
+Daily,negativity,Rwanda,2026-12-17,0.1,0.0043,1.01,NORMAL,0.55,NORMAL,2.87,NORMAL
+Daily,negativity,Réunion,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Samoa,2026-12-17,0.0,0.0002,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,negativity,San Marino,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Saudi Arabia,2026-12-17,0.2,0.0298,0.58,NORMAL,0.25,NORMAL,0.88,NORMAL
+Daily,negativity,Senegal,2026-12-17,0.0,0.0048,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,negativity,Serbia,2026-12-17,0.3,0.0085,1.59,NORMAL,0.9,NORMAL,4.57,YELLOW
+Daily,negativity,Seychelles,2026-12-17,0.0,0.0039,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,negativity,Sierra Leone,2026-12-17,0.0,0.0012,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
+Daily,negativity,Singapore,2026-12-17,0.0,0.0306,0.02,NORMAL,-0.01,NORMAL,0.0,NORMAL
+Daily,negativity,Slovakia,2026-12-17,0.0,0.0058,-0.15,NORMAL,-0.15,NORMAL,0.0,NORMAL
+Daily,negativity,Slovenia,2026-12-17,0.0,0.0014,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,negativity,Solomon Islands,2026-12-17,0.0,0.0017,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,negativity,Somalia,2026-12-17,0.0,0.0018,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,negativity,South Africa,2026-12-17,0.0,0.0165,-0.26,NORMAL,-0.26,NORMAL,0.0,NORMAL
+Daily,negativity,South Korea,2026-12-17,0.1167,0.0654,-0.16,NORMAL,-0.13,NORMAL,0.0,NORMAL
+Daily,negativity,South Sudan,2026-12-17,0.0,0.0021,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,negativity,Spain,2026-12-17,0.5,0.0355,1.52,NORMAL,0.78,NORMAL,3.87,YELLOW
+Daily,negativity,Sri Lanka,2026-12-17,0.0,0.005,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,negativity,St. Helena,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,negativity,St. Kitts & Nevis,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,St. Lucia,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,negativity,St. Vincent & Grenadines,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Sudan,2026-12-17,0.0,0.0113,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
+Daily,negativity,Suriname,2026-12-17,0.0,0.0004,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,negativity,Svalbard & Jan Mayen,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Sweden,2026-12-17,0.0,0.0083,-0.15,NORMAL,-0.15,NORMAL,0.0,NORMAL
+Daily,negativity,Switzerland,2026-12-17,0.0,0.0138,-0.18,NORMAL,-0.18,NORMAL,0.0,NORMAL
+Daily,negativity,Syria,2026-12-17,0.0,0.0049,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,negativity,São Tomé & Príncipe,2026-12-17,0.0,0.0003,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
+Daily,negativity,Taiwan,2026-12-17,0.05,0.1295,0.3,NORMAL,0.08,NORMAL,0.0,NORMAL
+Daily,negativity,Tajikistan,2026-12-17,0.0,0.0065,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
+Daily,negativity,Tanzania,2026-12-17,0.0,0.0087,-0.23,NORMAL,-0.23,NORMAL,0.0,NORMAL
+Daily,negativity,Thailand,2026-12-17,0.05,0.0377,1.02,NORMAL,0.47,NORMAL,1.44,NORMAL
+Daily,negativity,Timor-Leste,2026-12-17,0.0,0.0008,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,negativity,Togo,2026-12-17,0.0,0.0013,-0.14,NORMAL,-0.14,NORMAL,13.17,RED
+Daily,negativity,Tonga,2026-12-17,0.0,0.0008,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
+Daily,negativity,Trinidad & Tobago,2026-12-17,0.0,0.0001,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Daily,negativity,Tunisia,2026-12-17,0.0,0.0024,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
+Daily,negativity,Turkey,2026-12-17,0.0,0.0147,0.45,NORMAL,0.2,NORMAL,0.0,NORMAL
+Daily,negativity,Turkmenistan,2026-12-17,0.0,0.0028,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
+Daily,negativity,Tuvalu,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,UK,2026-12-17,0.2,0.0476,0.38,NORMAL,0.16,NORMAL,0.57,NORMAL
+Daily,negativity,US,2026-12-17,0.08,0.1829,-0.34,NORMAL,-0.41,NORMAL,0.0,NORMAL
+Daily,negativity,Uganda,2026-12-17,0.0,0.0065,-0.11,NORMAL,-0.11,NORMAL,0.0,NORMAL
+Daily,negativity,Ukraine,2026-12-17,0.0,0.0168,0.18,NORMAL,0.04,NORMAL,0.0,NORMAL
+Daily,negativity,United Arab Emirates,2026-12-17,0.0,0.0236,-0.21,NORMAL,-0.21,NORMAL,0.0,NORMAL
+Daily,negativity,Uruguay,2026-12-17,0.0,0.0015,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Daily,negativity,Uzbekistan,2026-12-17,0.05,0.0149,0.04,NORMAL,-0.1,NORMAL,0.24,NORMAL
+Daily,negativity,Vanuatu,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Vatican City,2026-12-17,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Venezuela,2026-12-17,0.0,0.0145,-0.1,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Daily,negativity,Vietnam,2026-12-17,0.0,0.0217,-0.26,NORMAL,-0.26,NORMAL,0.0,NORMAL
+Daily,negativity,Western Sahara,2026-12-17,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
+Daily,negativity,Yemen,2026-12-17,0.0,0.0129,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
+Daily,negativity,Zambia,2026-12-17,0.0,0.0025,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
+Daily,negativity,Zimbabwe,2026-12-17,0.0,0.0038,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
 Weekly,deepseek,Afghanistan,2026-12-15,0.0,0.0005,-0.07,NORMAL,-0.07,NORMAL,0.0,NORMAL
 Weekly,deepseek,Albania,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,deepseek,Algeria,2026-12-15,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
@@ -1080,7 +1080,7 @@ Weekly,deepseek,Turkey,2026-12-15,0.0,0.0026,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMA
 Weekly,deepseek,Turkmenistan,2026-12-15,0.0,0.0006,-0.18,NORMAL,-0.18,NORMAL,0.0,NORMAL
 Weekly,deepseek,Tuvalu,2026-12-15,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Weekly,deepseek,UK,2026-12-15,0.0,0.0012,-0.26,NORMAL,-0.26,NORMAL,0.0,NORMAL
-Weekly,deepseek,US,2026-12-15,0.0071,0.0099,-0.42,NORMAL,-0.47,NORMAL,0.0,NORMAL
+Weekly,deepseek,US,2026-12-15,0.0042,0.0098,-0.47,NORMAL,-0.5,NORMAL,0.0,NORMAL
 Weekly,deepseek,Uganda,2026-12-15,0.0,0.001,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
 Weekly,deepseek,Ukraine,2026-12-15,0.0,0.0007,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
 Weekly,deepseek,United Arab Emirates,2026-12-15,0.0,0.0011,-0.33,NORMAL,-0.33,NORMAL,0.0,NORMAL
@@ -1340,7 +1340,7 @@ Weekly,lss,Bhutan,2026-12-15,0.0,-0.0005,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Weekly,lss,Bolivia,2026-12-15,0.0,-0.0179,0.07,NORMAL,0.07,NORMAL,0.0,NORMAL
 Weekly,lss,Bosnia & Herzegovina,2026-12-15,0.0,-0.0128,1.72,NORMAL,1.04,NORMAL,0.0,NORMAL
 Weekly,lss,Botswana,2026-12-15,0.0,-0.0141,2.35,YELLOW,2.35,YELLOW,0.0,NORMAL
-Weekly,lss,Brazil,2026-12-15,-0.0008,-0.0639,5.19,RED,5.28,RED,1.0,NORMAL
+Weekly,lss,Brazil,2026-12-15,-0.0112,-0.0643,4.99,RED,5.23,RED,0.02,NORMAL
 Weekly,lss,British Virgin Islands,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,lss,Brunei,2026-12-15,0.0,-0.0249,2.04,YELLOW,1.53,NORMAL,0.0,NORMAL
 Weekly,lss,Bulgaria,2026-12-15,0.0,-0.0292,3.42,RED,3.42,RED,0.0,NORMAL
@@ -1382,7 +1382,7 @@ Weekly,lss,Ethiopia,2026-12-15,0.0,-0.0312,1.75,NORMAL,1.3,NORMAL,0.63,NORMAL
 Weekly,lss,Faroe Islands,2026-12-15,0.0,-0.0003,0.04,NORMAL,0.04,NORMAL,0.0,NORMAL
 Weekly,lss,Fiji,2026-12-15,0.0,-0.0148,0.48,NORMAL,0.39,NORMAL,0.0,NORMAL
 Weekly,lss,Finland,2026-12-15,0.0,-0.01,1.48,NORMAL,1.48,NORMAL,0.0,NORMAL
-Weekly,lss,France,2026-12-15,-0.0066,-0.1167,7.04,RED,7.02,RED,19.89,RED
+Weekly,lss,France,2026-12-15,-0.0139,-0.117,6.91,RED,6.95,RED,19.42,RED
 Weekly,lss,French Polynesia,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,lss,Gabon,2026-12-15,0.0,-0.0122,1.12,NORMAL,0.51,NORMAL,0.0,NORMAL
 Weekly,lss,Gambia,2026-12-15,-0.0174,-0.0214,1.39,NORMAL,1.59,NORMAL,0.0,NORMAL
@@ -1396,7 +1396,7 @@ Weekly,lss,Grenada,2026-12-15,0.0,-0.0044,3.08,RED,3.08,RED,0.0,NORMAL
 Weekly,lss,Guadeloupe,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,lss,Guam,2026-12-15,0.0,-0.0002,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Weekly,lss,Guatemala,2026-12-15,0.0,0.0009,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Weekly,lss,Guinea,2026-12-15,0.0,-0.0188,1.67,NORMAL,1.67,NORMAL,0.0,NORMAL
+Weekly,lss,Guinea,2026-12-15,-0.0366,-0.0202,0.66,NORMAL,1.07,NORMAL,0.0,NORMAL
 Weekly,lss,Guinea-Bissau,2026-12-15,0.0,-0.0026,0.55,NORMAL,0.55,NORMAL,0.0,NORMAL
 Weekly,lss,Guyana,2026-12-15,0.0,-0.0178,1.78,NORMAL,1.78,NORMAL,0.0,NORMAL
 Weekly,lss,Haiti,2026-12-15,0.0,0.0013,-0.59,NORMAL,-0.59,NORMAL,0.0,NORMAL
@@ -1411,14 +1411,14 @@ Weekly,lss,Ireland,2026-12-15,0.0,-0.0131,2.24,YELLOW,2.24,YELLOW,0.0,NORMAL
 Weekly,lss,Israel,2026-12-15,0.0,0.0532,-2.73,NORMAL,-2.86,NORMAL,0.0,NORMAL
 Weekly,lss,Italy,2026-12-15,-0.0316,-0.1004,6.06,RED,6.43,RED,7.99,RED
 Weekly,lss,Jamaica,2026-12-15,0.0,-0.0063,1.02,NORMAL,1.02,NORMAL,0.0,NORMAL
-Weekly,lss,Japan,2026-12-15,0.0,-0.0402,2.63,YELLOW,2.68,YELLOW,0.0,NORMAL
+Weekly,lss,Japan,2026-12-15,-0.0163,-0.0408,2.27,YELLOW,2.46,YELLOW,0.0,NORMAL
 Weekly,lss,Jordan,2026-12-15,0.0,-0.0173,1.49,NORMAL,1.5,NORMAL,0.0,NORMAL
-Weekly,lss,Kazakhstan,2026-12-15,0.0,-0.1176,8.26,RED,8.48,RED,16.65,RED
+Weekly,lss,Kazakhstan,2026-12-15,-0.0128,-0.1181,8.11,RED,8.46,RED,15.72,RED
 Weekly,lss,Kenya,2026-12-15,0.0,-0.0439,3.22,RED,3.22,RED,2.49,NORMAL
 Weekly,lss,Kiribati,2026-12-15,0.0,-0.0062,0.04,NORMAL,0.04,NORMAL,0.0,NORMAL
 Weekly,lss,Kuwait,2026-12-15,0.0,-0.0286,2.1,YELLOW,2.1,YELLOW,0.0,NORMAL
 Weekly,lss,Kyrgyzstan,2026-12-15,0.0,-0.0845,6.51,RED,6.33,RED,5.79,RED
-Weekly,lss,Laos,2026-12-15,0.0,-0.0786,4.18,RED,4.18,RED,6.77,RED
+Weekly,lss,Laos,2026-12-15,-0.0104,-0.079,4.02,RED,4.11,RED,6.08,RED
 Weekly,lss,Latvia,2026-12-15,0.0,-0.0086,1.81,NORMAL,1.81,NORMAL,0.0,NORMAL
 Weekly,lss,Lebanon,2026-12-15,0.0,-0.0163,1.31,NORMAL,1.31,NORMAL,0.0,NORMAL
 Weekly,lss,Lesotho,2026-12-15,0.0,-0.0032,-2.18,NORMAL,-1.1,NORMAL,0.0,NORMAL
@@ -1437,7 +1437,7 @@ Weekly,lss,Marshall Islands,2026-12-15,0.0,0.0006,-0.78,NORMAL,-0.78,NORMAL,0.0,
 Weekly,lss,Martinique,2026-12-15,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Weekly,lss,Mauritania,2026-12-15,0.0,-0.02,4.34,RED,4.34,RED,0.0,NORMAL
 Weekly,lss,Mauritius,2026-12-15,0.0,-0.0067,0.97,NORMAL,0.34,NORMAL,0.0,NORMAL
-Weekly,lss,Mexico,2026-12-15,-0.0008,-0.0385,0.89,NORMAL,1.18,NORMAL,0.2,NORMAL
+Weekly,lss,Mexico,2026-12-15,0.0043,-0.0383,0.98,NORMAL,1.23,NORMAL,0.5,NORMAL
 Weekly,lss,Micronesia (Federated States of),2026-12-15,0.0,-0.0047,0.04,NORMAL,0.04,NORMAL,0.0,NORMAL
 Weekly,lss,Moldova,2026-12-15,0.0,-0.0036,0.89,NORMAL,0.89,NORMAL,0.0,NORMAL
 Weekly,lss,Monaco,2026-12-15,0.0,-0.0011,0.01,NORMAL,0.01,NORMAL,0.0,NORMAL
@@ -1445,18 +1445,18 @@ Weekly,lss,Mongolia,2026-12-15,0.0,-0.0664,5.45,RED,5.55,RED,3.65,YELLOW
 Weekly,lss,Montenegro,2026-12-15,0.0,-0.0052,0.49,NORMAL,0.49,NORMAL,0.0,NORMAL
 Weekly,lss,Morocco,2026-12-15,0.0,-0.0488,2.83,YELLOW,2.92,YELLOW,0.0,NORMAL
 Weekly,lss,Mozambique,2026-12-15,0.0,-0.0162,1.2,NORMAL,1.2,NORMAL,0.0,NORMAL
-Weekly,lss,Myanmar (Burma),2026-12-15,0.006,-0.0199,1.81,NORMAL,1.65,NORMAL,0.0,NORMAL
+Weekly,lss,Myanmar (Burma),2026-12-15,-0.0022,-0.0203,1.61,NORMAL,1.54,NORMAL,0.0,NORMAL
 Weekly,lss,Namibia,2026-12-15,0.0,-0.0286,2.91,YELLOW,2.91,YELLOW,0.0,NORMAL
 Weekly,lss,Nauru,2026-12-15,0.0,-0.0047,1.35,NORMAL,0.46,NORMAL,0.0,NORMAL
 Weekly,lss,Nepal,2026-12-15,0.0,-0.0565,3.69,RED,3.72,RED,0.0,NORMAL
-Weekly,lss,Netherlands,2026-12-15,0.0,-0.0508,3.89,RED,3.67,RED,0.57,NORMAL
+Weekly,lss,Netherlands,2026-12-15,-0.0017,-0.0508,3.86,RED,3.65,RED,0.45,NORMAL
 Weekly,lss,New Caledonia,2026-12-15,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Weekly,lss,New Zealand,2026-12-15,0.0,-0.0767,4.21,RED,4.22,RED,0.57,NORMAL
 Weekly,lss,Nicaragua,2026-12-15,0.0,-0.0043,-0.76,NORMAL,-0.92,NORMAL,0.0,NORMAL
 Weekly,lss,Niger,2026-12-15,0.0,-0.0008,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Weekly,lss,Nigeria,2026-12-15,0.0,-0.0253,2.03,YELLOW,2.06,YELLOW,0.0,NORMAL
 Weekly,lss,Niue,2026-12-15,0.0,-0.0008,0.02,NORMAL,0.02,NORMAL,0.0,NORMAL
-Weekly,lss,North Korea,2026-12-15,0.0,-0.0766,2.96,YELLOW,2.97,YELLOW,0.03,NORMAL
+Weekly,lss,North Korea,2026-12-15,-0.0163,-0.0772,2.72,YELLOW,2.84,YELLOW,0.0,NORMAL
 Weekly,lss,North Macedonia,2026-12-15,0.0,-0.0067,0.91,NORMAL,0.91,NORMAL,0.0,NORMAL
 Weekly,lss,Northern Mariana Islands,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,lss,Norway,2026-12-15,-0.0294,-0.0109,0.11,NORMAL,0.5,NORMAL,0.0,NORMAL
@@ -1470,18 +1470,18 @@ Weekly,lss,Paraguay,2026-12-15,0.0,-0.0001,0.01,NORMAL,0.01,NORMAL,3.38,YELLOW
 Weekly,lss,Peru,2026-12-15,0.0,-0.0782,5.2,RED,4.96,RED,3.5,YELLOW
 Weekly,lss,Philippines,2026-12-15,0.0,0.0401,-1.81,NORMAL,-1.88,NORMAL,0.0,NORMAL
 Weekly,lss,Poland,2026-12-15,0.0,-0.0482,3.68,RED,3.79,RED,0.0,NORMAL
-Weekly,lss,Portugal,2026-12-15,0.0,-0.0406,2.62,YELLOW,2.64,YELLOW,0.0,NORMAL
+Weekly,lss,Portugal,2026-12-15,-0.0017,-0.0407,2.59,YELLOW,2.62,YELLOW,0.0,NORMAL
 Weekly,lss,Puerto Rico,2026-12-15,0.0,-0.0006,0.01,NORMAL,0.01,NORMAL,0.0,NORMAL
 Weekly,lss,Qatar,2026-12-15,0.0,-0.0223,1.59,NORMAL,1.72,NORMAL,0.0,NORMAL
 Weekly,lss,Romania,2026-12-15,0.0,-0.0262,3.36,RED,3.36,RED,0.0,NORMAL
 Weekly,lss,Russia,2026-12-15,-0.0135,-0.077,5.0,RED,4.56,RED,7.25,RED
-Weekly,lss,Rwanda,2026-12-15,0.0,-0.0253,2.83,YELLOW,2.99,YELLOW,0.0,NORMAL
+Weekly,lss,Rwanda,2026-12-15,-0.0095,-0.0256,2.46,YELLOW,2.78,YELLOW,0.0,NORMAL
 Weekly,lss,Réunion,2026-12-15,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Weekly,lss,Samoa,2026-12-15,0.0,-0.0055,0.03,NORMAL,0.03,NORMAL,0.0,NORMAL
 Weekly,lss,San Marino,2026-12-15,0.0,-0.0015,0.87,NORMAL,0.87,NORMAL,0.0,NORMAL
-Weekly,lss,Saudi Arabia,2026-12-15,-0.0055,-0.0412,2.23,YELLOW,2.29,YELLOW,0.0,NORMAL
+Weekly,lss,Saudi Arabia,2026-12-15,0.002,-0.0409,2.36,YELLOW,2.35,YELLOW,0.0,NORMAL
 Weekly,lss,Senegal,2026-12-15,0.0,-0.0147,1.33,NORMAL,1.01,NORMAL,0.0,NORMAL
-Weekly,lss,Serbia,2026-12-15,0.0,-0.0667,4.2,RED,4.2,RED,1.16,NORMAL
+Weekly,lss,Serbia,2026-12-15,0.0075,-0.0664,4.3,RED,4.24,RED,1.62,NORMAL
 Weekly,lss,Seychelles,2026-12-15,0.0,-0.0192,2.58,YELLOW,2.58,YELLOW,0.0,NORMAL
 Weekly,lss,Sierra Leone,2026-12-15,0.0,-0.0146,2.84,YELLOW,2.84,YELLOW,0.0,NORMAL
 Weekly,lss,Singapore,2026-12-15,-0.0294,-0.0774,2.95,YELLOW,3.23,RED,2.87,NORMAL
@@ -1490,9 +1490,9 @@ Weekly,lss,Slovenia,2026-12-15,0.0,-0.0028,0.48,NORMAL,0.48,NORMAL,0.0,NORMAL
 Weekly,lss,Solomon Islands,2026-12-15,0.0,-0.0056,2.52,YELLOW,2.52,YELLOW,0.0,NORMAL
 Weekly,lss,Somalia,2026-12-15,0.0,-0.0043,0.83,NORMAL,0.83,NORMAL,0.0,NORMAL
 Weekly,lss,South Africa,2026-12-15,0.0,-0.0469,2.97,YELLOW,2.88,YELLOW,0.85,NORMAL
-Weekly,lss,South Korea,2026-12-15,0.0,-0.0741,4.87,RED,4.6,RED,2.1,NORMAL
+Weekly,lss,South Korea,2026-12-15,-0.0069,-0.0744,4.75,RED,4.55,RED,1.61,NORMAL
 Weekly,lss,South Sudan,2026-12-15,0.0,-0.0124,1.6,NORMAL,1.6,NORMAL,0.0,NORMAL
-Weekly,lss,Spain,2026-12-15,-0.0047,-0.0848,5.42,RED,5.73,RED,4.98,YELLOW
+Weekly,lss,Spain,2026-12-15,-0.0032,-0.0847,5.45,RED,5.74,RED,5.09,RED
 Weekly,lss,Sri Lanka,2026-12-15,0.0,-0.0617,3.54,RED,3.3,RED,0.11,NORMAL
 Weekly,lss,St. Helena,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,lss,St. Kitts & Nevis,2026-12-15,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
@@ -1505,10 +1505,10 @@ Weekly,lss,Sweden,2026-12-15,0.0,-0.0224,3.22,RED,3.91,RED,1.73,NORMAL
 Weekly,lss,Switzerland,2026-12-15,0.0,-0.0299,2.34,YELLOW,2.15,YELLOW,0.23,NORMAL
 Weekly,lss,Syria,2026-12-15,0.0,0.0017,-0.19,NORMAL,-0.19,NORMAL,0.0,NORMAL
 Weekly,lss,São Tomé & Príncipe,2026-12-15,0.0,-0.0019,0.36,NORMAL,0.36,NORMAL,0.0,NORMAL
-Weekly,lss,Taiwan,2026-12-15,-0.0115,0.0162,-1.38,NORMAL,-1.59,NORMAL,0.0,NORMAL
+Weekly,lss,Taiwan,2026-12-15,-0.0155,0.016,-1.43,NORMAL,-1.61,NORMAL,0.0,NORMAL
 Weekly,lss,Tajikistan,2026-12-15,0.0,-0.0616,5.54,RED,5.54,RED,0.84,NORMAL
 Weekly,lss,Tanzania,2026-12-15,0.0,-0.0612,4.64,RED,4.64,RED,1.6,NORMAL
-Weekly,lss,Thailand,2026-12-15,-0.0062,-0.0921,5.09,RED,4.94,RED,7.3,RED
+Weekly,lss,Thailand,2026-12-15,-0.0134,-0.0924,4.97,RED,4.88,RED,6.85,RED
 Weekly,lss,Timor-Leste,2026-12-15,0.0,-0.023,4.59,RED,4.59,RED,0.0,NORMAL
 Weekly,lss,Togo,2026-12-15,0.0,-0.0086,1.71,NORMAL,1.71,NORMAL,0.0,NORMAL
 Weekly,lss,Tonga,2026-12-15,0.0,-0.0068,1.61,NORMAL,1.61,NORMAL,0.0,NORMAL
@@ -1517,13 +1517,13 @@ Weekly,lss,Tunisia,2026-12-15,0.0,-0.0272,2.49,YELLOW,2.49,YELLOW,0.0,NORMAL
 Weekly,lss,Turkey,2026-12-15,-0.0022,-0.0571,2.96,YELLOW,3.11,RED,0.0,NORMAL
 Weekly,lss,Turkmenistan,2026-12-15,0.0,-0.0611,4.31,RED,4.31,RED,0.0,NORMAL
 Weekly,lss,Tuvalu,2026-12-15,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Weekly,lss,UK,2026-12-15,-0.0133,-0.1046,6.25,RED,6.04,RED,7.26,RED
-Weekly,lss,US,2026-12-15,-0.0214,-0.0304,1.29,NORMAL,1.17,NORMAL,0.0,NORMAL
+Weekly,lss,UK,2026-12-15,-0.0057,-0.1043,6.38,RED,6.1,RED,7.74,RED
+Weekly,lss,US,2026-12-15,-0.017,-0.0303,1.4,NORMAL,1.23,NORMAL,0.0,NORMAL
 Weekly,lss,Uganda,2026-12-15,0.0,-0.0357,3.02,RED,2.23,YELLOW,0.0,NORMAL
 Weekly,lss,Ukraine,2026-12-15,-0.0122,-0.0023,-0.3,NORMAL,-0.13,NORMAL,0.0,NORMAL
 Weekly,lss,United Arab Emirates,2026-12-15,0.0,-0.0821,4.27,RED,3.71,RED,4.88,YELLOW
 Weekly,lss,Uruguay,2026-12-15,0.0,-0.0274,2.91,YELLOW,2.51,YELLOW,0.0,NORMAL
-Weekly,lss,Uzbekistan,2026-12-15,0.0,-0.0974,7.27,RED,7.17,RED,16.05,RED
+Weekly,lss,Uzbekistan,2026-12-15,-0.0366,-0.0987,6.29,RED,6.58,RED,13.18,RED
 Weekly,lss,Vanuatu,2026-12-15,0.0,-0.0052,0.03,NORMAL,0.03,NORMAL,0.0,NORMAL
 Weekly,lss,Vatican City,2026-12-15,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Weekly,lss,Venezuela,2026-12-15,0.0,-0.0077,0.63,NORMAL,0.63,NORMAL,0.0,NORMAL
@@ -1559,7 +1559,7 @@ Weekly,negativity,Bhutan,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,Bolivia,2026-12-15,0.0,0.0014,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
 Weekly,negativity,Bosnia & Herzegovina,2026-12-15,0.0,0.0025,-0.16,NORMAL,-0.16,NORMAL,0.0,NORMAL
 Weekly,negativity,Botswana,2026-12-15,0.0,0.0101,-0.27,NORMAL,-0.27,NORMAL,2.0,NORMAL
-Weekly,negativity,Brazil,2026-12-15,0.1,0.0693,-0.44,NORMAL,-0.42,NORMAL,0.0,NORMAL
+Weekly,negativity,Brazil,2026-12-15,0.025,0.0665,-0.71,NORMAL,-0.57,NORMAL,0.0,NORMAL
 Weekly,negativity,British Virgin Islands,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,Brunei,2026-12-15,0.0,0.0141,-0.2,NORMAL,0.08,NORMAL,0.0,NORMAL
 Weekly,negativity,Bulgaria,2026-12-15,0.0,0.0156,-0.36,NORMAL,-0.36,NORMAL,0.96,NORMAL
@@ -1601,7 +1601,7 @@ Weekly,negativity,Ethiopia,2026-12-15,0.0,0.0649,-0.5,NORMAL,-0.42,NORMAL,0.0,NO
 Weekly,negativity,Faroe Islands,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,Fiji,2026-12-15,0.0,0.0058,-0.3,NORMAL,-0.3,NORMAL,0.0,NORMAL
 Weekly,negativity,Finland,2026-12-15,0.0,0.0365,-0.27,NORMAL,-0.27,NORMAL,0.0,NORMAL
-Weekly,negativity,France,2026-12-15,0.125,0.1807,0.05,NORMAL,0.46,NORMAL,1.12,NORMAL
+Weekly,negativity,France,2026-12-15,0.1167,0.1804,0.03,NORMAL,0.46,NORMAL,1.08,NORMAL
 Weekly,negativity,French Polynesia,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,Gabon,2026-12-15,0.0,0.0084,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
 Weekly,negativity,Gambia,2026-12-15,0.0,0.0052,-0.19,NORMAL,-0.19,NORMAL,0.0,NORMAL
@@ -1615,7 +1615,7 @@ Weekly,negativity,Grenada,2026-12-15,0.0,0.0028,-0.2,NORMAL,-0.2,NORMAL,0.0,NORM
 Weekly,negativity,Guadeloupe,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,Guam,2026-12-15,0.0,0.0001,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,Guatemala,2026-12-15,0.0,0.0007,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
-Weekly,negativity,Guinea,2026-12-15,0.0,0.0176,-0.36,NORMAL,-0.36,NORMAL,0.13,NORMAL
+Weekly,negativity,Guinea,2026-12-15,0.05,0.0195,-0.06,NORMAL,-0.19,NORMAL,1.12,NORMAL
 Weekly,negativity,Guinea-Bissau,2026-12-15,0.0,0.0008,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
 Weekly,negativity,Guyana,2026-12-15,0.0,0.0101,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
 Weekly,negativity,Haiti,2026-12-15,0.0,0.0003,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
@@ -1630,9 +1630,9 @@ Weekly,negativity,Ireland,2026-12-15,0.0,0.0233,-0.25,NORMAL,-0.25,NORMAL,1.17,N
 Weekly,negativity,Israel,2026-12-15,0.0,0.2548,-0.01,NORMAL,-0.08,NORMAL,0.0,NORMAL
 Weekly,negativity,Italy,2026-12-15,0.1,0.0974,-0.49,NORMAL,-0.44,NORMAL,0.0,NORMAL
 Weekly,negativity,Jamaica,2026-12-15,0.0,0.0104,-0.16,NORMAL,-0.16,NORMAL,0.0,NORMAL
-Weekly,negativity,Japan,2026-12-15,0.0,0.3994,-0.16,NORMAL,-0.34,NORMAL,0.74,NORMAL
+Weekly,negativity,Japan,2026-12-15,0.1,0.4032,-0.02,NORMAL,-0.27,NORMAL,1.16,NORMAL
 Weekly,negativity,Jordan,2026-12-15,0.0,0.0196,0.39,NORMAL,0.01,NORMAL,1.01,NORMAL
-Weekly,negativity,Kazakhstan,2026-12-15,0.0,0.0445,-0.57,NORMAL,-0.71,NORMAL,0.0,NORMAL
+Weekly,negativity,Kazakhstan,2026-12-15,0.1,0.0483,0.04,NORMAL,-0.38,NORMAL,0.48,NORMAL
 Weekly,negativity,Kenya,2026-12-15,0.0,0.0436,-0.77,NORMAL,-0.77,NORMAL,0.0,NORMAL
 Weekly,negativity,Kiribati,2026-12-15,0.0,0.0007,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
 Weekly,negativity,Kuwait,2026-12-15,0.0,0.0232,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
@@ -1656,7 +1656,7 @@ Weekly,negativity,Marshall Islands,2026-12-15,0.0,0.0017,-0.12,NORMAL,-0.12,NORM
 Weekly,negativity,Martinique,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,Mauritania,2026-12-15,0.0,0.0083,-0.18,NORMAL,-0.18,NORMAL,0.0,NORMAL
 Weekly,negativity,Mauritius,2026-12-15,0.0,0.0069,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Weekly,negativity,Mexico,2026-12-15,0.1,0.076,0.05,NORMAL,-0.06,NORMAL,0.0,NORMAL
+Weekly,negativity,Mexico,2026-12-15,0.15,0.0779,0.16,NORMAL,0.0,NORMAL,0.03,NORMAL
 Weekly,negativity,Micronesia (Federated States of),2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,Moldova,2026-12-15,0.0,0.0153,-0.18,NORMAL,-0.18,NORMAL,0.0,NORMAL
 Weekly,negativity,Monaco,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
@@ -1664,18 +1664,18 @@ Weekly,negativity,Mongolia,2026-12-15,0.0,0.0439,0.39,NORMAL,0.26,NORMAL,0.38,NO
 Weekly,negativity,Montenegro,2026-12-15,0.0,0.0185,-0.29,NORMAL,-0.29,NORMAL,0.0,NORMAL
 Weekly,negativity,Morocco,2026-12-15,0.0,0.0453,-0.36,NORMAL,-0.36,NORMAL,0.63,NORMAL
 Weekly,negativity,Mozambique,2026-12-15,0.0,0.0153,-0.43,NORMAL,-0.43,NORMAL,0.0,NORMAL
-Weekly,negativity,Myanmar (Burma),2026-12-15,0.1,0.096,-0.31,NORMAL,0.22,NORMAL,0.0,NORMAL
+Weekly,negativity,Myanmar (Burma),2026-12-15,0.05,0.0941,-0.38,NORMAL,0.18,NORMAL,0.0,NORMAL
 Weekly,negativity,Namibia,2026-12-15,0.0,0.0082,-0.28,NORMAL,-0.28,NORMAL,0.0,NORMAL
 Weekly,negativity,Nauru,2026-12-15,0.0,0.0091,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
 Weekly,negativity,Nepal,2026-12-15,0.0,0.0709,-0.33,NORMAL,0.48,NORMAL,0.0,NORMAL
-Weekly,negativity,Netherlands,2026-12-15,0.0,0.1021,0.66,NORMAL,0.33,NORMAL,0.24,NORMAL
+Weekly,negativity,Netherlands,2026-12-15,0.5,0.121,1.36,NORMAL,0.72,NORMAL,2.65,NORMAL
 Weekly,negativity,New Caledonia,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,New Zealand,2026-12-15,0.0,0.0512,-0.11,NORMAL,-0.2,NORMAL,0.0,NORMAL
 Weekly,negativity,Nicaragua,2026-12-15,0.0,0.0069,0.58,NORMAL,1.38,NORMAL,5.97,RED
 Weekly,negativity,Niger,2026-12-15,0.0,0.0021,-0.04,NORMAL,-0.04,NORMAL,0.0,NORMAL
 Weekly,negativity,Nigeria,2026-12-15,0.0,0.0369,-0.03,NORMAL,-0.14,NORMAL,0.0,NORMAL
 Weekly,negativity,Niue,2026-12-15,0.0,0.0002,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
-Weekly,negativity,North Korea,2026-12-15,0.0,0.0765,-0.08,NORMAL,-0.1,NORMAL,0.0,NORMAL
+Weekly,negativity,North Korea,2026-12-15,0.1,0.0803,0.08,NORMAL,-0.02,NORMAL,0.0,NORMAL
 Weekly,negativity,North Macedonia,2026-12-15,0.0,0.0031,-0.2,NORMAL,-0.2,NORMAL,0.0,NORMAL
 Weekly,negativity,Northern Mariana Islands,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,Norway,2026-12-15,0.1,0.065,-0.24,NORMAL,-0.33,NORMAL,0.0,NORMAL
@@ -1689,18 +1689,18 @@ Weekly,negativity,Paraguay,2026-12-15,0.0,0.0237,-0.23,NORMAL,-0.23,NORMAL,3.38,
 Weekly,negativity,Peru,2026-12-15,0.0,0.0523,-0.64,NORMAL,-0.46,NORMAL,0.0,NORMAL
 Weekly,negativity,Philippines,2026-12-15,0.0,0.2401,-0.6,NORMAL,-0.46,NORMAL,0.0,NORMAL
 Weekly,negativity,Poland,2026-12-15,0.0,0.0475,0.8,NORMAL,0.35,NORMAL,0.62,NORMAL
-Weekly,negativity,Portugal,2026-12-15,0.0,0.051,-0.12,NORMAL,-0.22,NORMAL,0.0,NORMAL
+Weekly,negativity,Portugal,2026-12-15,0.5,0.0699,0.84,NORMAL,0.32,NORMAL,2.34,NORMAL
 Weekly,negativity,Puerto Rico,2026-12-15,0.0,0.0001,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,Qatar,2026-12-15,0.0,0.0597,-0.27,NORMAL,-0.27,NORMAL,0.0,NORMAL
 Weekly,negativity,Romania,2026-12-15,0.0,0.0118,-0.16,NORMAL,-0.16,NORMAL,0.0,NORMAL
 Weekly,negativity,Russia,2026-12-15,0.1,0.188,0.35,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Weekly,negativity,Rwanda,2026-12-15,0.0,0.0158,-0.33,NORMAL,-0.33,NORMAL,0.0,NORMAL
+Weekly,negativity,Rwanda,2026-12-15,0.1,0.0195,0.28,NORMAL,0.01,NORMAL,1.23,NORMAL
 Weekly,negativity,Réunion,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,Samoa,2026-12-15,0.0,0.0011,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
 Weekly,negativity,San Marino,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Weekly,negativity,Saudi Arabia,2026-12-15,0.1,0.1158,-0.43,NORMAL,-0.19,NORMAL,0.0,NORMAL
+Weekly,negativity,Saudi Arabia,2026-12-15,0.15,0.1177,-0.35,NORMAL,-0.14,NORMAL,0.0,NORMAL
 Weekly,negativity,Senegal,2026-12-15,0.0,0.0244,-0.27,NORMAL,-0.27,NORMAL,0.0,NORMAL
-Weekly,negativity,Serbia,2026-12-15,0.0,0.0282,-0.23,NORMAL,-0.23,NORMAL,0.0,NORMAL
+Weekly,negativity,Serbia,2026-12-15,0.3,0.0395,0.48,NORMAL,0.16,NORMAL,1.5,NORMAL
 Weekly,negativity,Seychelles,2026-12-15,0.0,0.0244,-0.24,NORMAL,-0.24,NORMAL,0.0,NORMAL
 Weekly,negativity,Sierra Leone,2026-12-15,0.0,0.0066,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
 Weekly,negativity,Singapore,2026-12-15,0.1,0.1134,-0.16,NORMAL,-0.2,NORMAL,0.0,NORMAL
@@ -1709,9 +1709,9 @@ Weekly,negativity,Slovenia,2026-12-15,0.0,0.0083,-0.25,NORMAL,-0.25,NORMAL,0.0,N
 Weekly,negativity,Solomon Islands,2026-12-15,0.0,0.0111,-0.16,NORMAL,-0.16,NORMAL,0.0,NORMAL
 Weekly,negativity,Somalia,2026-12-15,0.0,0.0123,-0.27,NORMAL,-0.27,NORMAL,0.46,NORMAL
 Weekly,negativity,South Africa,2026-12-15,0.0,0.0637,-0.57,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Weekly,negativity,South Korea,2026-12-15,0.0,0.1462,-0.26,NORMAL,-0.33,NORMAL,0.0,NORMAL
+Weekly,negativity,South Korea,2026-12-15,0.1167,0.1506,-0.02,NORMAL,-0.2,NORMAL,0.0,NORMAL
 Weekly,negativity,South Sudan,2026-12-15,0.0,0.0077,-0.17,NORMAL,-0.17,NORMAL,0.0,NORMAL
-Weekly,negativity,Spain,2026-12-15,0.1,0.0863,-0.34,NORMAL,-0.43,NORMAL,0.0,NORMAL
+Weekly,negativity,Spain,2026-12-15,0.3,0.0939,0.2,NORMAL,-0.12,NORMAL,1.33,NORMAL
 Weekly,negativity,Sri Lanka,2026-12-15,0.0,0.0261,-0.12,NORMAL,-0.2,NORMAL,0.0,NORMAL
 Weekly,negativity,St. Helena,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,St. Kitts & Nevis,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
@@ -1724,10 +1724,10 @@ Weekly,negativity,Sweden,2026-12-15,0.0,0.0498,-0.37,NORMAL,0.53,NORMAL,0.23,NOR
 Weekly,negativity,Switzerland,2026-12-15,0.0,0.0582,-0.4,NORMAL,-0.19,NORMAL,0.0,NORMAL
 Weekly,negativity,Syria,2026-12-15,0.0,0.0277,-0.23,NORMAL,-0.23,NORMAL,0.0,NORMAL
 Weekly,negativity,São Tomé & Príncipe,2026-12-15,0.0,0.002,-0.26,NORMAL,-0.26,NORMAL,0.0,NORMAL
-Weekly,negativity,Taiwan,2026-12-15,0.175,0.2318,-0.52,NORMAL,-0.6,NORMAL,0.0,NORMAL
+Weekly,negativity,Taiwan,2026-12-15,0.1333,0.2302,-0.58,NORMAL,-0.63,NORMAL,0.0,NORMAL
 Weekly,negativity,Tajikistan,2026-12-15,0.0,0.0196,-0.34,NORMAL,-0.34,NORMAL,0.0,NORMAL
 Weekly,negativity,Tanzania,2026-12-15,0.0,0.0414,-0.52,NORMAL,-0.52,NORMAL,0.0,NORMAL
-Weekly,negativity,Thailand,2026-12-15,0.2,0.0946,0.2,NORMAL,0.13,NORMAL,0.56,NORMAL
+Weekly,negativity,Thailand,2026-12-15,0.125,0.0918,-0.04,NORMAL,-0.01,NORMAL,0.0,NORMAL
 Weekly,negativity,Timor-Leste,2026-12-15,0.0,0.0049,-0.21,NORMAL,-0.21,NORMAL,0.0,NORMAL
 Weekly,negativity,Togo,2026-12-15,0.0,0.0035,-0.27,NORMAL,-0.27,NORMAL,5.84,RED
 Weekly,negativity,Tonga,2026-12-15,0.0,0.0042,-0.27,NORMAL,-0.27,NORMAL,0.0,NORMAL
@@ -1736,13 +1736,13 @@ Weekly,negativity,Tunisia,2026-12-15,0.0,0.0159,-0.21,NORMAL,-0.21,NORMAL,0.0,NO
 Weekly,negativity,Turkey,2026-12-15,0.15,0.0707,0.09,NORMAL,-0.01,NORMAL,0.0,NORMAL
 Weekly,negativity,Turkmenistan,2026-12-15,0.0,0.0104,-0.27,NORMAL,-0.27,NORMAL,0.0,NORMAL
 Weekly,negativity,Tuvalu,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Weekly,negativity,UK,2026-12-15,0.1,0.1344,-0.21,NORMAL,0.08,NORMAL,0.0,NORMAL
-Weekly,negativity,US,2026-12-15,0.1071,0.2277,-0.57,NORMAL,-0.54,NORMAL,0.0,NORMAL
+Weekly,negativity,UK,2026-12-15,0.1333,0.1357,-0.14,NORMAL,0.12,NORMAL,0.0,NORMAL
+Weekly,negativity,US,2026-12-15,0.0958,0.2273,-0.59,NORMAL,-0.55,NORMAL,0.0,NORMAL
 Weekly,negativity,Uganda,2026-12-15,0.0,0.0329,-0.25,NORMAL,-0.1,NORMAL,0.0,NORMAL
 Weekly,negativity,Ukraine,2026-12-15,0.1,0.1015,-0.17,NORMAL,-0.16,NORMAL,0.0,NORMAL
 Weekly,negativity,United Arab Emirates,2026-12-15,0.0,0.1025,-0.46,NORMAL,-0.28,NORMAL,0.0,NORMAL
 Weekly,negativity,Uruguay,2026-12-15,0.0,0.0063,-0.16,NORMAL,-0.16,NORMAL,0.0,NORMAL
-Weekly,negativity,Uzbekistan,2026-12-15,0.0,0.0594,-0.75,NORMAL,0.64,NORMAL,1.33,NORMAL
+Weekly,negativity,Uzbekistan,2026-12-15,0.05,0.0613,-0.57,NORMAL,0.75,NORMAL,1.95,NORMAL
 Weekly,negativity,Vanuatu,2026-12-15,0.0,0.0003,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
 Weekly,negativity,Vatican City,2026-12-15,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Weekly,negativity,Venezuela,2026-12-15,0.0,0.0515,-0.22,NORMAL,-0.22,NORMAL,0.0,NORMAL
@@ -1849,14 +1849,14 @@ Monthly,deepseek,Ireland,2026-12-01,0.0,0.0017,1.29,NORMAL,0.64,NORMAL,2.75,NORM
 Monthly,deepseek,Israel,2026-12-01,0.0,0.0053,-0.22,NORMAL,-0.36,NORMAL,0.0,NORMAL
 Monthly,deepseek,Italy,2026-12-01,0.0,0.0013,-0.48,NORMAL,-0.41,NORMAL,0.0,NORMAL
 Monthly,deepseek,Jamaica,2026-12-01,0.0,0.0013,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
-Monthly,deepseek,Japan,2026-12-01,0.0086,0.0157,-0.39,NORMAL,-0.05,NORMAL,2.54,NORMAL
+Monthly,deepseek,Japan,2026-12-01,0.008,0.0156,-0.39,NORMAL,-0.06,NORMAL,2.51,NORMAL
 Monthly,deepseek,Jordan,2026-12-01,0.0,0.0011,0.28,NORMAL,0.05,NORMAL,0.0,NORMAL
 Monthly,deepseek,Kazakhstan,2026-12-01,0.0,0.0019,-0.71,NORMAL,-0.71,NORMAL,0.0,NORMAL
 Monthly,deepseek,Kenya,2026-12-01,0.0,0.0008,-0.66,NORMAL,-0.42,NORMAL,2.74,NORMAL
 Monthly,deepseek,Kiribati,2026-12-01,0.0,0.0004,-0.82,NORMAL,-0.82,NORMAL,0.0,NORMAL
 Monthly,deepseek,Kuwait,2026-12-01,0.0,0.0012,-0.27,NORMAL,-0.27,NORMAL,0.0,NORMAL
 Monthly,deepseek,Kyrgyzstan,2026-12-01,0.0,0.005,-0.47,NORMAL,0.42,NORMAL,6.15,RED
-Monthly,deepseek,Laos,2026-12-01,0.0006,0.0017,-0.05,NORMAL,0.08,NORMAL,2.63,NORMAL
+Monthly,deepseek,Laos,2026-12-01,0.0006,0.0017,-0.05,NORMAL,0.08,NORMAL,2.62,NORMAL
 Monthly,deepseek,Latvia,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,deepseek,Lebanon,2026-12-01,0.0,0.0012,-0.4,NORMAL,-0.4,NORMAL,0.0,NORMAL
 Monthly,deepseek,Lesotho,2026-12-01,0.0,0.0005,-0.16,NORMAL,-0.16,NORMAL,0.0,NORMAL
@@ -1943,7 +1943,7 @@ Monthly,deepseek,Sweden,2026-12-01,0.0,0.0004,-0.26,NORMAL,-0.26,NORMAL,0.0,NORM
 Monthly,deepseek,Switzerland,2026-12-01,0.0,0.0011,-0.42,NORMAL,-0.27,NORMAL,0.0,NORMAL
 Monthly,deepseek,Syria,2026-12-01,0.0,0.0014,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
 Monthly,deepseek,São Tomé & Príncipe,2026-12-01,0.0,0.0005,-0.26,NORMAL,-0.26,NORMAL,0.67,NORMAL
-Monthly,deepseek,Taiwan,2026-12-01,0.004,0.0279,-0.52,NORMAL,-0.46,NORMAL,0.0,NORMAL
+Monthly,deepseek,Taiwan,2026-12-01,0.0035,0.0278,-0.53,NORMAL,-0.46,NORMAL,0.0,NORMAL
 Monthly,deepseek,Tajikistan,2026-12-01,0.0,0.0029,-0.34,NORMAL,-0.34,NORMAL,0.0,NORMAL
 Monthly,deepseek,Tanzania,2026-12-01,0.0,0.0013,-0.37,NORMAL,-0.26,NORMAL,0.0,NORMAL
 Monthly,deepseek,Thailand,2026-12-01,0.0,0.0049,-0.34,NORMAL,-0.28,NORMAL,0.32,NORMAL
@@ -1956,7 +1956,7 @@ Monthly,deepseek,Turkey,2026-12-01,0.0,0.0044,-0.26,NORMAL,-0.22,NORMAL,4.83,YEL
 Monthly,deepseek,Turkmenistan,2026-12-01,0.0,0.0021,-0.52,NORMAL,-0.52,NORMAL,0.0,NORMAL
 Monthly,deepseek,Tuvalu,2026-12-01,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Monthly,deepseek,UK,2026-12-01,0.0,0.0025,-0.57,NORMAL,-0.54,NORMAL,0.0,NORMAL
-Monthly,deepseek,US,2026-12-01,0.0018,0.0114,-1.01,NORMAL,-0.35,NORMAL,0.0,NORMAL
+Monthly,deepseek,US,2026-12-01,0.0016,0.0114,-1.01,NORMAL,-0.35,NORMAL,0.0,NORMAL
 Monthly,deepseek,Uganda,2026-12-01,0.0,0.0019,-0.47,NORMAL,0.02,NORMAL,4.87,YELLOW
 Monthly,deepseek,Ukraine,2026-12-01,0.0,0.0026,-0.4,NORMAL,-0.4,NORMAL,0.0,NORMAL
 Monthly,deepseek,United Arab Emirates,2026-12-01,0.0,0.0015,-0.36,NORMAL,-0.26,NORMAL,4.05,YELLOW
@@ -2175,7 +2175,7 @@ Monthly,lexicon,Turkey,2026-12-01,0.0,0.0,-0.23,NORMAL,-0.23,NORMAL,0.0,NORMAL
 Monthly,lexicon,Turkmenistan,2026-12-01,0.0,0.0,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
 Monthly,lexicon,Tuvalu,2026-12-01,0.0,0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Monthly,lexicon,UK,2026-12-01,0.0,0.0,-0.36,NORMAL,-0.36,NORMAL,0.0,NORMAL
-Monthly,lexicon,US,2026-12-01,0.0,0.0001,-0.7,NORMAL,-0.24,NORMAL,0.0,NORMAL
+Monthly,lexicon,US,2026-12-01,0.0,0.0001,-0.71,NORMAL,-0.24,NORMAL,0.0,NORMAL
 Monthly,lexicon,Uganda,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,lexicon,Ukraine,2026-12-01,0.0,0.0003,1.2,NORMAL,0.56,NORMAL,4.57,YELLOW
 Monthly,lexicon,United Arab Emirates,2026-12-01,0.0,0.0,-0.14,NORMAL,-0.14,NORMAL,0.0,NORMAL
@@ -2216,7 +2216,7 @@ Monthly,lss,Bhutan,2026-12-01,0.0,-0.0141,0.04,NORMAL,0.04,NORMAL,0.0,NORMAL
 Monthly,lss,Bolivia,2026-12-01,0.0,-0.0796,0.27,NORMAL,0.27,NORMAL,0.69,NORMAL
 Monthly,lss,Bosnia & Herzegovina,2026-12-01,0.0,-0.0957,0.22,NORMAL,0.22,NORMAL,0.0,NORMAL
 Monthly,lss,Botswana,2026-12-01,0.0,-0.1371,0.22,NORMAL,0.23,NORMAL,0.48,NORMAL
-Monthly,lss,Brazil,2026-12-01,-0.0118,-0.153,0.34,NORMAL,0.34,NORMAL,4.27,YELLOW
+Monthly,lss,Brazil,2026-12-01,-0.013,-0.1531,0.34,NORMAL,0.34,NORMAL,4.27,YELLOW
 Monthly,lss,British Virgin Islands,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,lss,Brunei,2026-12-01,0.0,-0.1468,0.32,NORMAL,0.35,NORMAL,2.13,NORMAL
 Monthly,lss,Bulgaria,2026-12-01,0.0,-0.1897,0.26,NORMAL,0.26,NORMAL,0.98,NORMAL
@@ -2258,7 +2258,7 @@ Monthly,lss,Ethiopia,2026-12-01,-0.0243,-0.1493,0.38,NORMAL,0.39,NORMAL,4.51,YEL
 Monthly,lss,Faroe Islands,2026-12-01,0.0,-0.0014,0.16,NORMAL,0.16,NORMAL,0.0,NORMAL
 Monthly,lss,Fiji,2026-12-01,-0.0326,-0.1004,0.09,NORMAL,0.09,NORMAL,0.0,NORMAL
 Monthly,lss,Finland,2026-12-01,0.0,-0.1079,0.19,NORMAL,0.19,NORMAL,0.0,NORMAL
-Monthly,lss,France,2026-12-01,-0.0118,-0.3038,0.52,NORMAL,0.51,NORMAL,12.95,RED
+Monthly,lss,France,2026-12-01,-0.0131,-0.3039,0.52,NORMAL,0.51,NORMAL,12.95,RED
 Monthly,lss,French Polynesia,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,lss,Gabon,2026-12-01,0.0,-0.0956,0.31,NORMAL,0.31,NORMAL,0.17,NORMAL
 Monthly,lss,Gambia,2026-12-01,-0.0174,-0.1833,0.24,NORMAL,0.24,NORMAL,0.23,NORMAL
@@ -2272,7 +2272,7 @@ Monthly,lss,Grenada,2026-12-01,0.0,-0.0467,0.14,NORMAL,0.13,NORMAL,0.0,NORMAL
 Monthly,lss,Guadeloupe,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,lss,Guam,2026-12-01,0.0,0.0028,-0.05,NORMAL,-0.05,NORMAL,0.0,NORMAL
 Monthly,lss,Guatemala,2026-12-01,0.0,0.0171,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
-Monthly,lss,Guinea,2026-12-01,0.0,-0.176,0.26,NORMAL,0.26,NORMAL,0.53,NORMAL
+Monthly,lss,Guinea,2026-12-01,-0.0366,-0.1789,0.24,NORMAL,0.26,NORMAL,0.47,NORMAL
 Monthly,lss,Guinea-Bissau,2026-12-01,0.0,-0.0455,1.07,NORMAL,1.07,NORMAL,0.0,NORMAL
 Monthly,lss,Guyana,2026-12-01,0.0,-0.118,0.25,NORMAL,0.26,NORMAL,0.0,NORMAL
 Monthly,lss,Haiti,2026-12-01,0.0,0.0212,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
@@ -2287,14 +2287,14 @@ Monthly,lss,Ireland,2026-12-01,0.0,-0.1089,0.21,NORMAL,0.21,NORMAL,0.0,NORMAL
 Monthly,lss,Israel,2026-12-01,0.0279,0.2228,-0.28,NORMAL,-0.28,NORMAL,0.0,NORMAL
 Monthly,lss,Italy,2026-12-01,-0.0235,-0.3123,0.46,NORMAL,0.46,NORMAL,8.76,RED
 Monthly,lss,Jamaica,2026-12-01,0.0,-0.095,0.17,NORMAL,0.16,NORMAL,1.65,NORMAL
-Monthly,lss,Japan,2026-12-01,0.003,-0.1232,0.24,NORMAL,0.24,NORMAL,4.69,YELLOW
+Monthly,lss,Japan,2026-12-01,0.0017,-0.1233,0.23,NORMAL,0.24,NORMAL,4.69,YELLOW
 Monthly,lss,Jordan,2026-12-01,-0.0005,-0.116,0.2,NORMAL,0.2,NORMAL,0.0,NORMAL
-Monthly,lss,Kazakhstan,2026-12-01,-0.0217,-0.2975,0.58,NORMAL,0.58,NORMAL,9.36,RED
+Monthly,lss,Kazakhstan,2026-12-01,-0.0187,-0.2973,0.59,NORMAL,0.58,NORMAL,9.37,RED
 Monthly,lss,Kenya,2026-12-01,0.0,-0.1768,0.53,NORMAL,0.5,NORMAL,7.25,RED
 Monthly,lss,Kiribati,2026-12-01,0.0,-0.0716,0.14,NORMAL,0.14,NORMAL,0.0,NORMAL
 Monthly,lss,Kuwait,2026-12-01,0.0,-0.1952,0.5,NORMAL,0.5,NORMAL,5.57,RED
 Monthly,lss,Kyrgyzstan,2026-12-01,0.0,-0.2522,0.53,NORMAL,0.52,NORMAL,8.03,RED
-Monthly,lss,Laos,2026-12-01,-0.0248,-0.2162,0.6,NORMAL,0.61,NORMAL,11.76,RED
+Monthly,lss,Laos,2026-12-01,-0.024,-0.2162,0.6,NORMAL,0.61,NORMAL,11.76,RED
 Monthly,lss,Latvia,2026-12-01,0.0,-0.0709,0.29,NORMAL,0.29,NORMAL,0.0,NORMAL
 Monthly,lss,Lebanon,2026-12-01,0.0,-0.0642,0.15,NORMAL,0.15,NORMAL,0.0,NORMAL
 Monthly,lss,Lesotho,2026-12-01,-0.0258,-0.0363,0.12,NORMAL,0.14,NORMAL,0.0,NORMAL
@@ -2313,7 +2313,7 @@ Monthly,lss,Marshall Islands,2026-12-01,0.0,0.0084,-0.05,NORMAL,-0.05,NORMAL,0.0
 Monthly,lss,Martinique,2026-12-01,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Monthly,lss,Mauritania,2026-12-01,0.0,-0.1423,0.33,NORMAL,0.32,NORMAL,1.11,NORMAL
 Monthly,lss,Mauritius,2026-12-01,0.0,-0.0809,0.13,NORMAL,0.13,NORMAL,0.0,NORMAL
-Monthly,lss,Mexico,2026-12-01,-0.024,-0.1983,0.27,NORMAL,0.28,NORMAL,2.27,NORMAL
+Monthly,lss,Mexico,2026-12-01,-0.0156,-0.1976,0.28,NORMAL,0.28,NORMAL,2.28,NORMAL
 Monthly,lss,Micronesia (Federated States of),2026-12-01,0.0,-0.0514,0.2,NORMAL,0.2,NORMAL,0.0,NORMAL
 Monthly,lss,Moldova,2026-12-01,0.0,-0.0475,0.12,NORMAL,0.12,NORMAL,0.0,NORMAL
 Monthly,lss,Monaco,2026-12-01,0.0,-0.0198,0.11,NORMAL,0.11,NORMAL,0.0,NORMAL
@@ -2321,18 +2321,18 @@ Monthly,lss,Mongolia,2026-12-01,-0.0093,-0.2156,0.49,NORMAL,0.48,NORMAL,7.08,RED
 Monthly,lss,Montenegro,2026-12-01,0.0,-0.037,0.93,NORMAL,0.6,NORMAL,0.0,NORMAL
 Monthly,lss,Morocco,2026-12-01,-0.0115,-0.266,0.32,NORMAL,0.34,NORMAL,3.64,YELLOW
 Monthly,lss,Mozambique,2026-12-01,0.0,-0.1372,0.2,NORMAL,0.2,NORMAL,0.0,NORMAL
-Monthly,lss,Myanmar (Burma),2026-12-01,0.006,-0.0296,0.08,NORMAL,0.06,NORMAL,0.0,NORMAL
+Monthly,lss,Myanmar (Burma),2026-12-01,-0.0022,-0.0303,0.07,NORMAL,0.06,NORMAL,0.0,NORMAL
 Monthly,lss,Namibia,2026-12-01,0.0,-0.1788,0.45,NORMAL,0.45,NORMAL,1.94,NORMAL
 Monthly,lss,Nauru,2026-12-01,0.0,-0.003,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
 Monthly,lss,Nepal,2026-12-01,-0.0154,-0.2256,0.4,NORMAL,0.4,NORMAL,3.93,YELLOW
-Monthly,lss,Netherlands,2026-12-01,0.0088,-0.2239,0.45,NORMAL,0.44,NORMAL,6.48,RED
+Monthly,lss,Netherlands,2026-12-01,0.0036,-0.2243,0.45,NORMAL,0.44,NORMAL,6.47,RED
 Monthly,lss,New Caledonia,2026-12-01,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Monthly,lss,New Zealand,2026-12-01,-0.0019,-0.3214,0.37,NORMAL,0.37,NORMAL,4.17,YELLOW
 Monthly,lss,Nicaragua,2026-12-01,-0.0223,-0.0447,0.11,NORMAL,0.13,NORMAL,0.0,NORMAL
 Monthly,lss,Niger,2026-12-01,0.0,-0.025,0.08,NORMAL,0.08,NORMAL,0.0,NORMAL
 Monthly,lss,Nigeria,2026-12-01,-0.0019,-0.1496,0.51,NORMAL,0.5,NORMAL,2.4,NORMAL
 Monthly,lss,Niue,2026-12-01,0.0,-0.0069,0.22,NORMAL,0.22,NORMAL,0.0,NORMAL
-Monthly,lss,North Korea,2026-12-01,-0.029,-0.3226,0.39,NORMAL,0.4,NORMAL,6.47,RED
+Monthly,lss,North Korea,2026-12-01,-0.0276,-0.3225,0.39,NORMAL,0.4,NORMAL,6.47,RED
 Monthly,lss,North Macedonia,2026-12-01,0.0,-0.0772,0.12,NORMAL,0.12,NORMAL,0.0,NORMAL
 Monthly,lss,Northern Mariana Islands,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,lss,Norway,2026-12-01,-0.0294,-0.0747,0.27,NORMAL,0.28,NORMAL,2.69,NORMAL
@@ -2346,18 +2346,18 @@ Monthly,lss,Paraguay,2026-12-01,0.0,-0.0076,0.24,NORMAL,0.18,NORMAL,0.0,NORMAL
 Monthly,lss,Peru,2026-12-01,0.0,-0.2674,0.58,NORMAL,0.57,NORMAL,10.47,RED
 Monthly,lss,Philippines,2026-12-01,-0.009,0.1751,-0.33,NORMAL,-0.33,NORMAL,0.0,NORMAL
 Monthly,lss,Poland,2026-12-01,-0.0108,-0.217,0.45,NORMAL,0.45,NORMAL,5.9,RED
-Monthly,lss,Portugal,2026-12-01,-0.0019,-0.2035,0.57,NORMAL,0.55,NORMAL,4.9,YELLOW
+Monthly,lss,Portugal,2026-12-01,-0.0018,-0.2035,0.57,NORMAL,0.55,NORMAL,4.9,YELLOW
 Monthly,lss,Puerto Rico,2026-12-01,0.0,-0.0147,0.07,NORMAL,0.07,NORMAL,0.0,NORMAL
 Monthly,lss,Qatar,2026-12-01,-0.0115,-0.1582,0.38,NORMAL,0.39,NORMAL,4.05,YELLOW
 Monthly,lss,Romania,2026-12-01,0.0,-0.1989,0.27,NORMAL,0.28,NORMAL,3.96,YELLOW
 Monthly,lss,Russia,2026-12-01,0.0008,-0.178,0.37,NORMAL,0.38,NORMAL,5.21,RED
-Monthly,lss,Rwanda,2026-12-01,-0.0092,-0.1612,0.52,NORMAL,0.53,NORMAL,4.71,YELLOW
+Monthly,lss,Rwanda,2026-12-01,-0.0094,-0.1612,0.52,NORMAL,0.53,NORMAL,4.71,YELLOW
 Monthly,lss,Réunion,2026-12-01,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Monthly,lss,Samoa,2026-12-01,0.0,-0.0509,0.09,NORMAL,0.09,NORMAL,0.0,NORMAL
 Monthly,lss,San Marino,2026-12-01,0.0,-0.0152,0.1,NORMAL,0.1,NORMAL,0.0,NORMAL
-Monthly,lss,Saudi Arabia,2026-12-01,-0.0055,-0.168,0.48,NORMAL,0.45,NORMAL,6.8,RED
+Monthly,lss,Saudi Arabia,2026-12-01,0.002,-0.1674,0.48,NORMAL,0.45,NORMAL,6.82,RED
 Monthly,lss,Senegal,2026-12-01,0.0,-0.0979,0.23,NORMAL,0.22,NORMAL,0.0,NORMAL
-Monthly,lss,Serbia,2026-12-01,0.0,-0.227,0.56,NORMAL,0.56,NORMAL,8.49,RED
+Monthly,lss,Serbia,2026-12-01,0.0075,-0.2264,0.56,NORMAL,0.56,NORMAL,8.5,RED
 Monthly,lss,Seychelles,2026-12-01,0.0,-0.1379,0.28,NORMAL,0.28,NORMAL,0.93,NORMAL
 Monthly,lss,Sierra Leone,2026-12-01,0.0,-0.1341,0.27,NORMAL,0.26,NORMAL,0.0,NORMAL
 Monthly,lss,Singapore,2026-12-01,-0.0257,-0.2121,0.51,NORMAL,0.52,NORMAL,9.51,RED
@@ -2366,9 +2366,9 @@ Monthly,lss,Slovenia,2026-12-01,0.0,-0.0313,0.06,NORMAL,0.05,NORMAL,0.0,NORMAL
 Monthly,lss,Solomon Islands,2026-12-01,0.0,-0.0695,0.26,NORMAL,0.27,NORMAL,0.0,NORMAL
 Monthly,lss,Somalia,2026-12-01,0.0,-0.0421,0.25,NORMAL,0.22,NORMAL,0.0,NORMAL
 Monthly,lss,South Africa,2026-12-01,-0.0245,-0.1439,0.41,NORMAL,0.42,NORMAL,8.14,RED
-Monthly,lss,South Korea,2026-12-01,-0.012,-0.1869,0.46,NORMAL,0.46,NORMAL,7.88,RED
+Monthly,lss,South Korea,2026-12-01,-0.0101,-0.1867,0.46,NORMAL,0.46,NORMAL,7.89,RED
 Monthly,lss,South Sudan,2026-12-01,0.0,-0.1231,0.16,NORMAL,0.16,NORMAL,0.0,NORMAL
-Monthly,lss,Spain,2026-12-01,-0.0259,-0.2315,0.46,NORMAL,0.46,NORMAL,7.32,RED
+Monthly,lss,Spain,2026-12-01,-0.0199,-0.231,0.47,NORMAL,0.46,NORMAL,7.34,RED
 Monthly,lss,Sri Lanka,2026-12-01,-0.0282,-0.2637,0.42,NORMAL,0.41,NORMAL,4.64,YELLOW
 Monthly,lss,St. Helena,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,lss,St. Kitts & Nevis,2026-12-01,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
@@ -2381,10 +2381,10 @@ Monthly,lss,Sweden,2026-12-01,0.0,-0.2056,0.46,NORMAL,0.43,NORMAL,2.66,NORMAL
 Monthly,lss,Switzerland,2026-12-01,0.0,-0.137,0.37,NORMAL,0.35,NORMAL,3.6,YELLOW
 Monthly,lss,Syria,2026-12-01,0.0,0.0171,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
 Monthly,lss,São Tomé & Príncipe,2026-12-01,0.0,-0.0264,1.13,NORMAL,1.13,NORMAL,0.0,NORMAL
-Monthly,lss,Taiwan,2026-12-01,-0.0153,0.0544,-0.12,NORMAL,-0.12,NORMAL,0.0,NORMAL
+Monthly,lss,Taiwan,2026-12-01,-0.0162,0.0544,-0.13,NORMAL,-0.12,NORMAL,0.0,NORMAL
 Monthly,lss,Tajikistan,2026-12-01,0.0,-0.2286,0.56,NORMAL,0.55,NORMAL,6.84,RED
 Monthly,lss,Tanzania,2026-12-01,0.0,-0.2561,0.56,NORMAL,0.56,NORMAL,7.85,RED
-Monthly,lss,Thailand,2026-12-01,-0.012,-0.2385,0.52,NORMAL,0.52,NORMAL,9.8,RED
+Monthly,lss,Thailand,2026-12-01,-0.0137,-0.2387,0.52,NORMAL,0.52,NORMAL,9.79,RED
 Monthly,lss,Timor-Leste,2026-12-01,0.0,-0.0983,0.35,NORMAL,0.33,NORMAL,0.1,NORMAL
 Monthly,lss,Togo,2026-12-01,0.0,-0.0696,0.12,NORMAL,0.13,NORMAL,0.0,NORMAL
 Monthly,lss,Tonga,2026-12-01,0.0,-0.0499,0.14,NORMAL,0.15,NORMAL,0.0,NORMAL
@@ -2393,13 +2393,13 @@ Monthly,lss,Tunisia,2026-12-01,0.0,-0.1906,0.44,NORMAL,0.44,NORMAL,4.68,YELLOW
 Monthly,lss,Turkey,2026-12-01,-0.0112,-0.1983,0.41,NORMAL,0.41,NORMAL,4.41,YELLOW
 Monthly,lss,Turkmenistan,2026-12-01,0.0,-0.2688,0.42,NORMAL,0.43,NORMAL,5.52,RED
 Monthly,lss,Tuvalu,2026-12-01,0.0,-0.0,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
-Monthly,lss,UK,2026-12-01,-0.013,-0.2308,0.4,NORMAL,0.4,NORMAL,7.06,RED
-Monthly,lss,US,2026-12-01,-0.012,-0.0262,0.03,NORMAL,0.04,NORMAL,0.0,NORMAL
+Monthly,lss,UK,2026-12-01,-0.0105,-0.2306,0.4,NORMAL,0.4,NORMAL,7.06,RED
+Monthly,lss,US,2026-12-01,-0.0119,-0.0262,0.03,NORMAL,0.04,NORMAL,0.0,NORMAL
 Monthly,lss,Uganda,2026-12-01,0.0,-0.144,0.37,NORMAL,0.39,NORMAL,3.05,YELLOW
 Monthly,lss,Ukraine,2026-12-01,-0.0086,-0.0292,0.04,NORMAL,0.04,NORMAL,0.0,NORMAL
 Monthly,lss,United Arab Emirates,2026-12-01,-0.0196,-0.2769,0.48,NORMAL,0.48,NORMAL,9.28,RED
 Monthly,lss,Uruguay,2026-12-01,0.0,-0.1294,0.26,NORMAL,0.28,NORMAL,0.0,NORMAL
-Monthly,lss,Uzbekistan,2026-12-01,-0.022,-0.2708,0.59,NORMAL,0.6,NORMAL,11.49,RED
+Monthly,lss,Uzbekistan,2026-12-01,-0.0293,-0.2714,0.59,NORMAL,0.59,NORMAL,11.47,RED
 Monthly,lss,Vanuatu,2026-12-01,0.0,-0.0629,0.25,NORMAL,0.25,NORMAL,0.0,NORMAL
 Monthly,lss,Vatican City,2026-12-01,0.0,-0.0001,0.0,NORMAL,0.0,NORMAL,0.0,NORMAL
 Monthly,lss,Venezuela,2026-12-01,0.0,-0.0558,0.23,NORMAL,0.23,NORMAL,0.0,NORMAL
@@ -2435,7 +2435,7 @@ Monthly,negativity,Bhutan,2026-12-01,0.0,0.0003,-0.0,NORMAL,-0.0,NORMAL,0.0,NORM
 Monthly,negativity,Bolivia,2026-12-01,0.0,0.0084,-0.42,NORMAL,-0.42,NORMAL,0.0,NORMAL
 Monthly,negativity,Bosnia & Herzegovina,2026-12-01,0.0,0.0105,-0.47,NORMAL,-0.02,NORMAL,0.4,NORMAL
 Monthly,negativity,Botswana,2026-12-01,0.0,0.0176,0.8,NORMAL,0.31,NORMAL,1.03,NORMAL
-Monthly,negativity,Brazil,2026-12-01,0.025,0.0849,-0.53,NORMAL,-0.43,NORMAL,0.0,NORMAL
+Monthly,negativity,Brazil,2026-12-01,0.0143,0.0841,-0.57,NORMAL,-0.45,NORMAL,0.0,NORMAL
 Monthly,negativity,British Virgin Islands,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,negativity,Brunei,2026-12-01,0.0,0.0455,-0.01,NORMAL,-0.17,NORMAL,0.0,NORMAL
 Monthly,negativity,Bulgaria,2026-12-01,0.0,0.0355,0.46,NORMAL,0.37,NORMAL,0.72,NORMAL
@@ -2477,7 +2477,7 @@ Monthly,negativity,Ethiopia,2026-12-01,0.0,0.0669,0.3,NORMAL,0.19,NORMAL,0.33,NO
 Monthly,negativity,Faroe Islands,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,negativity,Fiji,2026-12-01,0.0,0.0345,-0.23,NORMAL,-0.23,NORMAL,0.0,NORMAL
 Monthly,negativity,Finland,2026-12-01,0.0,0.0652,-0.57,NORMAL,0.39,NORMAL,3.7,YELLOW
-Monthly,negativity,France,2026-12-01,0.1958,0.1561,0.61,NORMAL,0.32,NORMAL,11.8,RED
+Monthly,negativity,France,2026-12-01,0.1885,0.1555,0.59,NORMAL,0.31,NORMAL,11.73,RED
 Monthly,negativity,French Polynesia,2026-12-01,0.0,0.0,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
 Monthly,negativity,Gabon,2026-12-01,0.0,0.0324,-0.19,NORMAL,-0.04,NORMAL,0.0,NORMAL
 Monthly,negativity,Gambia,2026-12-01,0.0,0.0143,-0.42,NORMAL,-0.42,NORMAL,0.0,NORMAL
@@ -2491,7 +2491,7 @@ Monthly,negativity,Grenada,2026-12-01,0.0,0.0121,-0.42,NORMAL,0.27,NORMAL,0.0,NO
 Monthly,negativity,Guadeloupe,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,negativity,Guam,2026-12-01,0.0,0.0036,-0.18,NORMAL,-0.18,NORMAL,0.0,NORMAL
 Monthly,negativity,Guatemala,2026-12-01,0.0,0.0102,-0.06,NORMAL,-0.06,NORMAL,0.0,NORMAL
-Monthly,negativity,Guinea,2026-12-01,0.0,0.0388,0.57,NORMAL,0.02,NORMAL,0.49,NORMAL
+Monthly,negativity,Guinea,2026-12-01,0.05,0.0428,0.84,NORMAL,0.15,NORMAL,1.47,NORMAL
 Monthly,negativity,Guinea-Bissau,2026-12-01,0.0,0.0059,-0.26,NORMAL,-0.26,NORMAL,0.0,NORMAL
 Monthly,negativity,Guyana,2026-12-01,0.0,0.0396,-0.22,NORMAL,-0.28,NORMAL,0.0,NORMAL
 Monthly,negativity,Haiti,2026-12-01,0.0,0.0073,-0.36,NORMAL,-0.36,NORMAL,0.0,NORMAL
@@ -2506,14 +2506,14 @@ Monthly,negativity,Ireland,2026-12-01,0.0,0.0452,0.85,NORMAL,0.29,NORMAL,1.03,NO
 Monthly,negativity,Israel,2026-12-01,0.75,0.4364,0.6,NORMAL,0.13,NORMAL,2.18,NORMAL
 Monthly,negativity,Italy,2026-12-01,0.05,0.1095,1.01,NORMAL,0.62,NORMAL,9.38,RED
 Monthly,negativity,Jamaica,2026-12-01,0.0,0.0518,-0.48,NORMAL,-0.29,NORMAL,0.51,NORMAL
-Monthly,negativity,Japan,2026-12-01,0.5429,0.4032,0.26,NORMAL,0.13,NORMAL,14.55,RED
+Monthly,negativity,Japan,2026-12-01,0.5133,0.4008,0.23,NORMAL,0.11,NORMAL,14.41,RED
 Monthly,negativity,Jordan,2026-12-01,0.1,0.0598,-0.08,NORMAL,-0.23,NORMAL,0.49,NORMAL
-Monthly,negativity,Kazakhstan,2026-12-01,0.05,0.0544,0.26,NORMAL,0.24,NORMAL,3.8,YELLOW
+Monthly,negativity,Kazakhstan,2026-12-01,0.0667,0.0557,0.42,NORMAL,0.32,NORMAL,4.4,YELLOW
 Monthly,negativity,Kenya,2026-12-01,0.0,0.0649,0.47,NORMAL,0.31,NORMAL,0.83,NORMAL
 Monthly,negativity,Kiribati,2026-12-01,0.0,0.007,-0.28,NORMAL,-0.28,NORMAL,0.0,NORMAL
 Monthly,negativity,Kuwait,2026-12-01,0.0,0.0514,-0.44,NORMAL,-0.04,NORMAL,1.4,NORMAL
 Monthly,negativity,Kyrgyzstan,2026-12-01,0.0,0.057,-0.03,NORMAL,-0.01,NORMAL,1.17,NORMAL
-Monthly,negativity,Laos,2026-12-01,0.0563,0.0648,0.3,NORMAL,0.49,NORMAL,8.4,RED
+Monthly,negativity,Laos,2026-12-01,0.0529,0.0646,0.27,NORMAL,0.48,NORMAL,8.3,RED
 Monthly,negativity,Latvia,2026-12-01,0.0,0.016,-0.46,NORMAL,-0.46,NORMAL,0.0,NORMAL
 Monthly,negativity,Lebanon,2026-12-01,0.0,0.0663,-0.6,NORMAL,-0.6,NORMAL,0.0,NORMAL
 Monthly,negativity,Lesotho,2026-12-01,0.125,0.033,0.14,NORMAL,-0.13,NORMAL,1.02,NORMAL
@@ -2532,7 +2532,7 @@ Monthly,negativity,Marshall Islands,2026-12-01,0.0,0.0067,-0.24,NORMAL,-0.24,NOR
 Monthly,negativity,Martinique,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,negativity,Mauritania,2026-12-01,0.0,0.0303,-0.46,NORMAL,0.15,NORMAL,0.26,NORMAL
 Monthly,negativity,Mauritius,2026-12-01,0.0,0.0288,0.05,NORMAL,-0.1,NORMAL,0.0,NORMAL
-Monthly,negativity,Mexico,2026-12-01,0.0833,0.1007,-0.33,NORMAL,-0.02,NORMAL,0.0,NORMAL
+Monthly,negativity,Mexico,2026-12-01,0.1125,0.103,-0.26,NORMAL,0.02,NORMAL,0.0,NORMAL
 Monthly,negativity,Micronesia (Federated States of),2026-12-01,0.0,0.0007,-0.02,NORMAL,-0.02,NORMAL,0.0,NORMAL
 Monthly,negativity,Moldova,2026-12-01,0.0,0.0425,-0.08,NORMAL,-0.19,NORMAL,1.38,NORMAL
 Monthly,negativity,Monaco,2026-12-01,0.0,0.0008,-0.01,NORMAL,-0.01,NORMAL,0.0,NORMAL
@@ -2540,18 +2540,18 @@ Monthly,negativity,Mongolia,2026-12-01,0.1667,0.076,0.23,NORMAL,0.16,NORMAL,4.67
 Monthly,negativity,Montenegro,2026-12-01,0.0,0.0421,0.81,NORMAL,0.39,NORMAL,7.64,RED
 Monthly,negativity,Morocco,2026-12-01,0.0,0.1045,-0.4,NORMAL,0.92,NORMAL,5.16,RED
 Monthly,negativity,Mozambique,2026-12-01,0.0,0.0361,-0.03,NORMAL,-0.07,NORMAL,0.0,NORMAL
-Monthly,negativity,Myanmar (Burma),2026-12-01,0.1,0.1981,0.23,NORMAL,0.59,NORMAL,0.62,NORMAL
+Monthly,negativity,Myanmar (Burma),2026-12-01,0.05,0.1941,0.18,NORMAL,0.56,NORMAL,0.41,NORMAL
 Monthly,negativity,Namibia,2026-12-01,0.0,0.0328,-0.55,NORMAL,-0.55,NORMAL,0.0,NORMAL
 Monthly,negativity,Nauru,2026-12-01,0.0,0.038,-0.36,NORMAL,-0.17,NORMAL,0.0,NORMAL
 Monthly,negativity,Nepal,2026-12-01,0.05,0.1187,0.79,NORMAL,0.43,NORMAL,6.65,RED
-Monthly,negativity,Netherlands,2026-12-01,0.7,0.1804,0.86,NORMAL,0.29,NORMAL,8.12,RED
+Monthly,negativity,Netherlands,2026-12-01,0.6,0.1724,0.77,NORMAL,0.24,NORMAL,7.8,RED
 Monthly,negativity,New Caledonia,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,negativity,New Zealand,2026-12-01,0.1,0.1027,-0.07,NORMAL,-0.2,NORMAL,3.86,YELLOW
 Monthly,negativity,Nicaragua,2026-12-01,0.05,0.0235,0.57,NORMAL,0.14,NORMAL,1.24,NORMAL
 Monthly,negativity,Niger,2026-12-01,0.0,0.0162,-0.22,NORMAL,-0.22,NORMAL,0.0,NORMAL
 Monthly,negativity,Nigeria,2026-12-01,0.1,0.0994,-0.46,NORMAL,-0.27,NORMAL,0.64,NORMAL
 Monthly,negativity,Niue,2026-12-01,0.0,0.0008,-0.08,NORMAL,-0.08,NORMAL,0.0,NORMAL
-Monthly,negativity,North Korea,2026-12-01,0.0875,0.1545,-0.32,NORMAL,-0.1,NORMAL,0.99,NORMAL
+Monthly,negativity,North Korea,2026-12-01,0.0889,0.1546,-0.32,NORMAL,-0.1,NORMAL,0.99,NORMAL
 Monthly,negativity,North Macedonia,2026-12-01,0.0,0.0093,1.07,NORMAL,0.48,NORMAL,1.75,NORMAL
 Monthly,negativity,Northern Mariana Islands,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,negativity,Norway,2026-12-01,0.1,0.1354,1.24,NORMAL,0.75,NORMAL,10.24,RED
@@ -2565,18 +2565,18 @@ Monthly,negativity,Paraguay,2026-12-01,0.0,0.0579,1.25,NORMAL,0.6,NORMAL,3.42,YE
 Monthly,negativity,Peru,2026-12-01,0.0,0.0719,0.84,NORMAL,0.54,NORMAL,2.1,NORMAL
 Monthly,negativity,Philippines,2026-12-01,0.1,0.3603,0.15,NORMAL,-0.17,NORMAL,0.44,NORMAL
 Monthly,negativity,Poland,2026-12-01,0.5,0.1156,0.66,NORMAL,0.19,NORMAL,5.89,RED
-Monthly,negativity,Portugal,2026-12-01,0.1,0.1308,0.84,NORMAL,0.29,NORMAL,7.4,RED
+Monthly,negativity,Portugal,2026-12-01,0.3,0.1468,1.1,NORMAL,0.42,NORMAL,8.44,RED
 Monthly,negativity,Puerto Rico,2026-12-01,0.0,0.0041,-0.03,NORMAL,-0.03,NORMAL,0.0,NORMAL
 Monthly,negativity,Qatar,2026-12-01,0.0,0.188,-0.34,NORMAL,0.08,NORMAL,7.63,RED
 Monthly,negativity,Romania,2026-12-01,0.0,0.0373,-0.15,NORMAL,-0.23,NORMAL,0.0,NORMAL
 Monthly,negativity,Russia,2026-12-01,0.2611,0.1833,0.06,NORMAL,0.45,NORMAL,9.58,RED
-Monthly,negativity,Rwanda,2026-12-01,0.0,0.0478,0.76,NORMAL,0.18,NORMAL,0.86,NORMAL
+Monthly,negativity,Rwanda,2026-12-01,0.05,0.0518,0.96,NORMAL,0.27,NORMAL,1.56,NORMAL
 Monthly,negativity,Réunion,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,negativity,Samoa,2026-12-01,0.0,0.009,-0.13,NORMAL,-0.13,NORMAL,0.0,NORMAL
 Monthly,negativity,San Marino,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Monthly,negativity,Saudi Arabia,2026-12-01,0.1,0.1692,0.67,NORMAL,0.35,NORMAL,12.41,RED
+Monthly,negativity,Saudi Arabia,2026-12-01,0.15,0.1732,0.76,NORMAL,0.39,NORMAL,12.76,RED
 Monthly,negativity,Senegal,2026-12-01,0.0,0.0538,0.03,NORMAL,0.14,NORMAL,1.46,NORMAL
-Monthly,negativity,Serbia,2026-12-01,0.0,0.0756,-0.55,NORMAL,-0.33,NORMAL,0.0,NORMAL
+Monthly,negativity,Serbia,2026-12-01,0.3,0.0996,0.25,NORMAL,0.05,NORMAL,1.5,NORMAL
 Monthly,negativity,Seychelles,2026-12-01,0.0,0.0569,0.95,NORMAL,0.37,NORMAL,7.06,RED
 Monthly,negativity,Sierra Leone,2026-12-01,0.0,0.0354,-0.33,NORMAL,-0.24,NORMAL,0.0,NORMAL
 Monthly,negativity,Singapore,2026-12-01,0.0833,0.1568,-0.05,NORMAL,0.05,NORMAL,16.58,RED
@@ -2585,9 +2585,9 @@ Monthly,negativity,Slovenia,2026-12-01,0.0,0.0268,-0.62,NORMAL,-0.04,NORMAL,0.0,
 Monthly,negativity,Solomon Islands,2026-12-01,0.0,0.0276,-0.45,NORMAL,-0.12,NORMAL,0.83,NORMAL
 Monthly,negativity,Somalia,2026-12-01,0.0,0.0373,0.92,NORMAL,0.63,NORMAL,3.35,YELLOW
 Monthly,negativity,South Africa,2026-12-01,0.0,0.0827,-0.58,NORMAL,-0.24,NORMAL,0.0,NORMAL
-Monthly,negativity,South Korea,2026-12-01,0.2,0.1546,0.18,NORMAL,0.18,NORMAL,9.97,RED
+Monthly,negativity,South Korea,2026-12-01,0.1688,0.1521,0.09,NORMAL,0.14,NORMAL,9.62,RED
 Monthly,negativity,South Sudan,2026-12-01,0.0,0.0637,-0.34,NORMAL,-0.34,NORMAL,0.0,NORMAL
-Monthly,negativity,Spain,2026-12-01,0.0667,0.1003,-0.2,NORMAL,0.24,NORMAL,8.7,RED
+Monthly,negativity,Spain,2026-12-01,0.175,0.109,0.2,NORMAL,0.42,NORMAL,10.18,RED
 Monthly,negativity,Sri Lanka,2026-12-01,0.05,0.0576,-0.46,NORMAL,-0.23,NORMAL,3.68,YELLOW
 Monthly,negativity,St. Helena,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,negativity,St. Kitts & Nevis,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
@@ -2600,10 +2600,10 @@ Monthly,negativity,Sweden,2026-12-01,0.0,0.137,0.38,NORMAL,0.62,NORMAL,6.78,RED
 Monthly,negativity,Switzerland,2026-12-01,0.0,0.0815,-0.4,NORMAL,0.03,NORMAL,1.13,NORMAL
 Monthly,negativity,Syria,2026-12-01,0.0,0.1273,-0.51,NORMAL,-0.19,NORMAL,0.0,NORMAL
 Monthly,negativity,São Tomé & Príncipe,2026-12-01,0.0,0.0104,-0.35,NORMAL,-0.35,NORMAL,0.0,NORMAL
-Monthly,negativity,Taiwan,2026-12-01,0.1133,0.2541,-0.6,NORMAL,-0.37,NORMAL,0.0,NORMAL
+Monthly,negativity,Taiwan,2026-12-01,0.1059,0.2535,-0.62,NORMAL,-0.37,NORMAL,0.0,NORMAL
 Monthly,negativity,Tajikistan,2026-12-01,0.0,0.0503,-0.0,NORMAL,-0.25,NORMAL,0.0,NORMAL
 Monthly,negativity,Tanzania,2026-12-01,0.0,0.0642,-0.33,NORMAL,0.15,NORMAL,6.95,RED
-Monthly,negativity,Thailand,2026-12-01,0.0875,0.0934,0.06,NORMAL,0.12,NORMAL,3.48,YELLOW
+Monthly,negativity,Thailand,2026-12-01,0.08,0.0928,0.02,NORMAL,0.1,NORMAL,3.36,YELLOW
 Monthly,negativity,Timor-Leste,2026-12-01,0.0,0.0197,-0.48,NORMAL,-0.48,NORMAL,0.0,NORMAL
 Monthly,negativity,Togo,2026-12-01,0.0,0.0059,1.23,NORMAL,0.58,NORMAL,2.79,NORMAL
 Monthly,negativity,Tonga,2026-12-01,0.0,0.015,0.04,NORMAL,-0.1,NORMAL,0.0,NORMAL
@@ -2612,13 +2612,13 @@ Monthly,negativity,Tunisia,2026-12-01,0.0,0.0456,-0.18,NORMAL,-0.37,NORMAL,0.0,N
 Monthly,negativity,Turkey,2026-12-01,0.0833,0.1047,0.31,NORMAL,0.05,NORMAL,0.0,NORMAL
 Monthly,negativity,Turkmenistan,2026-12-01,0.0,0.0376,-0.61,NORMAL,-0.61,NORMAL,0.0,NORMAL
 Monthly,negativity,Tuvalu,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
-Monthly,negativity,UK,2026-12-01,0.1062,0.1364,-0.42,NORMAL,-0.44,NORMAL,0.72,NORMAL
-Monthly,negativity,US,2026-12-01,0.1318,0.2386,-0.76,NORMAL,-0.53,NORMAL,0.0,NORMAL
+Monthly,negativity,UK,2026-12-01,0.1167,0.1372,-0.38,NORMAL,-0.42,NORMAL,0.86,NORMAL
+Monthly,negativity,US,2026-12-01,0.125,0.2381,-0.78,NORMAL,-0.53,NORMAL,0.0,NORMAL
 Monthly,negativity,Uganda,2026-12-01,0.0,0.07,-0.49,NORMAL,-0.36,NORMAL,3.57,YELLOW
 Monthly,negativity,Ukraine,2026-12-01,0.1,0.1791,0.03,NORMAL,-0.32,NORMAL,0.0,NORMAL
 Monthly,negativity,United Arab Emirates,2026-12-01,0.05,0.1106,-0.01,NORMAL,0.25,NORMAL,12.71,RED
 Monthly,negativity,Uruguay,2026-12-01,0.0,0.0211,-0.32,NORMAL,-0.37,NORMAL,0.0,NORMAL
-Monthly,negativity,Uzbekistan,2026-12-01,0.0,0.0672,0.05,NORMAL,0.07,NORMAL,6.2,RED
+Monthly,negativity,Uzbekistan,2026-12-01,0.025,0.0692,0.21,NORMAL,0.15,NORMAL,6.73,RED
 Monthly,negativity,Vanuatu,2026-12-01,0.0,0.0057,-0.09,NORMAL,-0.09,NORMAL,0.0,NORMAL
 Monthly,negativity,Vatican City,2026-12-01,0.0,0.0,-0.0,NORMAL,-0.0,NORMAL,0.0,NORMAL
 Monthly,negativity,Venezuela,2026-12-01,0.0,0.1074,-0.57,NORMAL,-0.57,NORMAL,0.0,NORMAL
